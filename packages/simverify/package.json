@@ -1,0 +1,15 @@
+{
+  "name": "@circuitmind/simverify",
+  "version": "0.1.0",
+  "description": "avr8js simulator runner + waveform verifier (SIMVERIFY_SPEC.md). One engine for the browser Worker and the Node CLI.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": "./dist/index.js", "./worker": "./dist/worker.js" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && vitest run"
+  },
+  "dependencies": { "avr8js": "0.21.1" },
+  "devDependencies": { "typescript": "5.9.3", "vitest": "3.2.4", "@types/node": "22.15.30" }
+}

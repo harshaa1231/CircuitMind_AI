@@ -1,0 +1,66 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202544_d022",
+ "status": "ok",
+ "reason": null,
+ "strategy": "dds_pwm_rc",
+ "waveform": {
+  "shape": "sine",
+  "freq_hz": 1000.0,
+  "duty_pct": null
+ },
+ "output": {
+  "net": "WAVE_OUT",
+  "drive_net": "PWM_OUT",
+  "arduino": "D3",
+  "port": "PD3",
+  "package_pin": "5",
+  "function": "OC2B"
+ },
+ "timer": {
+  "name": "TIMER2",
+  "wgm": 3,
+  "prescaler": 1,
+  "top": 255,
+  "isr": "TIMER2_OVF_vect",
+  "ocr": "OCR2B"
+ },
+ "carrier_hz": 62500.0,
+ "dds": {
+  "acc_bits": 32,
+  "lut_size": 256,
+  "tuning_word": 68719477,
+  "f_actual_hz": 1000.0000038417056,
+  "lut_clamp": [
+   1,
+   254
+  ]
+ },
+ "hwpwm": null,
+ "rc": {
+  "source": "schematic",
+  "r_ohm": 1000.0,
+  "c_f": 1.0000000000000001e-07,
+  "fc_hz": 1591.55,
+  "gain_at_f": 0.8467,
+  "phase_deg": -32.14
+ },
+ "budget": {
+  "isr_cycles_gate": 200
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [
+  "pin:U1.5",
+  "periph:OC2B"
+ ],
+ "explanation": "sine 1000 Hz on WAVE_OUT: D3 (PD3/OC2B) drives it, so TIMER2 runs 8-bit fast PWM (WGM 3) at prescaler 1 = 62.5 kHz carrier. DDS tuning word M = round(f*2^32/62500) = 68719477 gives 1000.0000038 Hz. RC 1000 ohm / 1e-07 F (schematic): fc 1591.55 Hz, gain 0.8467 at f. Note: Timer2 is also used by tone()."
+}

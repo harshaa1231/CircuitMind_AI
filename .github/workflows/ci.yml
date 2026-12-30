@@ -1,0 +1,93 @@
+# CI (S9c + S11 step 1; SECURITY.md §4.9, TESTING_EVAL.md §1). Free GitHub-hosted ubuntu runners.
+name: ci
+on: [push, pull_request, workflow_dispatch]
+permissions: { contents: read }
+
+env:
+  ARDUINO_CLI_VERSION: "1.6.0"
+  CM_TOOLCHAIN: /home/runner/.arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7
+  PYTHONPATH: services/api
+
+jobs:
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: No key material in the tree or the history (DEPLOY.md §6 item 7)
+        run: |
+          ! git grep -nE "AIza[0-9A-Za-z_\-]{30,}" -- . ':!*.md'
+          ! git log -p --all | grep -E "^\+.*(AIza[0-9A-Za-z_\-]{30,}|BUILD_SIG_KEY=[A-Za-z0-9+/]{20,}|DEMO_KEY=[^ ]{6,})"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: arduino-cli + avr-gcc 7.3.0 (pinned)
+        run: |
+          curl -fsSL -o acli.tgz "https://downloads.arduino.cc/arduino-cli/arduino-cli_${ARDUINO_CLI_VERSION}_Linux_64bit.tar.gz"
+          tar xzf acli.tgz arduino-cli && sudo mv arduino-cli /usr/local/bin/
+          arduino-cli core update-index && arduino-cli core install arduino:avr@1.8.8
+          "$CM_TOOLCHAIN/bin/avr-gcc" --version | head -1
+      - name: Python deps
+        run: pip install -r requirements-dev.txt
+      - name: Node deps
+        run: |
+          npm --prefix reference ci
+          npm --prefix packages/simverify ci && npm --prefix packages/simverify run build
+          npm --prefix frontend/web ci
+      - name: core.a from ArduinoCore-avr 1.8.8
+        run: toolchain/build_core.sh 1.8.8
+      - name: Golden traces + oracle (compile → avr8js → verify.py)
+        run: make golden-traces oracle
+      - name: make test (unit + golden/oracle + security + simverify)
+        run: make test
+      - name: web tests + build
+        run: npm --prefix frontend/web test && npm --prefix frontend/web run build
+      - name: Generated contract types are current
+        run: python scripts/gen_ts_types.py --check
+      - name: Dependency audits
+        run: |
+          pip-audit -r services/api/requirements.txt -r services/build/requirements.txt
+          npm --prefix packages/simverify audit --audit-level=high
+          npm --prefix frontend/web audit --audit-level=high --omit=dev
+      - uses: actions/upload-artifact@v4
+        with: { name: golden-traces, path: "tests/golden/*.json" }
+
+  toolchain:
+    # DEPLOY.md §3.1 step 4: the minimal archive compiles + simulates a golden on clean Linux with NO system avr-gcc
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: arduino-cli (only to build core.a with the same compiler)
+        run: |
+          curl -fsSL -o acli.tgz "https://downloads.arduino.cc/arduino-cli/arduino-cli_${ARDUINO_CLI_VERSION}_Linux_64bit.tar.gz"
+          tar xzf acli.tgz arduino-cli && sudo mv arduino-cli /usr/local/bin/
+          arduino-cli core update-index && arduino-cli core install arduino:avr@1.8.8
+      - run: pip install -r requirements-dev.txt && npm --prefix reference ci
+      - run: toolchain/build_core.sh 1.8.8 && toolchain/make_min.sh
+      - name: Compile + simulate sine_d9 with ONLY the minimal archive
+        run: |
+          rm -rf /tmp/avr && mkdir -p /tmp/avr && tar -xJf toolchain/avr-min.tar.xz -C /tmp/avr
+          ! command -v avr-gcc
+          CM_TOOLCHAIN=/tmp/avr python scripts/golden.py traces
+          CM_TOOLCHAIN=/tmp/avr python scripts/golden.py oracle
+          CM_TOOLCHAIN=/tmp/avr python -m pytest services/api/tests/test_golden.py -q
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toolchain
+          path: |
+            toolchain/avr-min.tar.xz
+            toolchain/avr-min.tar.xz.sha256
+            toolchain/core.a
+            toolchain/core.a.sha256
+            toolchain/CORE_TAG
+            toolchain/include/

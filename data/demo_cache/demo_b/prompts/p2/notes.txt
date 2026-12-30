@@ -1,0 +1,2 @@
+device_facts: library (cached)
+netlist from <repo>/runs/demo_netlists/demo_b.json (VLM parse, models {'A': 'gemini-3.6-flash', 'B2': 'gemini-3.6-flash', 'B1:others': 'gemini-3.6-flash', 'B1:mcu': 'gemini-4-hydrogen', 'C': 'gemini-4-hydrogen'})

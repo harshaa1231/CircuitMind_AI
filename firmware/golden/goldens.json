@@ -1,0 +1,284 @@
+{
+ "_doc": "Expected oracle metrics for each golden (SIMVERIFY_SPEC.md \u00a76, measured in the spike: avr8js 0.21.1, avr-gcc 7.3.0, RC 1k/100n, VCC 5 V). Each expectation is [value, tolerance, kind] with kind 'rel' (relative) or 'abs'. Tolerances: 1e-3 relative, NCC \u00b10.0005; values the table gives with fewer digits get an absolute tolerance of half their last digit. A toolchain or avr8js upgrade that moves a number fails the test on purpose (TESTING_EVAL.md \u00a73). Updated 24 Nov 2026 after the first real compile: edge_write_agreement now skips OCR <= 2 (avr8js 0.21.1 renders no pulse there: pin high all period; measured OCR <= 1 on Timer2, <= 2 on Timer1), so sine_d9 measures 4 cycles (sine_d3 3); the spike's single value 3 predates that rule. Every other number reproduced the spike exactly. Agreement now skips any period whose high or low pulse is <= 4 cycles (one AVR instruction; avr8js renders pins per instruction); square_dds_d9 therefore has no checkable period (LUT = 1/254 only): n/a.",
+ "sine_d9": {
+  "target": "d9",
+  "domain": "analog",
+  "shape": "sine",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {
+   "frequency_hz": [
+    1000.0027,
+    0.001,
+    "rel"
+   ],
+   "freq_zero_cross_hz": [
+    1000.007,
+    0.001,
+    "rel"
+   ],
+   "ncc": [
+    0.99954,
+    0.0005,
+    "abs"
+   ],
+   "thd_pct_h2_h10": [
+    1.838,
+    0.001,
+    "rel"
+   ],
+   "thdn_pct": [
+    3.031,
+    0.001,
+    "rel"
+   ],
+   "amp_peak_v": [
+    2.1062,
+    0.001,
+    "rel"
+   ],
+   "expected_amp_peak_v": [
+    2.1086,
+    0.001,
+    "rel"
+   ],
+   "carrier_hz": [
+    62500.0,
+    0.001,
+    "rel"
+   ],
+   "isr_cycles_max": [
+    115,
+    0,
+    "abs"
+   ],
+   "edge_write_agreement_max_cycles": [
+    4,
+    0,
+    "abs"
+   ]
+  },
+  "class": null
+ },
+ "sine_d3": {
+  "target": "d3",
+  "domain": "analog",
+  "shape": "sine",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {
+   "frequency_hz": [
+    1000.0027,
+    0.001,
+    "rel"
+   ],
+   "freq_zero_cross_hz": [
+    1000.007,
+    0.001,
+    "rel"
+   ],
+   "ncc": [
+    0.99954,
+    0.0005,
+    "abs"
+   ],
+   "thd_pct_h2_h10": [
+    1.838,
+    0.001,
+    "rel"
+   ],
+   "thdn_pct": [
+    3.031,
+    0.001,
+    "rel"
+   ],
+   "amp_peak_v": [
+    2.1062,
+    0.001,
+    "rel"
+   ],
+   "carrier_hz": [
+    62500.0,
+    0.001,
+    "rel"
+   ],
+   "isr_cycles_max": [
+    115,
+    0,
+    "abs"
+   ],
+   "edge_write_agreement_max_cycles": [
+    3,
+    0,
+    "abs"
+   ]
+  },
+  "class": null
+ },
+ "triangle_d9": {
+  "target": "d9",
+  "domain": "analog",
+  "shape": "triangle",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {
+   "ncc": [
+    0.99918,
+    0.0005,
+    "abs"
+   ],
+   "freq_err_pct": [
+    0.001,
+    5e-05,
+    "abs"
+   ],
+   "edge_write_agreement_max_cycles": [
+    3,
+    3,
+    "abs"
+   ]
+  },
+  "class": null
+ },
+ "sawtooth_d9": {
+  "target": "d9",
+  "domain": "analog",
+  "shape": "sawtooth",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {
+   "ncc": [
+    0.99816,
+    0.0005,
+    "abs"
+   ],
+   "freq_err_pct": [
+    0.0012,
+    5e-05,
+    "abs"
+   ],
+   "edge_write_agreement_max_cycles": [
+    3,
+    3,
+    "abs"
+   ]
+  },
+  "class": null
+ },
+ "square_dds_d9": {
+  "target": "d9",
+  "domain": "analog",
+  "shape": "square",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {
+   "ncc": [
+    0.9994,
+    0.0005,
+    "abs"
+   ],
+   "freq_err_pct": [
+    0.0015,
+    5e-05,
+    "abs"
+   ]
+  },
+  "class": null
+ },
+ "square_mode14_d9": {
+  "target": "d9",
+  "domain": "digital",
+  "f0": 1000,
+  "duty": 50,
+  "top": 15999,
+  "sim_ms": 22,
+  "expect": {
+   "frequency_hz": [
+    1000.0,
+    0.001,
+    "rel"
+   ],
+   "duty_pct": [
+    49.99,
+    0.0101,
+    "abs"
+   ]
+  },
+  "class": null,
+  "prescaler": 1
+ },
+ "square_mode7_d3": {
+  "target": "d3",
+  "domain": "digital",
+  "f0": 1000,
+  "duty": 50,
+  "top": 249,
+  "sim_ms": 22,
+  "expect": {
+   "frequency_hz": [
+    1000.0,
+    0.001,
+    "rel"
+   ],
+   "duty_pct": [
+    49.6,
+    0.005,
+    "abs"
+   ]
+  },
+  "class": null,
+  "prescaler": 64
+ },
+ "bug_no_ddr": {
+  "target": "d9",
+  "domain": "analog",
+  "shape": "sine",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {},
+  "class": "PIN_NOT_DRIVEN"
+ },
+ "bug_or_tccr": {
+  "target": "d9",
+  "domain": "analog",
+  "shape": "sine",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {
+   "carrier_hz": [
+    976.5625,
+    0.001,
+    "rel"
+   ],
+   "ncc": [
+    0.23,
+    0.005,
+    "abs"
+   ]
+  },
+  "class": "CARRIER_WRONG"
+ },
+ "bug_tuning_x2": {
+  "target": "d9",
+  "domain": "analog",
+  "shape": "sine",
+  "f0": 1000,
+  "top": 255,
+  "sim_ms": 52,
+  "expect": {
+   "frequency_hz": [
+    2000.0,
+    0.001,
+    "rel"
+   ]
+  },
+  "class": "FREQ_WRONG"
+ }
+}

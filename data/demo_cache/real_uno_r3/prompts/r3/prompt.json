@@ -1,0 +1,10 @@
+{
+ "id": "r3",
+ "prompt": "1 kHz sine on D9",
+ "expect": {
+  "state": "verified",
+  "strategy": "dds_pwm_rc",
+  "pin": "D9",
+  "assume_external_rc": true
+ }
+}

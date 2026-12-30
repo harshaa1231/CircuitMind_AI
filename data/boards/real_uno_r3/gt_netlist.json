@@ -1,0 +1,7117 @@
+{
+ "schema": "netlist/v1",
+ "run_id": "gt",
+ "components": [
+  {
+   "refdes": "AD",
+   "part": {
+    "value": "PINHD-1X6",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "6x1F-H8.5",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "1X06",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "AD0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "AD1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "AD2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "AD3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "5",
+     "net": {
+      "value": "AD4/SDA",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "6",
+     "net": {
+      "value": "AD5/SCL",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C1",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C10",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "AVCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C11",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "22p",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "XT2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C2",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C3",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1u",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C4",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "AREF",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C5",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "DTR",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C6",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C7",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C8",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1u",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "TP_VUCAP",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "UGND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C9",
+   "part": {
+    "value": "C-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "22p",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "C0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "XT1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "D1",
+   "part": {
+    "value": "DIODE",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "M7",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "SMB",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "A",
+     "name": "A",
+     "net": {
+      "value": "PWRIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "C",
+     "name": "C",
+     "net": {
+      "value": "VIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "D2",
+   "part": {
+    "value": "DIODE",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "CD1206-S01575",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "MINIMELF",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "A",
+     "name": "A",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "C",
+     "name": "C",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "D3",
+   "part": {
+    "value": "DIODE",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "CD1206-S01575",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "MINIMELF",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "A",
+     "name": "A",
+     "net": {
+      "value": "RESET2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "C",
+     "name": "C",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "F1",
+   "part": {
+    "value": "L-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "MF-MSMF050-2 500mA",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "L1812",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "USBVCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "XUSB",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "FD1",
+   "part": {
+    "value": "FIDUCIALMOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "FIDUCIALMOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "FIDUCIA-MOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "FD2",
+   "part": {
+    "value": "FIDUCIALMOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "FIDUCIALMOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "FIDUCIA-MOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "FD3",
+   "part": {
+    "value": "FIDUCIALMOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "FIDUCIALMOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "FIDUCIA-MOUNT",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "FRAME1",
+   "part": {
+    "value": "A3-FRAME",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "DNP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "FRAME",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "GND_TP",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "GND_TP1",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "GROUND",
+   "part": {
+    "value": "SJ",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "SJ",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "SJ",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "UGND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "ICSP",
+   "part": {
+    "value": "3x2 M",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": "2X03",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "MISO",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "SCK",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "MOSI",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "5",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "6",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "ICSP1",
+   "part": {
+    "value": "3x2 M",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": "2X03",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "MISO2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "SCK2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "MOSI2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "5",
+     "net": {
+      "value": "RESET2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "6",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "IOH",
+   "part": {
+    "value": "PINHD-1X10_ARD",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10x1F-H8.5",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "1X10",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "IO8",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "IO9",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "SS",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "MOSI",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "5",
+     "net": {
+      "value": "MISO",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "6",
+     "net": {
+      "value": "SCK",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "7",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "8",
+     "net": {
+      "value": "AREF",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "9",
+     "name": "9",
+     "net": {
+      "value": "AD4/SDA",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "10",
+     "name": "10",
+     "net": {
+      "value": "AD5/SCL",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "IOL",
+   "part": {
+    "value": "PINHD-1X8",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "8x1F-H8.5",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "1X08",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "IO0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "IO1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "IO2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "IO3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "5",
+     "net": {
+      "value": "IO4",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "6",
+     "net": {
+      "value": "IO5",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "7",
+     "net": {
+      "value": "IO6",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "8",
+     "net": {
+      "value": "IO7",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "JP2",
+   "part": {
+    "value": "PINHD-2X2",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "2x2 M - NM",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "2X02",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "PB4",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "PB6",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "PB5",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "PB7",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "L",
+   "part": {
+    "value": "LED",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "YELLOW",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CHIP-LED0805",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "A",
+     "name": "A",
+     "net": {
+      "value": "N$1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "C",
+     "name": "C",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "L1",
+   "part": {
+    "value": "WE-CBF",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "BLM21",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "0805",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "UGND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "USHIELD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "L2",
+   "part": {
+    "value": "0715_CV201210-100K",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10uH",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "0805",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "AVCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "ON",
+   "part": {
+    "value": "LED",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "GREEN",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CHIP-LED0805",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "A",
+     "name": "A",
+     "net": {
+      "value": "N$3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "C",
+     "name": "C",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "ORIGIN",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "PC1",
+   "part": {
+    "value": "CPOL-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "47u",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "PANASONIC_D",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "+",
+     "name": "+",
+     "net": {
+      "value": "VIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "-",
+     "name": "-",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "PC2",
+   "part": {
+    "value": "CPOL-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "47u",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "PANASONIC_D",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "+",
+     "name": "+",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "-",
+     "name": "-",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "POWER",
+   "part": {
+    "value": "PINHD-1X8",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "8x1F-H8.5",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "1X08",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "5",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "6",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "7",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "8",
+     "net": {
+      "value": "VIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R1",
+   "part": {
+    "value": "R-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1M",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "R0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "XT1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "XT2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R2",
+   "part": {
+    "value": "R-EU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1M",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "R0603-ROUND",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "XTAL1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "XTAL2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "RESET",
+   "part": {
+    "value": "TS42",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TS42031-160R-TR-7260",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TS42",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "5-GND",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "RESET-EN",
+   "part": {
+    "value": "SJ",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "SJ",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "SJ",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "RN1",
+   "part": {
+    "value": "4R-N",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10K",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CAY16",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "CMP",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "1",
+     "net": {
+      "value": "CMP",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "1",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "2",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "2",
+     "net": {
+      "value": "RESET2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "2",
+     "net": {
+      "value": "VIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "RN2",
+   "part": {
+    "value": "4R-N",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1K",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CAY16",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "N$1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "1",
+     "net": {
+      "value": "DTR",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "2",
+     "net": {
+      "value": "N$36",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "2",
+     "net": {
+      "value": "N$35",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "2",
+     "net": {
+      "value": "L13",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "RN3",
+   "part": {
+    "value": "4R-N",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "22R",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CAY16",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "RD-",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "1",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "1",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "1",
+     "net": {
+      "value": "RD+",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "2",
+     "net": {
+      "value": "D+",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "2",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "2",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "2",
+     "net": {
+      "value": "D-",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "RN4",
+   "part": {
+    "value": "4R-N",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1K",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CAY16",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "IO1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "1",
+     "net": {
+      "value": "IO0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "2",
+     "net": {
+      "value": "N$3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "2",
+     "net": {
+      "value": "N$3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "2",
+     "net": {
+      "value": "M8RXD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "2",
+     "net": {
+      "value": "M8TXD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "RX",
+   "part": {
+    "value": "LED",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "YELLOW",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CHIP-LED0805",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "A",
+     "name": "A",
+     "net": {
+      "value": "N$35",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "C",
+     "name": "C",
+     "net": {
+      "value": "RXLED",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "T1",
+   "part": {
+    "value": "PMOSSOT23",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "FDN340P",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "SOT-23",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "D",
+     "net": {
+      "value": "USBVCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "S",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "G",
+     "net": {
+      "value": "GATE_CMD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_0",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_1",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_10",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "SS",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_11",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "MOSI",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_12",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "MISO",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_13",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "SCK",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_2",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_3",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_3V3",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_4",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO4",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_5",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO5",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_5V",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_5V1",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_6",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO6",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_7",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO7",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_8",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO8",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_9",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "IO9",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_A0",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_A1",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_A2",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_A3",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_A4",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD4/SDA",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_A5",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD5/SCL",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_AREF",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AREF",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_CMP",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "CMP",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_D+",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "D+",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_D-",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "D-",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_DTR",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "DTR",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_GATE",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "GATE_CMD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_LCMD",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "L13",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_LL",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "N$1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_MISO2",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "MISO2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_MOSI2",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "MOSI2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_ONL",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "N$3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_PB4",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "PB4",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_PB5",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "PB5",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_PB6",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "PB6",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_PB7",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "PB7",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_PWRIN",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "PWRIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_RESET",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_RESET2",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "RESET2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_RX",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "M8RXD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_RXL",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "N$35",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_SCK2",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "SCK2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_SCL",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD5/SCL",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_SDA",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "AD4/SDA",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_TX",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "M8TXD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_TXL",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "N$36",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_UGND",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "UGND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_USBVCC",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "USBVCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_USH",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "USHIELD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_VIN",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "VIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_VUCAP",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "TP_VUCAP",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_XT1",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "XTAL1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_XT2",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "XTAL2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_XT3",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "XT1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_XT4",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "XT2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TP_XUSB",
+   "part": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "TP_SP",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "TP-SP",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "X",
+     "name": "TESTP",
+     "net": {
+      "value": "XUSB",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "TX",
+   "part": {
+    "value": "LED",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "YELLOW",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CHIP-LED0805",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "A",
+     "name": "A",
+     "net": {
+      "value": "N$36",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "C",
+     "name": "C",
+     "net": {
+      "value": "TXLED",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "U1",
+   "part": {
+    "value": "NCP1117ST50T3G",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": "SOT223",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "GND/ADJ",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "OUT@1",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "IN",
+     "net": {
+      "value": "VIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "OUT",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "U2",
+   "part": {
+    "value": "LP2985-33DBVR",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": "SOT23-DBV",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "IN",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "GND",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "ON/!OFF",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "NC/FB",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "OUT",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "U3",
+   "part": {
+    "value": "ATMEGA16U2-MU(R)",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": "MLF32",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "XTAL1",
+     "net": {
+      "value": "XT1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "XTAL2(PC0)",
+     "net": {
+      "value": "XT2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "GND",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "VCC",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "(AIN2/PCINT11)PC2",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "(OC0B/INT0)PD0",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "(AIN0/INT1)PD1",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "(RXD1/AIN1/INT2)PD2",
+     "net": {
+      "value": "M8TXD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "9",
+     "name": "(TXD1/INT3)PD3",
+     "net": {
+      "value": "M8RXD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "10",
+     "name": "(INT5/AIN3)PD4",
+     "net": {
+      "value": "RXLED",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "11",
+     "name": "(XCK/AIN4/PCINT12)PD5",
+     "net": {
+      "value": "TXLED",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "12",
+     "name": "(RTS/AIN5/INT6)PD6",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "13",
+     "name": "(CTS/HWB/AIN6/TO/INT7)PD7",
+     "net": {
+      "value": "DTR",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "14",
+     "name": "(SS/PCINT0)PB0",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "15",
+     "name": "(SCLK/PCINT1)PB1",
+     "net": {
+      "value": "SCK2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "16",
+     "name": "(PDI/MOSI/PCINT2)PB2",
+     "net": {
+      "value": "MOSI2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "17",
+     "name": "(PD0/MISO/PCINT3)PB3",
+     "net": {
+      "value": "MISO2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "18",
+     "name": "(T1/PCINT4)PB4",
+     "net": {
+      "value": "PB4",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "19",
+     "name": "(PCINT5)PB5",
+     "net": {
+      "value": "PB5",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "20",
+     "name": "(PCINT6)PB6",
+     "net": {
+      "value": "PB6",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "21",
+     "name": "(PCINT7/OC0A/OC1C)PB7",
+     "net": {
+      "value": "PB7",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "22",
+     "name": "(INT4/ICP1/CLK0)PC7",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "23",
+     "name": "(OC1A/PCINT8)PC6",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "24",
+     "name": "RESET(PC1/DW)",
+     "net": {
+      "value": "RESET2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "25",
+     "name": "(PCINT9/OC1B)PC5",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "26",
+     "name": "(PCINT10)PC4",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "27",
+     "name": "UCAP",
+     "net": {
+      "value": "TP_VUCAP",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "28",
+     "name": "UGND",
+     "net": {
+      "value": "UGND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "29",
+     "name": "D+",
+     "net": {
+      "value": "RD+",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "30",
+     "name": "D-",
+     "net": {
+      "value": "RD-",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "31",
+     "name": "UVCC",
+     "net": {
+      "value": "USBVCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "32",
+     "name": "AVCC",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "33",
+     "name": "PAD",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "U5",
+   "part": {
+    "value": "LMV358IDGKR",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": "MSOP08",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "OUT",
+     "net": {
+      "value": "GATE_CMD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "-IN",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "+IN",
+     "net": {
+      "value": "CMP",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "V-",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "+IN",
+     "net": {
+      "value": "SCK",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "-IN",
+     "net": {
+      "value": "L13",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "OUT",
+     "net": {
+      "value": "L13",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "V+",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "X1",
+   "part": {
+    "value": "POWERSUPPLY_DC21MM",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "POWERSUPPLY_DC21MMX",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "POWERSUPPLY_DC-21MM",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "PWRIN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "X2",
+   "part": {
+    "value": "PN61729",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "USB-B_TH",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "PN61729",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "XUSB",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "D-",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "D+",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "4",
+     "net": {
+      "value": "UGND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "P$1",
+     "name": "P$1",
+     "net": {
+      "value": "USHIELD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "P$2",
+     "name": "P$2",
+     "net": {
+      "value": "USHIELD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "Y1",
+   "part": {
+    "value": "XTAL/S",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "16MHz",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "QS",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "XT2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "XT1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "Y2",
+   "part": {
+    "value": "RESONATOR",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "CSTCE16M0V53-R0 16MHZ",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "RESONATOR",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "XTAL2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "3",
+     "net": {
+      "value": "XTAL1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "Z1",
+   "part": {
+    "value": "VARISTOR",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "CG0603MLC-05E",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CT/CN0603",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "D+",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "USHIELD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "Z2",
+   "part": {
+    "value": "VARISTOR",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "CG0603MLC-05E",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": "CT/CN0603",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1",
+     "net": {
+      "value": "D-",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2",
+     "net": {
+      "value": "USHIELD",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "ZU4",
+   "part": {
+    "value": "ATMEGA328P-PU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": "DIL28-3",
+    "status": "known",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "RESET",
+     "net": {
+      "value": "RESET",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "(RXD)PD0",
+     "net": {
+      "value": "IO0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "(TXD)PD1",
+     "net": {
+      "value": "IO1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "(INT0)PD2",
+     "net": {
+      "value": "IO2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "(INT1)PD3",
+     "net": {
+      "value": "IO3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "(T0)PD4",
+     "net": {
+      "value": "IO4",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "VCC",
+     "net": {
+      "value": "+5V",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "GND",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "9",
+     "name": "XTAL1",
+     "net": {
+      "value": "XTAL1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "10",
+     "name": "XTAL2",
+     "net": {
+      "value": "XTAL2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "11",
+     "name": "(T1)PD5",
+     "net": {
+      "value": "IO5",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "12",
+     "name": "(AIN0)PD6",
+     "net": {
+      "value": "IO6",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "13",
+     "name": "(AIN1)PD7",
+     "net": {
+      "value": "IO7",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "14",
+     "name": "(ICP)PB0",
+     "net": {
+      "value": "IO8",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "15",
+     "name": "(OC1)PB1",
+     "net": {
+      "value": "IO9",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "16",
+     "name": "(SS)PB2",
+     "net": {
+      "value": "SS",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "17",
+     "name": "(MOSI)PB3",
+     "net": {
+      "value": "MOSI",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "18",
+     "name": "(MISO)PB4",
+     "net": {
+      "value": "MISO",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "19",
+     "name": "(SCK)PB5",
+     "net": {
+      "value": "SCK",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "20",
+     "name": "AVCC",
+     "net": {
+      "value": "AVCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "21",
+     "name": "AREF",
+     "net": {
+      "value": "AREF",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "22",
+     "name": "AGND",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "23",
+     "name": "(ADC0)PC0)",
+     "net": {
+      "value": "AD0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "24",
+     "name": "(ADC1)PC1",
+     "net": {
+      "value": "AD1",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "25",
+     "name": "(ADC2)PC2",
+     "net": {
+      "value": "AD2",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "26",
+     "name": "(ADC3)PC3",
+     "net": {
+      "value": "AD3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "27",
+     "name": "(ADC4)PC4",
+     "net": {
+      "value": "AD4/SDA",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "28",
+     "name": "(ADC5)PC5",
+     "net": {
+      "value": "AD5/SCL",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  }
+ ],
+ "nets": [
+  {
+   "name": "+5V",
+   "kind": "power",
+   "members": [
+    [
+     "C1",
+     "2"
+    ],
+    [
+     "C2",
+     "2"
+    ],
+    [
+     "C6",
+     "2"
+    ],
+    [
+     "C7",
+     "1"
+    ],
+    [
+     "D2",
+     "C"
+    ],
+    [
+     "D3",
+     "C"
+    ],
+    [
+     "ICSP",
+     "2"
+    ],
+    [
+     "ICSP1",
+     "2"
+    ],
+    [
+     "L2",
+     "1"
+    ],
+    [
+     "PC2",
+     "+"
+    ],
+    [
+     "POWER",
+     "2"
+    ],
+    [
+     "POWER",
+     "5"
+    ],
+    [
+     "RN1",
+     "3"
+    ],
+    [
+     "RN1",
+     "5"
+    ],
+    [
+     "RN2",
+     "2"
+    ],
+    [
+     "RN2",
+     "3"
+    ],
+    [
+     "RN4",
+     "3"
+    ],
+    [
+     "RN4",
+     "4"
+    ],
+    [
+     "T1",
+     "2"
+    ],
+    [
+     "TP_5V",
+     "X"
+    ],
+    [
+     "TP_5V1",
+     "X"
+    ],
+    [
+     "U1",
+     "2"
+    ],
+    [
+     "U1",
+     "4"
+    ],
+    [
+     "U2",
+     "1"
+    ],
+    [
+     "U2",
+     "3"
+    ],
+    [
+     "U3",
+     "32"
+    ],
+    [
+     "U3",
+     "4"
+    ],
+    [
+     "U5",
+     "8"
+    ],
+    [
+     "ZU4",
+     "7"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "GND",
+   "kind": "ground",
+   "members": [
+    [
+     "C1",
+     "1"
+    ],
+    [
+     "C10",
+     "1"
+    ],
+    [
+     "C11",
+     "2"
+    ],
+    [
+     "C2",
+     "1"
+    ],
+    [
+     "C3",
+     "1"
+    ],
+    [
+     "C4",
+     "1"
+    ],
+    [
+     "C6",
+     "1"
+    ],
+    [
+     "C7",
+     "2"
+    ],
+    [
+     "C9",
+     "2"
+    ],
+    [
+     "GND_TP",
+     "X"
+    ],
+    [
+     "GND_TP1",
+     "X"
+    ],
+    [
+     "GROUND",
+     "1"
+    ],
+    [
+     "ICSP",
+     "6"
+    ],
+    [
+     "ICSP1",
+     "6"
+    ],
+    [
+     "IOH",
+     "7"
+    ],
+    [
+     "L",
+     "C"
+    ],
+    [
+     "ON",
+     "C"
+    ],
+    [
+     "PC1",
+     "-"
+    ],
+    [
+     "PC2",
+     "-"
+    ],
+    [
+     "POWER",
+     "6"
+    ],
+    [
+     "POWER",
+     "7"
+    ],
+    [
+     "RESET",
+     "1"
+    ],
+    [
+     "RESET",
+     "2"
+    ],
+    [
+     "RN1",
+     "7"
+    ],
+    [
+     "RN2",
+     "5"
+    ],
+    [
+     "U1",
+     "1"
+    ],
+    [
+     "U2",
+     "2"
+    ],
+    [
+     "U3",
+     "3"
+    ],
+    [
+     "U3",
+     "33"
+    ],
+    [
+     "U5",
+     "4"
+    ],
+    [
+     "X1",
+     "1"
+    ],
+    [
+     "X1",
+     "3"
+    ],
+    [
+     "Y2",
+     "2"
+    ],
+    [
+     "ZU4",
+     "22"
+    ],
+    [
+     "ZU4",
+     "8"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AREF",
+   "kind": "signal",
+   "members": [
+    [
+     "C4",
+     "2"
+    ],
+    [
+     "IOH",
+     "8"
+    ],
+    [
+     "TP_AREF",
+     "X"
+    ],
+    [
+     "ZU4",
+     "21"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "RESET",
+   "kind": "signal",
+   "members": [
+    [
+     "C5",
+     "2"
+    ],
+    [
+     "D2",
+     "A"
+    ],
+    [
+     "ICSP",
+     "5"
+    ],
+    [
+     "POWER",
+     "3"
+    ],
+    [
+     "RESET",
+     "3"
+    ],
+    [
+     "RESET",
+     "4"
+    ],
+    [
+     "RESET-EN",
+     "1"
+    ],
+    [
+     "RESET-EN",
+     "2"
+    ],
+    [
+     "RN1",
+     "4"
+    ],
+    [
+     "TP_RESET",
+     "X"
+    ],
+    [
+     "ZU4",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "VIN",
+   "kind": "power",
+   "members": [
+    [
+     "D1",
+     "C"
+    ],
+    [
+     "PC1",
+     "+"
+    ],
+    [
+     "POWER",
+     "8"
+    ],
+    [
+     "RN1",
+     "8"
+    ],
+    [
+     "TP_VIN",
+     "X"
+    ],
+    [
+     "U1",
+     "3"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "M8RXD",
+   "kind": "signal",
+   "members": [
+    [
+     "RN4",
+     "7"
+    ],
+    [
+     "TP_RX",
+     "X"
+    ],
+    [
+     "U3",
+     "9"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "M8TXD",
+   "kind": "signal",
+   "members": [
+    [
+     "RN4",
+     "8"
+    ],
+    [
+     "TP_TX",
+     "X"
+    ],
+    [
+     "U3",
+     "8"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "SCK",
+   "kind": "signal",
+   "members": [
+    [
+     "ICSP",
+     "3"
+    ],
+    [
+     "IOH",
+     "6"
+    ],
+    [
+     "TP_13",
+     "X"
+    ],
+    [
+     "U5",
+     "5"
+    ],
+    [
+     "ZU4",
+     "19"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "N$3",
+   "kind": "signal",
+   "members": [
+    [
+     "ON",
+     "A"
+    ],
+    [
+     "RN4",
+     "5"
+    ],
+    [
+     "RN4",
+     "6"
+    ],
+    [
+     "TP_ONL",
+     "X"
+    ]
+   ],
+   "label_seen": false
+  },
+  {
+   "name": "N$35",
+   "kind": "signal",
+   "members": [
+    [
+     "RN2",
+     "7"
+    ],
+    [
+     "RX",
+     "A"
+    ],
+    [
+     "TP_RXL",
+     "X"
+    ]
+   ],
+   "label_seen": false
+  },
+  {
+   "name": "N$36",
+   "kind": "signal",
+   "members": [
+    [
+     "RN2",
+     "6"
+    ],
+    [
+     "TP_TXL",
+     "X"
+    ],
+    [
+     "TX",
+     "A"
+    ]
+   ],
+   "label_seen": false
+  },
+  {
+   "name": "PWRIN",
+   "kind": "signal",
+   "members": [
+    [
+     "D1",
+     "A"
+    ],
+    [
+     "TP_PWRIN",
+     "X"
+    ],
+    [
+     "X1",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "D-",
+   "kind": "signal",
+   "members": [
+    [
+     "RN3",
+     "8"
+    ],
+    [
+     "TP_D-",
+     "X"
+    ],
+    [
+     "X2",
+     "2"
+    ],
+    [
+     "Z2",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "D+",
+   "kind": "signal",
+   "members": [
+    [
+     "RN3",
+     "5"
+    ],
+    [
+     "TP_D+",
+     "X"
+    ],
+    [
+     "X2",
+     "3"
+    ],
+    [
+     "Z1",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "+3V3",
+   "kind": "power",
+   "members": [
+    [
+     "C3",
+     "2"
+    ],
+    [
+     "POWER",
+     "4"
+    ],
+    [
+     "TP_3V3",
+     "X"
+    ],
+    [
+     "U2",
+     "5"
+    ],
+    [
+     "U5",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "MISO",
+   "kind": "signal",
+   "members": [
+    [
+     "ICSP",
+     "1"
+    ],
+    [
+     "IOH",
+     "5"
+    ],
+    [
+     "TP_12",
+     "X"
+    ],
+    [
+     "ZU4",
+     "18"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "MOSI",
+   "kind": "signal",
+   "members": [
+    [
+     "ICSP",
+     "4"
+    ],
+    [
+     "IOH",
+     "4"
+    ],
+    [
+     "TP_11",
+     "X"
+    ],
+    [
+     "ZU4",
+     "17"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "SS",
+   "kind": "signal",
+   "members": [
+    [
+     "IOH",
+     "3"
+    ],
+    [
+     "TP_10",
+     "X"
+    ],
+    [
+     "ZU4",
+     "16"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "DTR",
+   "kind": "signal",
+   "members": [
+    [
+     "C5",
+     "1"
+    ],
+    [
+     "RN2",
+     "4"
+    ],
+    [
+     "TP_DTR",
+     "X"
+    ],
+    [
+     "U3",
+     "13"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "GATE_CMD",
+   "kind": "signal",
+   "members": [
+    [
+     "T1",
+     "3"
+    ],
+    [
+     "TP_GATE",
+     "X"
+    ],
+    [
+     "U5",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "CMP",
+   "kind": "signal",
+   "members": [
+    [
+     "RN1",
+     "1"
+    ],
+    [
+     "RN1",
+     "2"
+    ],
+    [
+     "TP_CMP",
+     "X"
+    ],
+    [
+     "U5",
+     "3"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "USBVCC",
+   "kind": "power",
+   "members": [
+    [
+     "F1",
+     "1"
+    ],
+    [
+     "T1",
+     "1"
+    ],
+    [
+     "TP_USBVCC",
+     "X"
+    ],
+    [
+     "U3",
+     "31"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "XTAL2",
+   "kind": "signal",
+   "members": [
+    [
+     "R2",
+     "2"
+    ],
+    [
+     "TP_XT2",
+     "X"
+    ],
+    [
+     "Y2",
+     "1"
+    ],
+    [
+     "ZU4",
+     "10"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "XTAL1",
+   "kind": "signal",
+   "members": [
+    [
+     "R2",
+     "1"
+    ],
+    [
+     "TP_XT1",
+     "X"
+    ],
+    [
+     "Y2",
+     "3"
+    ],
+    [
+     "ZU4",
+     "9"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "TP_VUCAP",
+   "kind": "signal",
+   "members": [
+    [
+     "C8",
+     "1"
+    ],
+    [
+     "TP_VUCAP",
+     "X"
+    ],
+    [
+     "U3",
+     "27"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "RD-",
+   "kind": "signal",
+   "members": [
+    [
+     "RN3",
+     "1"
+    ],
+    [
+     "U3",
+     "30"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "RD+",
+   "kind": "signal",
+   "members": [
+    [
+     "RN3",
+     "4"
+    ],
+    [
+     "U3",
+     "29"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "RESET2",
+   "kind": "signal",
+   "members": [
+    [
+     "D3",
+     "A"
+    ],
+    [
+     "ICSP1",
+     "5"
+    ],
+    [
+     "RN1",
+     "6"
+    ],
+    [
+     "TP_RESET2",
+     "X"
+    ],
+    [
+     "U3",
+     "24"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "MISO2",
+   "kind": "signal",
+   "members": [
+    [
+     "ICSP1",
+     "1"
+    ],
+    [
+     "TP_MISO2",
+     "X"
+    ],
+    [
+     "U3",
+     "17"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "MOSI2",
+   "kind": "signal",
+   "members": [
+    [
+     "ICSP1",
+     "4"
+    ],
+    [
+     "TP_MOSI2",
+     "X"
+    ],
+    [
+     "U3",
+     "16"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "SCK2",
+   "kind": "signal",
+   "members": [
+    [
+     "ICSP1",
+     "3"
+    ],
+    [
+     "TP_SCK2",
+     "X"
+    ],
+    [
+     "U3",
+     "15"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "USHIELD",
+   "kind": "signal",
+   "members": [
+    [
+     "L1",
+     "2"
+    ],
+    [
+     "TP_USH",
+     "X"
+    ],
+    [
+     "X2",
+     "P$1"
+    ],
+    [
+     "X2",
+     "P$2"
+    ],
+    [
+     "Z1",
+     "2"
+    ],
+    [
+     "Z2",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "UGND",
+   "kind": "ground",
+   "members": [
+    [
+     "C8",
+     "2"
+    ],
+    [
+     "GROUND",
+     "2"
+    ],
+    [
+     "L1",
+     "1"
+    ],
+    [
+     "TP_UGND",
+     "X"
+    ],
+    [
+     "U3",
+     "28"
+    ],
+    [
+     "X2",
+     "4"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "XUSB",
+   "kind": "signal",
+   "members": [
+    [
+     "F1",
+     "2"
+    ],
+    [
+     "TP_XUSB",
+     "X"
+    ],
+    [
+     "X2",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "XT2",
+   "kind": "signal",
+   "members": [
+    [
+     "C11",
+     "1"
+    ],
+    [
+     "R1",
+     "2"
+    ],
+    [
+     "TP_XT4",
+     "X"
+    ],
+    [
+     "U3",
+     "2"
+    ],
+    [
+     "Y1",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "XT1",
+   "kind": "signal",
+   "members": [
+    [
+     "C9",
+     "1"
+    ],
+    [
+     "R1",
+     "1"
+    ],
+    [
+     "TP_XT3",
+     "X"
+    ],
+    [
+     "U3",
+     "1"
+    ],
+    [
+     "Y1",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "RXLED",
+   "kind": "signal",
+   "members": [
+    [
+     "RX",
+     "C"
+    ],
+    [
+     "U3",
+     "10"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "TXLED",
+   "kind": "signal",
+   "members": [
+    [
+     "TX",
+     "C"
+    ],
+    [
+     "U3",
+     "11"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AD0",
+   "kind": "signal",
+   "members": [
+    [
+     "AD",
+     "1"
+    ],
+    [
+     "TP_A0",
+     "X"
+    ],
+    [
+     "ZU4",
+     "23"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AD1",
+   "kind": "signal",
+   "members": [
+    [
+     "AD",
+     "2"
+    ],
+    [
+     "TP_A1",
+     "X"
+    ],
+    [
+     "ZU4",
+     "24"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AD2",
+   "kind": "signal",
+   "members": [
+    [
+     "AD",
+     "3"
+    ],
+    [
+     "TP_A2",
+     "X"
+    ],
+    [
+     "ZU4",
+     "25"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AD3",
+   "kind": "signal",
+   "members": [
+    [
+     "AD",
+     "4"
+    ],
+    [
+     "TP_A3",
+     "X"
+    ],
+    [
+     "ZU4",
+     "26"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AD4/SDA",
+   "kind": "signal",
+   "members": [
+    [
+     "AD",
+     "5"
+    ],
+    [
+     "IOH",
+     "9"
+    ],
+    [
+     "TP_A4",
+     "X"
+    ],
+    [
+     "TP_SDA",
+     "X"
+    ],
+    [
+     "ZU4",
+     "27"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AD5/SCL",
+   "kind": "signal",
+   "members": [
+    [
+     "AD",
+     "6"
+    ],
+    [
+     "IOH",
+     "10"
+    ],
+    [
+     "TP_A5",
+     "X"
+    ],
+    [
+     "TP_SCL",
+     "X"
+    ],
+    [
+     "ZU4",
+     "28"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO2",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "3"
+    ],
+    [
+     "TP_2",
+     "X"
+    ],
+    [
+     "ZU4",
+     "4"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO1",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "2"
+    ],
+    [
+     "RN4",
+     "1"
+    ],
+    [
+     "TP_1",
+     "X"
+    ],
+    [
+     "ZU4",
+     "3"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO0",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "1"
+    ],
+    [
+     "RN4",
+     "2"
+    ],
+    [
+     "TP_0",
+     "X"
+    ],
+    [
+     "ZU4",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO3",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "4"
+    ],
+    [
+     "TP_3",
+     "X"
+    ],
+    [
+     "ZU4",
+     "5"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO4",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "5"
+    ],
+    [
+     "TP_4",
+     "X"
+    ],
+    [
+     "ZU4",
+     "6"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO5",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "6"
+    ],
+    [
+     "TP_5",
+     "X"
+    ],
+    [
+     "ZU4",
+     "11"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO6",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "7"
+    ],
+    [
+     "TP_6",
+     "X"
+    ],
+    [
+     "ZU4",
+     "12"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO7",
+   "kind": "signal",
+   "members": [
+    [
+     "IOL",
+     "8"
+    ],
+    [
+     "TP_7",
+     "X"
+    ],
+    [
+     "ZU4",
+     "13"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO8",
+   "kind": "signal",
+   "members": [
+    [
+     "IOH",
+     "1"
+    ],
+    [
+     "TP_8",
+     "X"
+    ],
+    [
+     "ZU4",
+     "14"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO9",
+   "kind": "signal",
+   "members": [
+    [
+     "IOH",
+     "2"
+    ],
+    [
+     "TP_9",
+     "X"
+    ],
+    [
+     "ZU4",
+     "15"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "N$1",
+   "kind": "signal",
+   "members": [
+    [
+     "L",
+     "A"
+    ],
+    [
+     "RN2",
+     "1"
+    ],
+    [
+     "TP_LL",
+     "X"
+    ]
+   ],
+   "label_seen": false
+  },
+  {
+   "name": "PB4",
+   "kind": "signal",
+   "members": [
+    [
+     "JP2",
+     "1"
+    ],
+    [
+     "TP_PB4",
+     "X"
+    ],
+    [
+     "U3",
+     "18"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "PB5",
+   "kind": "signal",
+   "members": [
+    [
+     "JP2",
+     "3"
+    ],
+    [
+     "TP_PB5",
+     "X"
+    ],
+    [
+     "U3",
+     "19"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "PB6",
+   "kind": "signal",
+   "members": [
+    [
+     "JP2",
+     "2"
+    ],
+    [
+     "TP_PB6",
+     "X"
+    ],
+    [
+     "U3",
+     "20"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "PB7",
+   "kind": "signal",
+   "members": [
+    [
+     "JP2",
+     "4"
+    ],
+    [
+     "TP_PB7",
+     "X"
+    ],
+    [
+     "U3",
+     "21"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "L13",
+   "kind": "signal",
+   "members": [
+    [
+     "RN2",
+     "8"
+    ],
+    [
+     "TP_LCMD",
+     "X"
+    ],
+    [
+     "U5",
+     "6"
+    ],
+    [
+     "U5",
+     "7"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "AVCC",
+   "kind": "power",
+   "members": [
+    [
+     "C10",
+     "2"
+    ],
+    [
+     "L2",
+     "2"
+    ],
+    [
+     "ZU4",
+     "20"
+    ]
+   ],
+   "label_seen": true
+  }
+ ],
+ "target": {
+  "refdes": "ZU4",
+  "part": "ATMEGA328P-PU",
+  "reason": "ground truth"
+ },
+ "other_programmable": [],
+ "disputes": [],
+ "validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "stats": {
+  "calls": 0,
+  "passes": [],
+  "models": {}
+ }
+}

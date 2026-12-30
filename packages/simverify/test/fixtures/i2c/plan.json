@@ -1,0 +1,293 @@
+{
+ "schema": "plan/v1",
+ "run_id": "t",
+ "status": "ok",
+ "reason": null,
+ "strategy": "i2c_peripheral",
+ "waveform": {
+  "shape": "square",
+  "freq_hz": 1000.0,
+  "duty_pct": 50.0
+ },
+ "output": {
+  "net": "WAVE_OUT",
+  "drive_net": "WAVE_OUT",
+  "arduino": "A1 I\u00b2C (A4/A5)",
+  "port": "TWI",
+  "package_pin": "6",
+  "function": "OUT0"
+ },
+ "timer": null,
+ "carrier_hz": null,
+ "dds": null,
+ "hwpwm": null,
+ "rc": null,
+ "peripheral": {
+  "device": "WFG-100",
+  "refdes": "U2",
+  "i2c_address": 96,
+  "address_why": "0x60: ADDR is on GND (low) on the schematic; datasheet p5: \"0x60 when ADDR=GND; 0x61 when ADDR=VDD\"",
+  "bus_hz": 100000,
+  "period": 999,
+  "compare": 499,
+  "freq_actual_hz": 1000.0,
+  "duty_actual_pct": 50.0,
+  "clock_hz": 1000000.0,
+  "period_regs": [
+   "PERIOD_L",
+   "PERIOD_H"
+  ],
+  "compare_regs": [
+   "COMPARE_L",
+   "COMPARE_H"
+  ],
+  "period_offset": 1,
+  "compare_offset": 1,
+  "big_endian": false,
+  "equation": "f = 1e+06 / (PERIOD + 1) \u2192 PERIOD = 999; duty = (COMPARE + 1) / (PERIOD + 1) \u2192 COMPARE = 499",
+  "steps": [
+   {
+    "op": "read",
+    "reg": "DEVICE_ID",
+    "address": 7,
+    "value": null,
+    "expect": 161,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "read",
+    "reg": "STATUS",
+    "address": 6,
+    "value": null,
+    "expect": 1,
+    "mask": 1,
+    "page": 5
+   },
+   {
+    "op": "write",
+    "reg": "MODE",
+    "address": 0,
+    "value": 1,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "write",
+    "reg": "PERIOD_L",
+    "address": 1,
+    "value": 231,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "write",
+    "reg": "PERIOD_H",
+    "address": 2,
+    "value": 3,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "write",
+    "reg": "COMPARE_L",
+    "address": 3,
+    "value": 243,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "write",
+    "reg": "COMPARE_H",
+    "address": 4,
+    "value": 1,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "write",
+    "reg": "CONTROL",
+    "address": 5,
+    "value": 2,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "write",
+    "reg": "CONTROL",
+    "address": 5,
+    "value": 1,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   },
+   {
+    "op": "read",
+    "reg": "STATUS",
+    "address": 6,
+    "value": null,
+    "expect": null,
+    "mask": 255,
+    "page": 5
+   }
+  ],
+  "registers": [
+   {
+    "name": "MODE",
+    "address": 0,
+    "access": "R/W",
+    "reset": 0,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x00 MODE R/W 0x00 0=disabled, 1=PWM, 2=high, 3=low.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   },
+   {
+    "name": "PERIOD_L",
+    "address": 1,
+    "access": "R/W",
+    "reset": 231,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x01 PERIOD_L R/W 0xE7 PERIOD bits 7:0.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   },
+   {
+    "name": "PERIOD_H",
+    "address": 2,
+    "access": "R/W",
+    "reset": 3,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x02 PERIOD_H R/W 0x03 PERIOD bits 15:8; reset 999.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   },
+   {
+    "name": "COMPARE_L",
+    "address": 3,
+    "access": "R/W",
+    "reset": 243,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x03 COMPARE_L R/W 0xF3 COMPARE bits 7:0.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   },
+   {
+    "name": "COMPARE_H",
+    "address": 4,
+    "access": "R/W",
+    "reset": 1,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x04 COMPARE_H R/W 0x01 COMPARE bits 15:8; reset 499.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   },
+   {
+    "name": "CONTROL",
+    "address": 5,
+    "access": "R/W",
+    "reset": 0,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x05 CONTROL R/W 0x00 Bit0 ENABLE; bit1 APPLY; reserved bits zero.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   },
+   {
+    "name": "STATUS",
+    "address": 6,
+    "access": "R",
+    "reset": 1,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x06 STATUS R 0x01 Bit0 READY; bit1 ACTIVE; bit2 ERROR.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   },
+   {
+    "name": "DEVICE_ID",
+    "address": 7,
+    "access": "R",
+    "reset": 161,
+    "cite": {
+     "doc": "datasheet",
+     "page": 4,
+     "section": "Register map",
+     "quote": "0x07 DEVICE_ID R 0xA1 Fixed synthetic identifier.",
+     "verified": true,
+     "evidence": "text",
+     "figure": null,
+     "corroborated_by": [],
+     "page_reported_by_client": true
+    }
+   }
+  ],
+  "tolerance_pct": 2.0
+ },
+ "budget": {
+  "isr_cycles_gate": null
+ },
+ "rejected": [],
+ "evidence": [
+  "SDA: U2 pin 2 and A1 A4/SDA share net SDA (schematic); SDA = SDA (datasheet p2)",
+  "SCL: U2 pin 3 and A1 A5/SCL share net SCL (schematic); SCL = SCL (datasheet p2)",
+  "address 0x60: ADDR is on GND (low) on the schematic; datasheet p5: \"0x60 when ADDR=GND; 0x61 when ADDR=VDD\"",
+  "f = 1e+06 / (PERIOD + 1) \u2192 PERIOD = 999; duty = (COMPARE + 1) / (PERIOD + 1) \u2192 COMPARE = 499 (datasheet p3, datasheet p3)",
+  "timebase 1e+06 Hz (datasheet p1)",
+  "sequence of 10 register accesses from the datasheet (pages [5])"
+ ],
+ "explanation": "A1 programs WFG-100 (U2) at 0x60 over I\u00b2C: 10 register accesses in the datasheet's order. WFG-100 then makes the waveform on OUT0 (WAVE_OUT) itself; the microcontroller drives no output pin."
+}

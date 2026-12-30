@@ -1,0 +1,51 @@
+{
+ "device": "WFG-100",
+ "device_q": {"quote": "WFG-100 Programmable I²C Waveform Generator", "page": 1},
+ "bus": "i2c",
+ "addresses": [
+  {"value": "0x60", "strap_pin": "ADDR", "strap_level": "low", "quote": "0x60 when ADDR=GND; 0x61 when ADDR=VDD", "page": 5},
+  {"value": "0x61", "strap_pin": "ADDR", "strap_level": "high", "quote": "0x60 when ADDR=GND; 0x61 when ADDR=VDD", "page": 5}
+ ],
+ "registers": [
+  {"name": "MODE", "address": "0x00", "access": "R/W", "reset": "0x00", "quote": "0x00 MODE R/W 0x00 0=disabled, 1=PWM, 2=high, 3=low.", "page": 4},
+  {"name": "PERIOD_L", "address": "0x01", "access": "R/W", "reset": "0xE7", "quote": "0x01 PERIOD_L R/W 0xE7 PERIOD bits 7:0.", "page": 4},
+  {"name": "PERIOD_H", "address": "0x02", "access": "R/W", "reset": "0x03", "quote": "0x02 PERIOD_H R/W 0x03 PERIOD bits 15:8; reset 999.", "page": 4},
+  {"name": "COMPARE_L", "address": "0x03", "access": "R/W", "reset": "0xF3", "quote": "0x03 COMPARE_L R/W 0xF3 COMPARE bits 7:0.", "page": 4},
+  {"name": "COMPARE_H", "address": "0x04", "access": "R/W", "reset": "0x01", "quote": "0x04 COMPARE_H R/W 0x01 COMPARE bits 15:8; reset 499.", "page": 4},
+  {"name": "CONTROL", "address": "0x05", "access": "R/W", "reset": "0x00", "quote": "0x05 CONTROL R/W 0x00 Bit0 ENABLE; bit1 APPLY; reserved bits zero.", "page": 4},
+  {"name": "STATUS", "address": "0x06", "access": "R", "reset": "0x01", "quote": "0x06 STATUS R 0x01 Bit0 READY; bit1 ACTIVE; bit2 ERROR.", "page": 4},
+  {"name": "DEVICE_ID", "address": "0x07", "access": "R", "reset": "0xA1", "quote": "0x07 DEVICE_ID R 0xA1 Fixed synthetic identifier.", "page": 4}
+ ],
+ "pins": [
+  {"number": "1", "name": "ADDR", "direction": "input", "quote": "1 ADDR Input GND selects address 0x60; VDD selects 0x61.", "page": 2},
+  {"number": "2", "name": "SDA", "direction": "io", "quote": "2 SDA I/O I²C open-drain data; external pull-up required.", "page": 2},
+  {"number": "3", "name": "SCL", "direction": "input", "quote": "3 SCL Input I²C serial clock.", "page": 2},
+  {"number": "4", "name": "GND", "direction": "power", "quote": "4 GND Power Ground reference.", "page": 2},
+  {"number": "6", "name": "OUT0", "direction": "output", "quote": "6 OUT0 Output Programmable push-pull waveform.", "page": 2},
+  {"number": "7", "name": "RESET_N", "direction": "input", "quote": "7 RESET_N Input Active-low reset; 10 kΩ pull-up to VDD.", "page": 2},
+  {"number": "8", "name": "VDD", "direction": "power", "quote": "8 VDD Power 4.5–5.5 V supply; local decoupling required.", "page": 2}
+ ],
+ "output_pins": ["OUT0"],
+ "counter": {
+  "clock_hz": "1000000", "clock": {"quote": "Internal timebase 1 MHz nominal", "page": 1},
+  "period_name": "PERIOD", "period_regs": ["PERIOD_L", "PERIOD_H"], "period_offset": "1",
+  "freq": {"quote": "fOUT = 1,000,000 / (PERIOD + 1)", "page": 3},
+  "compare_name": "COMPARE", "compare_regs": ["COMPARE_L", "COMPARE_H"], "compare_offset": "1",
+  "duty": {"quote": "Duty (%) = 100 × (COMPARE + 1) / (PERIOD + 1)", "page": 3},
+  "byte_order": "little", "order": {"quote": "16-bit values are little-endian. Write low byte before high byte.", "page": 4},
+  "f_min_hz": "10", "f_max_hz": "10000", "range": {"quote": "Frequency 10 Hz to 10 kHz nominal", "page": 1},
+  "tolerance_pct": "2", "tolerance": {"quote": "The nominal 1 MHz timebase has ±2% tolerance", "page": 6}
+ },
+ "sequence": [
+  {"op": "read", "reg": "DEVICE_ID", "expect": "0xA1", "quote": "Read DEVICE_ID at 0x07. 0xA1 confirms synthetic device.", "page": 5},
+  {"op": "read", "reg": "STATUS", "expect": "0x01", "mask": "0x01", "quote": "Read STATUS at 0x06. READY bit = 1.", "page": 5},
+  {"op": "write", "reg": "MODE", "value": "0x01", "quote": "Write MODE=0x01. Select PWM mode.", "page": 5},
+  {"op": "write", "reg": "PERIOD_L", "value": "PERIOD[0]", "quote": "Write PERIOD_L=0xE7, PERIOD_H=0x03.", "page": 5},
+  {"op": "write", "reg": "PERIOD_H", "value": "PERIOD[1]", "quote": "Write PERIOD_L=0xE7, PERIOD_H=0x03.", "page": 5},
+  {"op": "write", "reg": "COMPARE_L", "value": "COMPARE[0]", "quote": "Write COMPARE_L=0xF3, COMPARE_H=0x01.", "page": 5},
+  {"op": "write", "reg": "COMPARE_H", "value": "COMPARE[1]", "quote": "Write COMPARE_L=0xF3, COMPARE_H=0x01.", "page": 5},
+  {"op": "write", "reg": "CONTROL", "value": "0x02", "quote": "Write CONTROL=0x02. Latch configuration.", "page": 5},
+  {"op": "write", "reg": "CONTROL", "value": "0x01", "quote": "Write CONTROL=0x01. Enable output.", "page": 5},
+  {"op": "read", "reg": "STATUS", "quote": "Read STATUS. READY=1 and ACTIVE=1 expected.", "page": 5}
+ ]
+}

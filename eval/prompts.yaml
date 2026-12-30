@@ -1,0 +1,16 @@
+# Demo prompts (DEMO_BOARDS.md "Demo prompts" + Board R) with the expected outcome. Used by `cm demo-cache` and eval/run_eval.py.
+prompts:
+  - {id: p1,  board: demo_a,          prompt: "1 kHz sine on WAVE_OUT",                        expect: {state: verified, strategy: dds_pwm_rc, pin: D9}}
+  - {id: p2,  board: demo_b,          prompt: "1 kHz sine on WAVE_OUT",                        expect: {state: verified, strategy: dds_pwm_rc, pin: D3}}
+  - {id: p3,  board: demo_a,          prompt: "500 Hz triangle on the filtered output",        expect: {state: verified, strategy: dds_pwm_rc, pin: D9}}
+  - {id: p4,  board: demo_a,          prompt: "1 kHz square wave, 50% duty, on the D9 pin",    expect: {state: verified, strategy: hwpwm_t1_mode14, pin: D9}}
+  - {id: p5,  board: demo_b,          prompt: "1 kHz square, 50% duty, on PWM_OUT",            expect: {state: verified, strategy: hwpwm_t2_mode7, pin: D3}}
+  - {id: p6,  board: demo_a,          prompt: "10 kHz sine on WAVE_OUT",                       expect: {state: rejected}}
+  - {id: p7,  board: demo_a,          prompt: "sine on D5",                                    expect: {state: rejected}}
+  - {id: p8,  board: demo_a,          prompt: "generate a waveform",                           expect: {state: needs_confirmation}}
+  - {id: p9,  board: demo_c_mismatch, prompt: "1 kHz sine on WAVE_OUT",                        expect: {state: blocked}}
+  - {id: p10, board: demo_d_no_oc,    prompt: "1 kHz sine on WAVE_OUT",                        expect: {state: rejected}}
+  - {id: r1,  board: real_uno_r3,     prompt: "1 kHz square wave, 50% duty, on D9",            expect: {state: verified, strategy: hwpwm_t1_mode14, pin: D9}}
+  - {id: r2,  board: real_uno_r3,     prompt: "1 kHz square, 50% duty, on D3",                 expect: {state: verified, strategy: hwpwm_t2_mode7, pin: D3}}
+  - {id: r3,  board: real_uno_r3,     prompt: "1 kHz sine on D9",                              expect: {state: verified, strategy: dds_pwm_rc, pin: D9, assume_external_rc: true}}
+  - {id: e1,  board: demo_e_no_mcu,   prompt: "1 kHz sine on OUT",                             expect: {state: blocked}}

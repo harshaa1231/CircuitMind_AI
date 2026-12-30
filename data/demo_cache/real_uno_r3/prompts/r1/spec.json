@@ -1,0 +1,39 @@
+{
+ "schema": "spec/v1",
+ "run_id": "r_20261124_202551_7230",
+ "raw_prompt": "1 kHz square wave, 50% duty, on D9",
+ "shape": {
+  "value": "square",
+  "status": "known",
+  "candidates": null
+ },
+ "domain": {
+  "value": "digital",
+  "status": "known",
+  "candidates": null
+ },
+ "freq_hz": {
+  "value": 1000.0,
+  "status": "known",
+  "candidates": null
+ },
+ "duty_pct": {
+  "value": 50.0,
+  "status": "known",
+  "candidates": null
+ },
+ "output_net": {
+  "value": "IO9",
+  "status": "known",
+  "candidates": null
+ },
+ "tolerances": {
+  "freq_pct": 0.5,
+  "ncc_min": 0.98,
+  "thd_max_pct": 5.0,
+  "duty_abs_pct": 0.5,
+  "amp_pct": 3.0
+ },
+ "clarification": null,
+ "parsed_by": "model"
+}

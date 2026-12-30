@@ -1,0 +1,128 @@
+{
+ "schema": "codegen/v1",
+ "run_id": "r_20261124_202532_d7eb",
+ "generator": "llm",
+ "model": "gemini-3.5-flash-lite",
+ "attempt": 1,
+ "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nvoid setup() {\n  DDRB |= _BV(DDB1);\n  TCCR1A = 0;\n  TCCR1B = 0;\n  ICR1 = 15999;\n  OCR1A = 7999;\n  TCCR1A = _BV(COM1A1) | _BV(WGM11);\n  TCCR1B = _BV(WGM13) | _BV(WGM12) | _BV(CS10);\n}\n\nvoid loop() {\n}",
+ "lint": [
+  {
+   "rule": "ASSIGN_TCCR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "DDR_SET",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_CORE_IO_ON_OUTPUT_PIN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "ISR_VECTOR_MATCHES_PLAN",
+   "pass": true,
+   "detail": "hardware PWM: no ISR required"
+  },
+  {
+   "rule": "LUT_CLAMPED",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "PROGMEM_LUT",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "TOP_BEFORE_CLOCK",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_DELAY_IN_ISR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "CONSTANTS_MATCH_PLAN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "SOURCE_POLICY",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "explanations": [
+  {
+   "lines": [
+    6
+   ],
+   "text": "The Data Direction Register bit DDB1 for the OC1A output pin must be set to enable the output driver.",
+   "cites": [
+    "reg:DDRB",
+    "rule:OC_PIN_NEEDS_DDR"
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "text": "TCCR1A and TCCR1B are assigned with = to clear presets left by Arduino init.",
+   "cites": [
+    "reg:TCCR1A",
+    "reg:TCCR1B"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "text": "ICR1 is set to 15999 to establish TOP for mode 14.",
+   "cites": [
+    "reg:ICR1L",
+    "reg:ICR1H"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "text": "OCR1A is set to 7999 to establish a 50% duty cycle.",
+   "cites": [
+    "reg:OCR1AL",
+    "reg:OCR1AH"
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "text": "TCCR1A is assigned with = to set COM1A1 for non-inverting PWM and WGM11 for fast PWM mode 14.",
+   "cites": [
+    "reg:TCCR1A"
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "text": "TCCR1B is assigned with = to set WGM13 and WGM12 for fast PWM mode 14, and CS10 with prescaler 1, starting the clock last.",
+   "cites": [
+    "reg:TCCR1B"
+   ]
+  }
+ ],
+ "signature": {
+  "alg": "HMAC-SHA256",
+  "sketch_sha256": "267cdfd3e639a38a5d4afd265f81177013d42a2902b0936ba8a345ecab2bfc6c",
+  "plan_sha256": "6bde195f2dda275f707ac3f0cc0bd3eb04be1073f1dca6fdc0088de665d2d820",
+  "expires": "2026-11-24T20:40:32Z",
+  "mac": "d7e0e8e9b5541b58939b7664c8674d4b0143503a260b2a30386e3ec687b1a076"
+ }
+}

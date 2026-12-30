@@ -1,0 +1,1662 @@
+{
+ "schema": "board_graph/v1",
+ "run_id": "r_20261124_202532_dba5",
+ "directed": false,
+ "multigraph": false,
+ "graph": {},
+ "nodes": [
+  {
+   "type": "component",
+   "label": "U1",
+   "attrs": {
+    "part": "ATmega328P-PU",
+    "value": null
+   },
+   "id": "comp:U1"
+  },
+  {
+   "type": "pin",
+   "label": "U1.1",
+   "attrs": {
+    "name": "PC6",
+    "status": "known"
+   },
+   "id": "pin:U1.1"
+  },
+  {
+   "type": "net",
+   "label": "RESET",
+   "attrs": {},
+   "id": "net:RESET"
+  },
+  {
+   "type": "pin",
+   "label": "U1.2",
+   "attrs": {
+    "name": "PD0",
+    "status": "known"
+   },
+   "id": "pin:U1.2"
+  },
+  {
+   "type": "pin",
+   "label": "U1.3",
+   "attrs": {
+    "name": "PD1",
+    "status": "known"
+   },
+   "id": "pin:U1.3"
+  },
+  {
+   "type": "pin",
+   "label": "U1.4",
+   "attrs": {
+    "name": "PD2",
+    "status": "known"
+   },
+   "id": "pin:U1.4"
+  },
+  {
+   "type": "pin",
+   "label": "U1.5",
+   "attrs": {
+    "name": "PD3",
+    "status": "known"
+   },
+   "id": "pin:U1.5"
+  },
+  {
+   "type": "peripheral",
+   "label": "OC2B",
+   "attrs": {
+    "cite_page": 97
+   },
+   "id": "periph:OC2B"
+  },
+  {
+   "type": "register",
+   "label": "TCCR2A",
+   "attrs": {},
+   "id": "reg:TCCR2A"
+  },
+  {
+   "type": "register",
+   "label": "TCCR2B",
+   "attrs": {},
+   "id": "reg:TCCR2B"
+  },
+  {
+   "type": "register",
+   "label": "OCR2A",
+   "attrs": {},
+   "id": "reg:OCR2A"
+  },
+  {
+   "type": "register",
+   "label": "OCR2B",
+   "attrs": {},
+   "id": "reg:OCR2B"
+  },
+  {
+   "type": "register",
+   "label": "TIMSK2",
+   "attrs": {},
+   "id": "reg:TIMSK2"
+  },
+  {
+   "type": "register",
+   "label": "DDRD",
+   "attrs": {},
+   "id": "reg:DDRD"
+  },
+  {
+   "type": "pin",
+   "label": "U1.6",
+   "attrs": {
+    "name": "PD4",
+    "status": "known"
+   },
+   "id": "pin:U1.6"
+  },
+  {
+   "type": "pin",
+   "label": "U1.7",
+   "attrs": {
+    "name": "VCC",
+    "status": "known"
+   },
+   "id": "pin:U1.7"
+  },
+  {
+   "type": "net",
+   "label": "VCC",
+   "attrs": {},
+   "id": "net:VCC"
+  },
+  {
+   "type": "pin",
+   "label": "U1.8",
+   "attrs": {
+    "name": "GND",
+    "status": "known"
+   },
+   "id": "pin:U1.8"
+  },
+  {
+   "type": "net",
+   "label": "GND",
+   "attrs": {},
+   "id": "net:GND"
+  },
+  {
+   "type": "pin",
+   "label": "U1.9",
+   "attrs": {
+    "name": "PB6",
+    "status": "known"
+   },
+   "id": "pin:U1.9"
+  },
+  {
+   "type": "net",
+   "label": "XTAL1",
+   "attrs": {},
+   "id": "net:XTAL1"
+  },
+  {
+   "type": "pin",
+   "label": "U1.10",
+   "attrs": {
+    "name": "PB7",
+    "status": "known"
+   },
+   "id": "pin:U1.10"
+  },
+  {
+   "type": "net",
+   "label": "XTAL2",
+   "attrs": {},
+   "id": "net:XTAL2"
+  },
+  {
+   "type": "pin",
+   "label": "U1.11",
+   "attrs": {
+    "name": "PD5",
+    "status": "known"
+   },
+   "id": "pin:U1.11"
+  },
+  {
+   "type": "peripheral",
+   "label": "OC0B",
+   "attrs": {
+    "cite_page": 97
+   },
+   "id": "periph:OC0B"
+  },
+  {
+   "type": "pin",
+   "label": "U1.12",
+   "attrs": {
+    "name": "PD6",
+    "status": "known"
+   },
+   "id": "pin:U1.12"
+  },
+  {
+   "type": "peripheral",
+   "label": "OC0A",
+   "attrs": {
+    "cite_page": 97
+   },
+   "id": "periph:OC0A"
+  },
+  {
+   "type": "pin",
+   "label": "U1.13",
+   "attrs": {
+    "name": "PD7",
+    "status": "known"
+   },
+   "id": "pin:U1.13"
+  },
+  {
+   "type": "pin",
+   "label": "U1.14",
+   "attrs": {
+    "name": "PB0",
+    "status": "known"
+   },
+   "id": "pin:U1.14"
+  },
+  {
+   "type": "pin",
+   "label": "U1.15",
+   "attrs": {
+    "name": "PB1",
+    "status": "known"
+   },
+   "id": "pin:U1.15"
+  },
+  {
+   "type": "net",
+   "label": "PWM_OUT",
+   "attrs": {},
+   "id": "net:PWM_OUT"
+  },
+  {
+   "type": "peripheral",
+   "label": "OC1A",
+   "attrs": {
+    "cite_page": 91
+   },
+   "id": "periph:OC1A"
+  },
+  {
+   "type": "register",
+   "label": "TCCR1A",
+   "attrs": {},
+   "id": "reg:TCCR1A"
+  },
+  {
+   "type": "register",
+   "label": "TCCR1B",
+   "attrs": {},
+   "id": "reg:TCCR1B"
+  },
+  {
+   "type": "register",
+   "label": "OCR1AL",
+   "attrs": {},
+   "id": "reg:OCR1AL"
+  },
+  {
+   "type": "register",
+   "label": "OCR1AH",
+   "attrs": {},
+   "id": "reg:OCR1AH"
+  },
+  {
+   "type": "register",
+   "label": "ICR1L",
+   "attrs": {},
+   "id": "reg:ICR1L"
+  },
+  {
+   "type": "register",
+   "label": "ICR1H",
+   "attrs": {},
+   "id": "reg:ICR1H"
+  },
+  {
+   "type": "register",
+   "label": "TIMSK1",
+   "attrs": {},
+   "id": "reg:TIMSK1"
+  },
+  {
+   "type": "register",
+   "label": "DDRB",
+   "attrs": {},
+   "id": "reg:DDRB"
+  },
+  {
+   "type": "pin",
+   "label": "U1.16",
+   "attrs": {
+    "name": "PB2",
+    "status": "known"
+   },
+   "id": "pin:U1.16"
+  },
+  {
+   "type": "peripheral",
+   "label": "OC1B",
+   "attrs": {
+    "cite_page": 91
+   },
+   "id": "periph:OC1B"
+  },
+  {
+   "type": "register",
+   "label": "OCR1BL",
+   "attrs": {},
+   "id": "reg:OCR1BL"
+  },
+  {
+   "type": "register",
+   "label": "OCR1BH",
+   "attrs": {},
+   "id": "reg:OCR1BH"
+  },
+  {
+   "type": "pin",
+   "label": "U1.17",
+   "attrs": {
+    "name": "PB3",
+    "status": "known"
+   },
+   "id": "pin:U1.17"
+  },
+  {
+   "type": "net",
+   "label": "MOSI",
+   "attrs": {},
+   "id": "net:MOSI"
+  },
+  {
+   "type": "peripheral",
+   "label": "OC2A",
+   "attrs": {
+    "cite_page": 91
+   },
+   "id": "periph:OC2A"
+  },
+  {
+   "type": "pin",
+   "label": "U1.18",
+   "attrs": {
+    "name": "PB4",
+    "status": "known"
+   },
+   "id": "pin:U1.18"
+  },
+  {
+   "type": "net",
+   "label": "MISO",
+   "attrs": {},
+   "id": "net:MISO"
+  },
+  {
+   "type": "pin",
+   "label": "U1.19",
+   "attrs": {
+    "name": "PB5",
+    "status": "known"
+   },
+   "id": "pin:U1.19"
+  },
+  {
+   "type": "net",
+   "label": "SCK",
+   "attrs": {},
+   "id": "net:SCK"
+  },
+  {
+   "type": "pin",
+   "label": "U1.20",
+   "attrs": {
+    "name": "AVCC",
+    "status": "known"
+   },
+   "id": "pin:U1.20"
+  },
+  {
+   "type": "pin",
+   "label": "U1.21",
+   "attrs": {
+    "name": "AREF",
+    "status": "known"
+   },
+   "id": "pin:U1.21"
+  },
+  {
+   "type": "net",
+   "label": "AREF",
+   "attrs": {},
+   "id": "net:AREF"
+  },
+  {
+   "type": "pin",
+   "label": "U1.22",
+   "attrs": {
+    "name": "GND",
+    "status": "known"
+   },
+   "id": "pin:U1.22"
+  },
+  {
+   "type": "pin",
+   "label": "U1.23",
+   "attrs": {
+    "name": "PC0",
+    "status": "known"
+   },
+   "id": "pin:U1.23"
+  },
+  {
+   "type": "net",
+   "label": "BTN_MODE",
+   "attrs": {},
+   "id": "net:BTN_MODE"
+  },
+  {
+   "type": "pin",
+   "label": "U1.24",
+   "attrs": {
+    "name": "PC1",
+    "status": "known"
+   },
+   "id": "pin:U1.24"
+  },
+  {
+   "type": "pin",
+   "label": "U1.25",
+   "attrs": {
+    "name": "PC2",
+    "status": "known"
+   },
+   "id": "pin:U1.25"
+  },
+  {
+   "type": "pin",
+   "label": "U1.26",
+   "attrs": {
+    "name": "PC3",
+    "status": "known"
+   },
+   "id": "pin:U1.26"
+  },
+  {
+   "type": "pin",
+   "label": "U1.27",
+   "attrs": {
+    "name": "PC4",
+    "status": "known"
+   },
+   "id": "pin:U1.27"
+  },
+  {
+   "type": "pin",
+   "label": "U1.28",
+   "attrs": {
+    "name": "PC5",
+    "status": "known"
+   },
+   "id": "pin:U1.28"
+  },
+  {
+   "type": "component",
+   "label": "R1",
+   "attrs": {
+    "part": null,
+    "value": "1k"
+   },
+   "id": "comp:R1"
+  },
+  {
+   "type": "pin",
+   "label": "R1.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:R1.1"
+  },
+  {
+   "type": "pin",
+   "label": "R1.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:R1.2"
+  },
+  {
+   "type": "net",
+   "label": "WAVE_OUT",
+   "attrs": {},
+   "id": "net:WAVE_OUT"
+  },
+  {
+   "type": "component",
+   "label": "R2",
+   "attrs": {
+    "part": null,
+    "value": "10k"
+   },
+   "id": "comp:R2"
+  },
+  {
+   "type": "pin",
+   "label": "R2.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:R2.1"
+  },
+  {
+   "type": "pin",
+   "label": "R2.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:R2.2"
+  },
+  {
+   "type": "component",
+   "label": "C1",
+   "attrs": {
+    "part": null,
+    "value": "100n"
+   },
+   "id": "comp:C1"
+  },
+  {
+   "type": "pin",
+   "label": "C1.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C1.1"
+  },
+  {
+   "type": "pin",
+   "label": "C1.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C1.2"
+  },
+  {
+   "type": "component",
+   "label": "C2",
+   "attrs": {
+    "part": null,
+    "value": "22p"
+   },
+   "id": "comp:C2"
+  },
+  {
+   "type": "pin",
+   "label": "C2.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C2.1"
+  },
+  {
+   "type": "pin",
+   "label": "C2.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C2.2"
+  },
+  {
+   "type": "component",
+   "label": "C3",
+   "attrs": {
+    "part": null,
+    "value": "22p"
+   },
+   "id": "comp:C3"
+  },
+  {
+   "type": "pin",
+   "label": "C3.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C3.1"
+  },
+  {
+   "type": "pin",
+   "label": "C3.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C3.2"
+  },
+  {
+   "type": "component",
+   "label": "C4",
+   "attrs": {
+    "part": null,
+    "value": "100n"
+   },
+   "id": "comp:C4"
+  },
+  {
+   "type": "pin",
+   "label": "C4.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C4.1"
+  },
+  {
+   "type": "pin",
+   "label": "C4.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C4.2"
+  },
+  {
+   "type": "component",
+   "label": "C5",
+   "attrs": {
+    "part": null,
+    "value": "100n"
+   },
+   "id": "comp:C5"
+  },
+  {
+   "type": "pin",
+   "label": "C5.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C5.1"
+  },
+  {
+   "type": "pin",
+   "label": "C5.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C5.2"
+  },
+  {
+   "type": "component",
+   "label": "C6",
+   "attrs": {
+    "part": null,
+    "value": "100n"
+   },
+   "id": "comp:C6"
+  },
+  {
+   "type": "pin",
+   "label": "C6.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C6.1"
+  },
+  {
+   "type": "pin",
+   "label": "C6.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:C6.2"
+  },
+  {
+   "type": "component",
+   "label": "Y1",
+   "attrs": {
+    "part": null,
+    "value": "16MHz"
+   },
+   "id": "comp:Y1"
+  },
+  {
+   "type": "pin",
+   "label": "Y1.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:Y1.1"
+  },
+  {
+   "type": "pin",
+   "label": "Y1.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:Y1.2"
+  },
+  {
+   "type": "component",
+   "label": "J1",
+   "attrs": {
+    "part": "ISP",
+    "value": null
+   },
+   "id": "comp:J1"
+  },
+  {
+   "type": "pin",
+   "label": "J1.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J1.1"
+  },
+  {
+   "type": "pin",
+   "label": "J1.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J1.2"
+  },
+  {
+   "type": "pin",
+   "label": "J1.3",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J1.3"
+  },
+  {
+   "type": "pin",
+   "label": "J1.4",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J1.4"
+  },
+  {
+   "type": "pin",
+   "label": "J1.5",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J1.5"
+  },
+  {
+   "type": "pin",
+   "label": "J1.6",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J1.6"
+  },
+  {
+   "type": "component",
+   "label": "J2",
+   "attrs": {
+    "part": "OUT",
+    "value": null
+   },
+   "id": "comp:J2"
+  },
+  {
+   "type": "pin",
+   "label": "J2.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J2.1"
+  },
+  {
+   "type": "pin",
+   "label": "J2.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:J2.2"
+  },
+  {
+   "type": "component",
+   "label": "$SW1",
+   "attrs": {
+    "part": "MODE",
+    "value": null
+   },
+   "id": "comp:$SW1"
+  },
+  {
+   "type": "pin",
+   "label": "$SW1.1",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:$SW1.1"
+  },
+  {
+   "type": "pin",
+   "label": "$SW1.2",
+   "attrs": {
+    "name": null,
+    "status": "known"
+   },
+   "id": "pin:$SW1.2"
+  },
+  {
+   "type": "subsystem",
+   "label": "power",
+   "attrs": {
+    "params": {
+     "decoupling_caps": 2
+    }
+   },
+   "id": "sub:power"
+  },
+  {
+   "type": "subsystem",
+   "label": "clock",
+   "attrs": {
+    "params": {
+     "f_cpu_hz": 16000000.0,
+     "source": "16MHz"
+    }
+   },
+   "id": "sub:clock"
+  },
+  {
+   "type": "subsystem",
+   "label": "reset",
+   "attrs": {
+    "params": {
+     "pullup": "R2"
+    }
+   },
+   "id": "sub:reset"
+  },
+  {
+   "type": "subsystem",
+   "label": "programming",
+   "attrs": {
+    "params": {
+     "interface": "ISP"
+    }
+   },
+   "id": "sub:programming_J1"
+  },
+  {
+   "type": "subsystem",
+   "label": "rc_lowpass",
+   "attrs": {
+    "params": {
+     "drive_pin": "pin:U1.15",
+     "node": "WAVE_OUT",
+     "drive_net": "PWM_OUT",
+     "r_ohm": 1000.0,
+     "c_f": 1.0000000000000001e-07,
+     "fc_hz": 1591.55
+    }
+   },
+   "id": "sub:output_stage"
+  },
+  {
+   "type": "subsystem",
+   "label": "connector",
+   "attrs": {
+    "params": {}
+   },
+   "id": "sub:connector_J2"
+  }
+ ],
+ "links": [
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.2"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.3"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.4"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.5"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.6"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.7"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.8"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.9"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.10"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.11"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.12"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.13"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.14"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.15"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.16"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.17"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.18"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.19"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.20"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.21"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.22"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.23"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.24"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.25"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.26"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.27"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:U1",
+   "target": "pin:U1.28"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.1",
+   "target": "net:RESET"
+  },
+  {
+   "type": "PART_OF",
+   "source": "pin:U1.1",
+   "target": "sub:reset"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:RESET",
+   "target": "pin:R2.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:RESET",
+   "target": "pin:J1.5"
+  },
+  {
+   "type": "PART_OF",
+   "source": "net:RESET",
+   "target": "sub:reset"
+  },
+  {
+   "type": "SUPPORTS_FUNCTION",
+   "source": "pin:U1.5",
+   "target": "periph:OC2B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC2B",
+   "target": "reg:TCCR2A"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC2B",
+   "target": "reg:TCCR2B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC2B",
+   "target": "reg:OCR2A"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC2B",
+   "target": "reg:OCR2B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC2B",
+   "target": "reg:TIMSK2"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC2B",
+   "target": "reg:DDRD"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:TCCR2A",
+   "target": "periph:OC2A"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:TCCR2B",
+   "target": "periph:OC2A"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:OCR2A",
+   "target": "periph:OC2A"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:TIMSK2",
+   "target": "periph:OC2A"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.7",
+   "target": "net:VCC"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:VCC",
+   "target": "pin:U1.20"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:VCC",
+   "target": "pin:R2.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:VCC",
+   "target": "pin:C4.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:VCC",
+   "target": "pin:C5.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:VCC",
+   "target": "pin:J1.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "net:VCC",
+   "target": "sub:power"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.8",
+   "target": "net:GND"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:U1.22"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:C1.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:C2.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:C3.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:C4.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:C5.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:C6.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:J1.6"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:J2.2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:GND",
+   "target": "pin:$SW1.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "net:GND",
+   "target": "sub:power"
+  },
+  {
+   "type": "PART_OF",
+   "source": "net:GND",
+   "target": "sub:connector_J2"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.9",
+   "target": "net:XTAL1"
+  },
+  {
+   "type": "PART_OF",
+   "source": "pin:U1.9",
+   "target": "sub:clock"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:XTAL1",
+   "target": "pin:C2.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:XTAL1",
+   "target": "pin:Y1.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.10",
+   "target": "net:XTAL2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "pin:U1.10",
+   "target": "sub:clock"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:XTAL2",
+   "target": "pin:C3.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:XTAL2",
+   "target": "pin:Y1.2"
+  },
+  {
+   "type": "SUPPORTS_FUNCTION",
+   "source": "pin:U1.11",
+   "target": "periph:OC0B"
+  },
+  {
+   "type": "SUPPORTS_FUNCTION",
+   "source": "pin:U1.12",
+   "target": "periph:OC0A"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.15",
+   "target": "net:PWM_OUT"
+  },
+  {
+   "type": "SUPPORTS_FUNCTION",
+   "source": "pin:U1.15",
+   "target": "periph:OC1A"
+  },
+  {
+   "type": "PART_OF",
+   "source": "pin:U1.15",
+   "target": "sub:output_stage"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:PWM_OUT",
+   "target": "pin:R1.1"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:TCCR1A"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:TCCR1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:OCR1AL"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:OCR1AH"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:ICR1L"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:ICR1H"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:TIMSK1"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1A",
+   "target": "reg:DDRB"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:TCCR1A",
+   "target": "periph:OC1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:TCCR1B",
+   "target": "periph:OC1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:ICR1L",
+   "target": "periph:OC1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:ICR1H",
+   "target": "periph:OC1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:TIMSK1",
+   "target": "periph:OC1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:DDRB",
+   "target": "periph:OC1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "reg:DDRB",
+   "target": "periph:OC2A"
+  },
+  {
+   "type": "SUPPORTS_FUNCTION",
+   "source": "pin:U1.16",
+   "target": "periph:OC1B"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1B",
+   "target": "reg:OCR1BL"
+  },
+  {
+   "type": "USES_REGISTER",
+   "source": "periph:OC1B",
+   "target": "reg:OCR1BH"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.17",
+   "target": "net:MOSI"
+  },
+  {
+   "type": "SUPPORTS_FUNCTION",
+   "source": "pin:U1.17",
+   "target": "periph:OC2A"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:MOSI",
+   "target": "pin:J1.4"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.18",
+   "target": "net:MISO"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:MISO",
+   "target": "pin:J1.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.19",
+   "target": "net:SCK"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:SCK",
+   "target": "pin:J1.3"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.21",
+   "target": "net:AREF"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:AREF",
+   "target": "pin:C6.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:U1.23",
+   "target": "net:BTN_MODE"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:BTN_MODE",
+   "target": "pin:$SW1.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:R1",
+   "target": "pin:R1.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:R1",
+   "target": "pin:R1.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:R1",
+   "target": "sub:output_stage"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "pin:R1.2",
+   "target": "net:WAVE_OUT"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:WAVE_OUT",
+   "target": "pin:C1.1"
+  },
+  {
+   "type": "CONNECTED_TO",
+   "source": "net:WAVE_OUT",
+   "target": "pin:J2.1"
+  },
+  {
+   "type": "PART_OF",
+   "source": "net:WAVE_OUT",
+   "target": "sub:output_stage"
+  },
+  {
+   "type": "PART_OF",
+   "source": "net:WAVE_OUT",
+   "target": "sub:connector_J2"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:R2",
+   "target": "pin:R2.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:R2",
+   "target": "pin:R2.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:R2",
+   "target": "sub:reset"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C1",
+   "target": "pin:C1.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C1",
+   "target": "pin:C1.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:C1",
+   "target": "sub:output_stage"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C2",
+   "target": "pin:C2.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C2",
+   "target": "pin:C2.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:C2",
+   "target": "sub:clock"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C3",
+   "target": "pin:C3.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C3",
+   "target": "pin:C3.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:C3",
+   "target": "sub:clock"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C4",
+   "target": "pin:C4.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C4",
+   "target": "pin:C4.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:C4",
+   "target": "sub:power"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C5",
+   "target": "pin:C5.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C5",
+   "target": "pin:C5.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:C5",
+   "target": "sub:power"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C6",
+   "target": "pin:C6.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:C6",
+   "target": "pin:C6.2"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:Y1",
+   "target": "pin:Y1.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:Y1",
+   "target": "pin:Y1.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:Y1",
+   "target": "sub:clock"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J1",
+   "target": "pin:J1.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J1",
+   "target": "pin:J1.2"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J1",
+   "target": "pin:J1.3"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J1",
+   "target": "pin:J1.4"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J1",
+   "target": "pin:J1.5"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J1",
+   "target": "pin:J1.6"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:J1",
+   "target": "sub:programming_J1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J2",
+   "target": "pin:J2.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:J2",
+   "target": "pin:J2.2"
+  },
+  {
+   "type": "PART_OF",
+   "source": "comp:J2",
+   "target": "sub:connector_J2"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:$SW1",
+   "target": "pin:$SW1.1"
+  },
+  {
+   "type": "HAS_PIN",
+   "source": "comp:$SW1",
+   "target": "pin:$SW1.2"
+  }
+ ]
+}

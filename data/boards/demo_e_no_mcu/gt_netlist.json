@@ -1,0 +1,396 @@
+{
+ "schema": "netlist/v1",
+ "run_id": "gt_demo_e_no_mcu",
+ "components": [
+  {
+   "refdes": "C1",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "TRIG",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C2",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "CV",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R1",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "VCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "DIS",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R2",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "DIS",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "TRIG",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "U1",
+   "part": {
+    "value": "NE555P",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "GND_1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "TRIG_2",
+     "net": {
+      "value": "TRIG",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "OUT_3",
+     "net": {
+      "value": "OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "~{RST}_4",
+     "net": {
+      "value": "VCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "CONT_5",
+     "net": {
+      "value": "CV",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "THRES_6",
+     "net": {
+      "value": "TRIG",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "DISCH_7",
+     "net": {
+      "value": "DIS",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "VCC_8",
+     "net": {
+      "value": "VCC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  }
+ ],
+ "nets": [
+  {
+   "name": "CV",
+   "kind": "signal",
+   "members": [
+    [
+     "C2",
+     "1"
+    ],
+    [
+     "U1",
+     "5"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "DIS",
+   "kind": "signal",
+   "members": [
+    [
+     "R1",
+     "2"
+    ],
+    [
+     "R2",
+     "1"
+    ],
+    [
+     "U1",
+     "7"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "OUT",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "3"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "TRIG",
+   "kind": "signal",
+   "members": [
+    [
+     "C1",
+     "1"
+    ],
+    [
+     "R2",
+     "2"
+    ],
+    [
+     "U1",
+     "2"
+    ],
+    [
+     "U1",
+     "6"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "GND",
+   "kind": "ground",
+   "members": [
+    [
+     "C1",
+     "2"
+    ],
+    [
+     "C2",
+     "2"
+    ],
+    [
+     "U1",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "VCC",
+   "kind": "power",
+   "members": [
+    [
+     "R1",
+     "1"
+    ],
+    [
+     "U1",
+     "4"
+    ],
+    [
+     "U1",
+     "8"
+    ]
+   ],
+   "label_seen": true
+  }
+ ],
+ "target": null,
+ "other_programmable": [],
+ "disputes": [],
+ "validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "stats": {
+  "calls": 0,
+  "passes": [],
+  "models": {}
+ }
+}

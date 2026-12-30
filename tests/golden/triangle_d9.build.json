@@ -1,0 +1,7 @@
+{
+ "flash_bytes": 918,
+ "ram_bytes": 17,
+ "hex_sha256": "c07ba5519f31e4c3d95b544f2c81008baec60e4dc60539d1d874b5c9a0f62d69",
+ "toolchain": "avr-gcc 7.3.0 + core.a (ArduinoCore-avr 1.8.8)",
+ "compile_ms": 144
+}

@@ -1,0 +1,3 @@
+device_facts: library (cached)
+netlist from <repo>/runs/demo_netlists/demo_a.json (VLM parse, models see run log)
+D5 (PD5/OC0B): Timer0 drives millis()/delay() in the Arduino core; D5 is not connected to the output stage on this board.

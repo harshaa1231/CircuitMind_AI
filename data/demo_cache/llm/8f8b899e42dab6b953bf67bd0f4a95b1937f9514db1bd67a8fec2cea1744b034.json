@@ -1,0 +1,54 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "g1",
+ "response": {
+  "explanations": [
+   {
+    "cites": [
+     "rule:OC_PIN_NEEDS_DDR"
+    ],
+    "lines": [
+     6
+    ],
+    "text": "The Data Direction Register (DDR) bit corresponding to the OC1A or OC1B pin must be set in order to enable the output driver."
+   },
+   {
+    "cites": [
+     "reg:TCCR1A",
+     "reg:TCCR1B"
+    ],
+    "lines": [
+     7,
+     8
+    ],
+    "text": "Configure timers by ASSIGNING TCCRnA and TCCRnB with equals to clear previous preset values."
+   },
+   {
+    "cites": [
+     "reg:ICR1L",
+     "reg:ICR1H",
+     "reg:OCR1AL",
+     "reg:OCR1AH"
+    ],
+    "lines": [
+     9,
+     10
+    ],
+    "text": "Write the TOP register (ICR1) before the register that starts the clock."
+   },
+   {
+    "cites": [
+     "reg:TCCR1A",
+     "reg:TCCR1B"
+    ],
+    "lines": [
+     11,
+     12
+    ],
+    "text": "Configure TCCR1A and TCCR1B to set Fast PWM mode 14 with prescaler 1 and non-inverting output on OC1A, starting the clock last."
+   }
+  ],
+  "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nvoid setup() {\n  DDRB |= _BV(DDB1);\n  TCCR1A = 0;\n  TCCR1B = 0;\n  ICR1 = 15999;\n  OCR1A = 7999;\n  TCCR1A = _BV(COM1A1) | _BV(WGM11);\n  TCCR1B = _BV(WGM13) | _BV(WGM12) | _BV(CS10);\n}\n\nvoid loop() {}"
+ },
+ "task": "GEN"
+}

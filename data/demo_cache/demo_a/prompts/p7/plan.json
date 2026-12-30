@@ -1,0 +1,29 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202532_a4d0",
+ "status": "rejected",
+ "reason": "D5 (PD5/OC0B): Timer0 drives millis()/delay() in the Arduino core; D5 is not connected to the output stage on this board.",
+ "strategy": null,
+ "waveform": null,
+ "output": null,
+ "timer": null,
+ "carrier_hz": null,
+ "dds": null,
+ "hwpwm": null,
+ "rc": null,
+ "budget": {
+  "isr_cycles_gate": null
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [],
+ "explanation": "D5 (PD5/OC0B): Timer0 drives millis()/delay() in the Arduino core; D5 is not connected to the output stage on this board."
+}

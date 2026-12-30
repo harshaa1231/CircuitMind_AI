@@ -1,0 +1,18 @@
+{
+ "args": [
+  "--shape",
+  "sawtooth",
+  "--f0",
+  "1000"
+ ],
+ "metrics": {
+  "freq_zero_cross_hz": 999.98768,
+  "ncc": 0.99816,
+  "frequency_hz": 999.98768,
+  "freq_err_pct": 0.00123,
+  "carrier_hz": 62500.0,
+  "edge_write_agreement_max_cycles": 1.0,
+  "periods_K": 40.0,
+  "isr_cycles_max": 115.0
+ }
+}

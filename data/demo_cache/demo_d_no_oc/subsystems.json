@@ -1,0 +1,84 @@
+{
+ "schema": "subsystems/v1",
+ "run_id": "schematic",
+ "subsystems": [
+  {
+   "id": "sub:power",
+   "kind": "power",
+   "members": [
+    "net:GND",
+    "net:VCC",
+    "comp:C4",
+    "comp:C5"
+   ],
+   "params": {
+    "decoupling_caps": 2
+   },
+   "rule": "power/ground nets + caps from power to ground"
+  },
+  {
+   "id": "sub:clock",
+   "kind": "clock",
+   "members": [
+    "comp:Y1",
+    "pin:U1.9",
+    "pin:U1.10",
+    "comp:C2",
+    "comp:C3"
+   ],
+   "params": {
+    "f_cpu_hz": 16000000.0,
+    "source": "16MHz"
+   },
+   "rule": "crystal/resonator across XTAL1/XTAL2 (+ load caps to GND)"
+  },
+  {
+   "id": "sub:reset",
+   "kind": "reset",
+   "members": [
+    "pin:U1.1",
+    "net:RESET",
+    "comp:R2"
+   ],
+   "params": {
+    "pullup": "R2"
+   },
+   "rule": "RESET pin net + pull-up R + cap"
+  },
+  {
+   "id": "sub:programming_J1",
+   "kind": "programming",
+   "members": [
+    "comp:J1"
+   ],
+   "params": {
+    "interface": "ISP"
+   },
+   "rule": "2x3 header with MISO, MOSI, SCK, RESET"
+  },
+  {
+   "id": "sub:user_input_SW1",
+   "kind": "user_input",
+   "members": [
+    "comp:SW1",
+    "pin:U1.23"
+   ],
+   "params": {
+    "pull": "internal pull-up assumed"
+   },
+   "rule": "switch between MCU pin and ground"
+  },
+  {
+   "id": "sub:connector_J2",
+   "kind": "connector",
+   "members": [
+    "comp:J2",
+    "net:WAVE_OUT",
+    "net:GND"
+   ],
+   "params": {},
+   "rule": "J* not otherwise classified"
+  }
+ ],
+ "overview": null
+}

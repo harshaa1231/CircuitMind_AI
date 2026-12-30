@@ -1,0 +1,24 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "s1",
+ "response": {
+  "clarification": null,
+  "duty_pct": {
+   "status": "known",
+   "value": 50.0
+  },
+  "freq_hz": {
+   "status": "known",
+   "value": 1000.0
+  },
+  "output_net": {
+   "status": "known",
+   "value": "IO9"
+  },
+  "shape": {
+   "status": "known",
+   "value": "square"
+  }
+ },
+ "task": "SPEC"
+}

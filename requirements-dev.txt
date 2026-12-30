@@ -1,0 +1,7 @@
+-r services/api/requirements.txt
+numpy==2.5.5
+pytest==9.2.0
+mcp==2.3.0
+pip-audit
+modal==1.6.4  # deploy CLI (infra/modal); not needed at runtime
+python-dotenv==1.2.1  # modal secret create --from-dotenv (scripts/deploy_modal.sh)

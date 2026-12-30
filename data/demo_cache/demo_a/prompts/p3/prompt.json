@@ -1,0 +1,9 @@
+{
+ "id": "p3",
+ "prompt": "500 Hz triangle on the filtered output",
+ "expect": {
+  "state": "verified",
+  "strategy": "dds_pwm_rc",
+  "pin": "D9"
+ }
+}

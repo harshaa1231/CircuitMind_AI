@@ -1,0 +1,14 @@
+# circuitmind-api (pinned). numpy is used directly by the resistor-DAC solver (cm/graph/dac.py); no scipy.
+fastapi==0.165.0
+starlette==1.10.0
+uvicorn==0.54.0
+pydantic==2.14.4
+google-genai==3.6.1
+httpx==0.28.1
+pymupdf==2.1
+numpy==2.5.5
+networkx==3.7
+Jinja2==3.1.6
+PyYAML==6.0.4
+python-multipart==0.0.34
+anthropic==2.14.0

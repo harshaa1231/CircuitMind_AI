@@ -1,0 +1,286 @@
+{
+ "addresses": [
+  {
+   "page": 2,
+   "quote": "1 ADDR Input GND selects address 0x60; VDD selects 0x61.",
+   "strap_level": "low",
+   "strap_pin": "ADDR",
+   "value": "0x60"
+  },
+  {
+   "page": 2,
+   "quote": "1 ADDR Input GND selects address 0x60; VDD selects 0x61.",
+   "strap_level": "high",
+   "strap_pin": "ADDR",
+   "value": "0x61"
+  }
+ ],
+ "bus": "i2c",
+ "counter": {
+  "byte_order": "little",
+  "clock": {
+   "page": 1,
+   "quote": "Internal timebase 1 MHz nominal"
+  },
+  "clock_hz": "1000000",
+  "compare_name": "COMPARE",
+  "compare_offset": "1",
+  "compare_regs": [
+   "COMPARE_L",
+   "COMPARE_H"
+  ],
+  "duty": {
+   "page": 3,
+   "quote": "Duty (%) = 100 \u00d7 (COMPARE + 1) / (PERIOD + 1)"
+  },
+  "f_max_hz": "10000",
+  "f_min_hz": "10",
+  "freq": {
+   "page": 3,
+   "quote": "fOUT = 1,000,000 / (PERIOD + 1)"
+  },
+  "order": {
+   "page": 4,
+   "quote": "16-bit values are little-endian."
+  },
+  "period_name": "PERIOD",
+  "period_offset": "1",
+  "period_regs": [
+   "PERIOD_L",
+   "PERIOD_H"
+  ],
+  "range": {
+   "page": 1,
+   "quote": "Frequency 10 Hz to 10 kHz nominal"
+  },
+  "tolerance": {
+   "page": 6,
+   "quote": "The nominal 1 MHz timebase has \u00b12% tolerance"
+  },
+  "tolerance_pct": "2"
+ },
+ "device": "WFG-100",
+ "device_q": {
+  "page": 1,
+  "quote": "WFG-100 is a fictional 5 V I\u00b2C-controlled waveform generator for software testing."
+ },
+ "output_pins": [
+  "OUT0"
+ ],
+ "pins": [
+  {
+   "direction": "input",
+   "name": "ADDR",
+   "number": "1",
+   "page": 2,
+   "quote": "1 ADDR Input GND selects address 0x60; VDD selects 0x61."
+  },
+  {
+   "direction": "io",
+   "name": "SDA",
+   "number": "2",
+   "page": 2,
+   "quote": "2 SDA I/O I\u00b2C open-drain data; external pull-up required."
+  },
+  {
+   "direction": "input",
+   "name": "SCL",
+   "number": "3",
+   "page": 2,
+   "quote": "3 SCL Input I\u00b2C serial clock."
+  },
+  {
+   "direction": "power",
+   "name": "GND",
+   "number": "4",
+   "page": 2,
+   "quote": "4 GND Power Ground reference."
+  },
+  {
+   "direction": "nc",
+   "name": "NC",
+   "number": "5",
+   "page": 2,
+   "quote": "5 NC \u2014 Leave unconnected."
+  },
+  {
+   "direction": "output",
+   "name": "OUT0",
+   "number": "6",
+   "page": 2,
+   "quote": "6 OUT0 Output Programmable push-pull waveform."
+  },
+  {
+   "direction": "input",
+   "name": "RESET_N",
+   "number": "7",
+   "page": 2,
+   "quote": "7 RESET_N Input Active-low reset; 10 k\u2126 pull-up to VDD."
+  },
+  {
+   "direction": "power",
+   "name": "VDD",
+   "number": "8",
+   "page": 2,
+   "quote": "8 VDD Power 4.5\u20135.5 V supply; local decoupling required."
+  }
+ ],
+ "registers": [
+  {
+   "access": "R/W",
+   "address": "0x00",
+   "name": "MODE",
+   "page": 4,
+   "quote": "0x00 MODE R/W 0x00 0=disabled, 1=PWM, 2=high, 3=low.",
+   "reset": "0x00"
+  },
+  {
+   "access": "R/W",
+   "address": "0x01",
+   "name": "PERIOD_L",
+   "page": 4,
+   "quote": "0x01 PERIOD_L R/W 0xE7 PERIOD bits 7:0.",
+   "reset": "0xE7"
+  },
+  {
+   "access": "R/W",
+   "address": "0x02",
+   "name": "PERIOD_H",
+   "page": 4,
+   "quote": "0x02 PERIOD_H R/W 0x03 PERIOD bits 15:8; reset 999.",
+   "reset": "0x03"
+  },
+  {
+   "access": "R/W",
+   "address": "0x03",
+   "name": "COMPARE_L",
+   "page": 4,
+   "quote": "0x03 COMPARE_L R/W 0xF3 COMPARE bits 7:0.",
+   "reset": "0xF3"
+  },
+  {
+   "access": "R/W",
+   "address": "0x04",
+   "name": "COMPARE_H",
+   "page": 4,
+   "quote": "0x04 COMPARE_H R/W 0x01 COMPARE bits 15:8; reset 499.",
+   "reset": "0x01"
+  },
+  {
+   "access": "R/W",
+   "address": "0x05",
+   "name": "CONTROL",
+   "page": 4,
+   "quote": "0x05 CONTROL R/W 0x00 Bit0 ENABLE; bit1 APPLY; reserved bits zero.",
+   "reset": "0x00"
+  },
+  {
+   "access": "R",
+   "address": "0x06",
+   "name": "STATUS",
+   "page": 4,
+   "quote": "0x06 STATUS R 0x01 Bit0 READY; bit1 ACTIVE; bit2 ERROR.",
+   "reset": "0x01"
+  },
+  {
+   "access": "R",
+   "address": "0x07",
+   "name": "DEVICE_ID",
+   "page": 4,
+   "quote": "0x07 DEVICE_ID R 0xA1 Fixed synthetic identifier.",
+   "reset": "0xA1"
+  }
+ ],
+ "sequence": [
+  {
+   "expect": "0xA1",
+   "mask": null,
+   "op": "read",
+   "page": 5,
+   "quote": "1 Read DEVICE_ID at 0x07. 0xA1 confirms synthetic device.",
+   "reg": "DEVICE_ID",
+   "value": null
+  },
+  {
+   "expect": "0x01",
+   "mask": "0x01",
+   "op": "read",
+   "page": 5,
+   "quote": "2 Read STATUS at 0x06. READY bit = 1.",
+   "reg": "STATUS",
+   "value": null
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 5,
+   "quote": "3 Write MODE=0x01. Select PWM mode.",
+   "reg": "MODE",
+   "value": "0x01"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 5,
+   "quote": "4 Write PERIOD_L=0xE7, PERIOD_H=0x03. PERIOD=999.",
+   "reg": "PERIOD_L",
+   "value": "PERIOD[0]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 5,
+   "quote": "4 Write PERIOD_L=0xE7, PERIOD_H=0x03. PERIOD=999.",
+   "reg": "PERIOD_H",
+   "value": "PERIOD[1]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 5,
+   "quote": "5 Write COMPARE_L=0xF3, COMPARE_H=0x01. COMPARE=499.",
+   "reg": "COMPARE_L",
+   "value": "COMPARE[0]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 5,
+   "quote": "5 Write COMPARE_L=0xF3, COMPARE_H=0x01. COMPARE=499.",
+   "reg": "COMPARE_H",
+   "value": "COMPARE[1]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 5,
+   "quote": "6 Write CONTROL=0x02. Latch configuration.",
+   "reg": "CONTROL",
+   "value": "0x02"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 5,
+   "quote": "7 Write CONTROL=0x01. Enable output.",
+   "reg": "CONTROL",
+   "value": "0x01"
+  },
+  {
+   "expect": "0x03",
+   "mask": "0x03",
+   "op": "read",
+   "page": 5,
+   "quote": "8 Read STATUS. READY=1 and ACTIVE=1 expected.",
+   "reg": "STATUS",
+   "value": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202532_dba5",
+ "status": "needs_clarification",
+ "reason": null,
+ "strategy": null,
+ "waveform": null,
+ "output": null,
+ "timer": null,
+ "carrier_hz": null,
+ "dds": null,
+ "hwpwm": null,
+ "rc": null,
+ "budget": {
+  "isr_cycles_gate": null
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [],
+ "explanation": "Please give the waveform shape and frequency (e.g. \"1 kHz sine on WAVE_OUT\")."
+}

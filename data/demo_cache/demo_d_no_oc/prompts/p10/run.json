@@ -1,0 +1,36 @@
+{
+ "schema": "run/v1",
+ "run_id": "r_20261124_202549_827b",
+ "board": "demo_d_no_oc",
+ "state": "rejected",
+ "history": [
+  {
+   "state": "interpreting",
+   "t": "2026-11-24T20:25:49+00:00"
+  },
+  {
+   "state": "rejected",
+   "t": "2026-11-24T20:25:51+00:00"
+  }
+ ],
+ "artifacts": [
+  "device_facts",
+  "netlist",
+  "subsystems",
+  "board_graph",
+  "spec",
+  "plan",
+  "source_manifest"
+ ],
+ "cost": {
+  "model_calls": 1,
+  "tokens_in": 187,
+  "tokens_out": 90,
+  "usd": 0.0,
+  "cache_hits": 0
+ },
+ "latency_ms": {
+  "plan": 1372.0
+ },
+ "repairs": 0
+}

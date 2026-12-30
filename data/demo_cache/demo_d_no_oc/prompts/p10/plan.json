@@ -1,0 +1,29 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202549_827b",
+ "status": "rejected",
+ "reason": "WAVE_OUT is on the schematic, but no timer output-compare pin drives it (directly or through an RC filter), so firmware can't put a waveform there. Outputs this board can drive: MOSI (D11).",
+ "strategy": null,
+ "waveform": null,
+ "output": null,
+ "timer": null,
+ "carrier_hz": null,
+ "dds": null,
+ "hwpwm": null,
+ "rc": null,
+ "budget": {
+  "isr_cycles_gate": null
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [],
+ "explanation": "WAVE_OUT is on the schematic, but no timer output-compare pin drives it (directly or through an RC filter), so firmware can't put a waveform there. Outputs this board can drive: MOSI (D11)."
+}

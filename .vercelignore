@@ -1,0 +1,13 @@
+# The web project (Root Directory = frontend/web) deploys from the repo root so its build can compile
+# packages/simverify (../../packages). Allow-list: upload ONLY those two folders. No .env, no backend, no data.
+/*
+!/frontend
+!/packages
+/frontend/design-intelligence
+/frontend/.claude
+/frontend/docs/screenshots
+**/node_modules
+**/.next
+**/dist
+**/test-results
+**/.env*

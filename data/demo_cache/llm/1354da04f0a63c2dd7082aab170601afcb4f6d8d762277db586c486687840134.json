@@ -1,0 +1,205 @@
+{
+ "model": "gemini-3.6-flash",
+ "prompt_version": "b1",
+ "response": {
+  "assignments": [
+   {
+    "candidates": [],
+    "net": "RESET",
+    "pin": "1",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO0",
+    "pin": "2",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO1",
+    "pin": "3",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO2",
+    "pin": "4",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO3",
+    "pin": "5",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO4",
+    "pin": "6",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "7",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "8",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL1",
+    "pin": "9",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL2",
+    "pin": "10",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO5",
+    "pin": "11",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO6",
+    "pin": "12",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO7",
+    "pin": "13",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO8",
+    "pin": "14",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO9",
+    "pin": "15",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SS",
+    "pin": "16",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MOSI",
+    "pin": "17",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MISO",
+    "pin": "18",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK",
+    "pin": "19",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AVCC",
+    "pin": "20",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AREF",
+    "pin": "21",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "22",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD0",
+    "pin": "23",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD1",
+    "pin": "24",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD2",
+    "pin": "25",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD3",
+    "pin": "26",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD4/SDA",
+    "pin": "27",
+    "refdes": "ZU4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD5/SCL",
+    "pin": "28",
+    "refdes": "ZU4",
+    "status": "known"
+   }
+  ]
+ },
+ "task": "B1:mcu"
+}

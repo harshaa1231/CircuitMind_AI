@@ -1,0 +1,3 @@
+device_facts: library (cached)
+netlist from <repo>/runs/demo_netlists/demo_a.json (VLM parse, models see run log)
+10000 Hz is outside the 1 Hz-2 kHz analog range of this board: 62.5 kHz update rate.

@@ -1,0 +1,66 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "g1",
+ "response": {
+  "explanations": [
+   {
+    "cites": [
+     "rule:OC_PIN_NEEDS_DDR"
+    ],
+    "lines": [
+     6
+    ],
+    "text": "The Data Direction Register (DDR) bit corresponding to the OC1A or OC1B pin must be set in order to enable the output driver."
+   },
+   {
+    "cites": [
+     "reg:TCCR2A",
+     "reg:TCCR2B"
+    ],
+    "lines": [
+     7,
+     8
+    ],
+    "text": "Configure TCCR2A and TCCR2B by assigning them with equal operator to clear what Arduino init presets."
+   },
+   {
+    "cites": [
+     "reg:OCR2A"
+    ],
+    "lines": [
+     9
+    ],
+    "text": "Write the TOP register OCR2A before the register that starts the clock."
+   },
+   {
+    "cites": [
+     "reg:OCR2B"
+    ],
+    "lines": [
+     10
+    ],
+    "text": "Set the OCR2B compare register for 50% duty cycle."
+   },
+   {
+    "cites": [
+     "reg:TCCR2A"
+    ],
+    "lines": [
+     11
+    ],
+    "text": "Configure non-inverting mode on OC2B and WGM bits 1 and 0 for Fast PWM mode 7."
+   },
+   {
+    "cites": [
+     "reg:TCCR2B"
+    ],
+    "lines": [
+     12
+    ],
+    "text": "Configure WGM bit 2 and set clock select prescaler to 64 to start the clock last."
+   }
+  ],
+  "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nvoid setup() {\n  DDRD |= _BV(DDD3);\n  TCCR2A = 0;\n  TCCR2B = 0;\n  OCR2A = 249;\n  OCR2B = 124;\n  TCCR2A = _BV(COM2B1) | _BV(WGM21) | _BV(WGM20);\n  TCCR2B = _BV(WGM22) | _BV(CS22);\n}\n\nvoid loop() {}\n"
+ },
+ "task": "GEN"
+}

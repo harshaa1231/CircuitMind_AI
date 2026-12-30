@@ -1,0 +1,39 @@
+{
+ "schema": "spec/v1",
+ "run_id": "r_20261124_202549_8442",
+ "raw_prompt": "1 kHz square, 50% duty, on PWM_OUT",
+ "shape": {
+  "value": "square",
+  "status": "known",
+  "candidates": null
+ },
+ "domain": {
+  "value": "digital",
+  "status": "known",
+  "candidates": null
+ },
+ "freq_hz": {
+  "value": 1000.0,
+  "status": "known",
+  "candidates": null
+ },
+ "duty_pct": {
+  "value": 50.0,
+  "status": "known",
+  "candidates": null
+ },
+ "output_net": {
+  "value": "PWM_OUT",
+  "status": "known",
+  "candidates": null
+ },
+ "tolerances": {
+  "freq_pct": 0.5,
+  "ncc_min": 0.98,
+  "thd_max_pct": 5.0,
+  "duty_abs_pct": 0.5,
+  "amp_pct": 3.0
+ },
+ "clarification": null,
+ "parsed_by": "model"
+}

@@ -1,0 +1,91 @@
+{
+ "schema": "subsystems/v1",
+ "run_id": "schematic",
+ "subsystems": [
+  {
+   "id": "sub:power",
+   "kind": "power",
+   "members": [
+    "net:GND",
+    "net:VCC",
+    "comp:C4",
+    "comp:C5"
+   ],
+   "params": {
+    "decoupling_caps": 2
+   },
+   "rule": "power/ground nets + caps from power to ground"
+  },
+  {
+   "id": "sub:clock",
+   "kind": "clock",
+   "members": [
+    "comp:Y1",
+    "pin:U1.9",
+    "pin:U1.10",
+    "comp:C2",
+    "comp:C3"
+   ],
+   "params": {
+    "f_cpu_hz": 16000000.0,
+    "source": "16MHz"
+   },
+   "rule": "crystal/resonator across XTAL1/XTAL2 (+ load caps to GND)"
+  },
+  {
+   "id": "sub:reset",
+   "kind": "reset",
+   "members": [
+    "pin:U1.1",
+    "net:RESET",
+    "comp:R2"
+   ],
+   "params": {
+    "pullup": "R2"
+   },
+   "rule": "RESET pin net + pull-up R + cap"
+  },
+  {
+   "id": "sub:programming_J1",
+   "kind": "programming",
+   "members": [
+    "comp:J1"
+   ],
+   "params": {
+    "interface": "ISP"
+   },
+   "rule": "2x3 header with MISO, MOSI, SCK, RESET"
+  },
+  {
+   "id": "sub:output_stage",
+   "kind": "rc_lowpass",
+   "members": [
+    "pin:U1.15",
+    "comp:R1",
+    "comp:C1",
+    "net:WAVE_OUT"
+   ],
+   "params": {
+    "drive_pin": "pin:U1.15",
+    "node": "WAVE_OUT",
+    "drive_net": "PWM_OUT",
+    "r_ohm": 1000.0,
+    "c_f": 1.0000000000000001e-07,
+    "fc_hz": 1591.55
+   },
+   "rule": "OC pin -> series R -> node with C to GND"
+  },
+  {
+   "id": "sub:connector_J2",
+   "kind": "connector",
+   "members": [
+    "comp:J2",
+    "net:WAVE_OUT",
+    "net:GND"
+   ],
+   "params": {},
+   "rule": "J* not otherwise classified"
+  }
+ ],
+ "overview": null
+}

@@ -1,0 +1,5 @@
+# toolchain/ (staged by scripts/stage_deploy.sh build) MUST be uploaded even though git ignores it
+tests
+__pycache__
+.pytest_cache
+.env

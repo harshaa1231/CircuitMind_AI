@@ -1,0 +1,2140 @@
+{
+ "model": "gemini-3.6-flash",
+ "prompt_version": "a1",
+ "response": {
+  "components": [
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C1",
+    "value": {
+     "status": "known",
+     "value": "100n"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C2",
+    "value": {
+     "status": "known",
+     "value": "47u"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "PC1",
+    "value": {
+     "status": "known",
+     "value": "47u"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "PC2",
+    "value": {
+     "status": "known",
+     "value": "47u"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C3",
+    "value": {
+     "status": "known",
+     "value": "1u"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C4",
+    "value": {
+     "status": "known",
+     "value": "100n"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C5",
+    "value": {
+     "status": "known",
+     "value": "100n"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C6",
+    "value": {
+     "status": "known",
+     "value": "100n"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C7",
+    "value": {
+     "status": "known",
+     "value": "100n"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C8",
+    "value": {
+     "status": "known",
+     "value": "1u"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C9",
+    "value": {
+     "status": "known",
+     "value": "22p"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C10",
+    "value": {
+     "status": "known",
+     "value": "100n"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "C11",
+    "value": {
+     "status": "known",
+     "value": "22p"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "M7"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "D1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "CD1206-S01575"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "D2",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "CD1206-S01575"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "D3",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "MF-MSMF050-2"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "F1",
+    "value": {
+     "status": "known",
+     "value": "500mA"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "BLM21"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "L1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "L2",
+    "value": {
+     "status": "known",
+     "value": "10uH"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "L13",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "R1",
+    "value": {
+     "status": "known",
+     "value": "1M"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "R2",
+    "value": {
+     "status": "known",
+     "value": "1M"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "8"
+     }
+    ],
+    "refdes": "RN1A",
+    "value": {
+     "status": "known",
+     "value": "10K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "7"
+     }
+    ],
+    "refdes": "RN1B",
+    "value": {
+     "status": "known",
+     "value": "10K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "6"
+     }
+    ],
+    "refdes": "RN1C",
+    "value": {
+     "status": "known",
+     "value": "10K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     }
+    ],
+    "refdes": "RN1D",
+    "value": {
+     "status": "known",
+     "value": "10K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "8"
+     }
+    ],
+    "refdes": "RN2A",
+    "value": {
+     "status": "known",
+     "value": "1k"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "7"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "RN2B",
+    "value": {
+     "status": "known",
+     "value": "1k"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "6"
+     },
+     {
+      "name": null,
+      "number": "3"
+     }
+    ],
+    "refdes": "RN2C",
+    "value": {
+     "status": "known",
+     "value": "1K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     }
+    ],
+    "refdes": "RN2D",
+    "value": {
+     "status": "known",
+     "value": "1K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "8"
+     },
+     {
+      "name": null,
+      "number": "1"
+     }
+    ],
+    "refdes": "RN3A",
+    "value": {
+     "status": "known",
+     "value": "22R"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "7"
+     }
+    ],
+    "refdes": "RN3B",
+    "value": {
+     "status": "known",
+     "value": "22R"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "6"
+     }
+    ],
+    "refdes": "RN3C",
+    "value": {
+     "status": "known",
+     "value": "22R"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "4"
+     }
+    ],
+    "refdes": "RN3D",
+    "value": {
+     "status": "known",
+     "value": "22R"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "8"
+     },
+     {
+      "name": null,
+      "number": "1"
+     }
+    ],
+    "refdes": "RN4A",
+    "value": {
+     "status": "known",
+     "value": "1K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "7"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "RN4B",
+    "value": {
+     "status": "known",
+     "value": "1K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "6"
+     }
+    ],
+    "refdes": "RN4C",
+    "value": {
+     "status": "known",
+     "value": "1K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     }
+    ],
+    "refdes": "RN4D",
+    "value": {
+     "status": "known",
+     "value": "1K"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "TS42031-160R-TR-7260"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "S1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "FDN340P"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     }
+    ],
+    "refdes": "T1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "power",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "NCP1117ST50T3G"
+    },
+    "pins_visible": [
+     {
+      "name": "GND",
+      "number": "1"
+     },
+     {
+      "name": "OUT",
+      "number": "2"
+     },
+     {
+      "name": "IN",
+      "number": "3"
+     }
+    ],
+    "refdes": "U1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "power",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "LP2985-33DBVR"
+    },
+    "pins_visible": [
+     {
+      "name": "IN",
+      "number": "1"
+     },
+     {
+      "name": "GND",
+      "number": "2"
+     },
+     {
+      "name": "ON/OFF",
+      "number": "3"
+     },
+     {
+      "name": "NC/FB",
+      "number": "4"
+     },
+     {
+      "name": "OUT",
+      "number": "5"
+     }
+    ],
+    "refdes": "U2",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "mcu",
+    "package": {
+     "status": "known",
+     "value": "VQFN-32"
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "ATMEGA16U2-MU(R)"
+    },
+    "pins_visible": [
+     {
+      "name": "XTAL1",
+      "number": "1"
+     },
+     {
+      "name": "XTAL2(PC0)",
+      "number": "2"
+     },
+     {
+      "name": "GND",
+      "number": "3"
+     },
+     {
+      "name": "VCC",
+      "number": "4"
+     },
+     {
+      "name": "(AIN2/PCINT11)PC2",
+      "number": "5"
+     },
+     {
+      "name": "(OC0B/INT0)PD0",
+      "number": "6"
+     },
+     {
+      "name": "(AIN0/INT1)PD1",
+      "number": "7"
+     },
+     {
+      "name": "(RXD1/AIN1/INT2)PD2",
+      "number": "8"
+     },
+     {
+      "name": "(TXD1/INT3)PD3",
+      "number": "9"
+     },
+     {
+      "name": "(INT5/AIN3)PD4",
+      "number": "10"
+     },
+     {
+      "name": "(XCK/AIN4/PCINT12)PD5",
+      "number": "11"
+     },
+     {
+      "name": "(RTS/AIN5/INT6)PD6",
+      "number": "12"
+     },
+     {
+      "name": "(CTS/HWB/AIN6/TO/INT7)PD7",
+      "number": "13"
+     },
+     {
+      "name": "(SS/PCINT0)PB0",
+      "number": "14"
+     },
+     {
+      "name": "(SCLK/PCINT1)PB1",
+      "number": "15"
+     },
+     {
+      "name": "(PDI/MOSI/PCINT2)PB2",
+      "number": "16"
+     },
+     {
+      "name": "(PDO/MISO/PCINT3)PB3",
+      "number": "17"
+     },
+     {
+      "name": "(T1/PCINT4)PB4",
+      "number": "18"
+     },
+     {
+      "name": "(PCINT5)PB5",
+      "number": "19"
+     },
+     {
+      "name": "(PCINT6)PB6",
+      "number": "20"
+     },
+     {
+      "name": "(PCINT7/OC0A/OC1C)PB7",
+      "number": "21"
+     },
+     {
+      "name": "(INT4/ICP1/CLK0)PC7",
+      "number": "22"
+     },
+     {
+      "name": "(OC1A/PCINT8)PC6",
+      "number": "23"
+     },
+     {
+      "name": "RESET(PC1/DW)",
+      "number": "24"
+     },
+     {
+      "name": "(PCINT9/OC1B)PC5",
+      "number": "25"
+     },
+     {
+      "name": "(PCINT10)PC4",
+      "number": "26"
+     },
+     {
+      "name": "UCAP",
+      "number": "27"
+     },
+     {
+      "name": "UGND",
+      "number": "28"
+     },
+     {
+      "name": "D-",
+      "number": "29"
+     },
+     {
+      "name": "D+",
+      "number": "30"
+     },
+     {
+      "name": "UVCC",
+      "number": "31"
+     },
+     {
+      "name": "AVCC",
+      "number": "32"
+     },
+     {
+      "name": "PAD",
+      "number": "33"
+     }
+    ],
+    "refdes": "U3",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "analog",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "LMV358IDGKR"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "8"
+     }
+    ],
+    "refdes": "U5A",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "analog",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "LMV358IDGKR"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "6"
+     },
+     {
+      "name": null,
+      "number": "7"
+     }
+    ],
+    "refdes": "U5B",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "POWERSUPPLY_DC21MMX"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     }
+    ],
+    "refdes": "X1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "USB-B_TH"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     }
+    ],
+    "refdes": "X2",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "unknown",
+     "value": null
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "XT1",
+    "value": {
+     "status": "known",
+     "value": "16MHz"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "CSTCE16M0V53-R0"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     }
+    ],
+    "refdes": "Y1",
+    "value": {
+     "status": "known",
+     "value": "16MHZ"
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "CG0603MLC-05E"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "Z1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "CG0603MLC-05E"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     }
+    ],
+    "refdes": "Z2",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "mcu",
+    "package": {
+     "status": "known",
+     "value": "PDIP-28"
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "ATMEGA328P-PU"
+    },
+    "pins_visible": [
+     {
+      "name": "RESET",
+      "number": "1"
+     },
+     {
+      "name": "(RXD)PD0",
+      "number": "2"
+     },
+     {
+      "name": "(TXD)PD1",
+      "number": "3"
+     },
+     {
+      "name": "(INT0)PD2",
+      "number": "4"
+     },
+     {
+      "name": "(INT1)PD3",
+      "number": "5"
+     },
+     {
+      "name": "(T0)PD4",
+      "number": "6"
+     },
+     {
+      "name": "VCC",
+      "number": "7"
+     },
+     {
+      "name": "GND",
+      "number": "8"
+     },
+     {
+      "name": "XTAL1",
+      "number": "9"
+     },
+     {
+      "name": "XTAL2",
+      "number": "10"
+     },
+     {
+      "name": "(T1)PD5",
+      "number": "11"
+     },
+     {
+      "name": "(AIN0)PD6",
+      "number": "12"
+     },
+     {
+      "name": "(AIN1)PD7",
+      "number": "13"
+     },
+     {
+      "name": "(ICP)PB0",
+      "number": "14"
+     },
+     {
+      "name": "(OC1)PB1",
+      "number": "15"
+     },
+     {
+      "name": "(SS)PB2",
+      "number": "16"
+     },
+     {
+      "name": "(MOSI)PB3",
+      "number": "17"
+     },
+     {
+      "name": "(MISO)PB4",
+      "number": "18"
+     },
+     {
+      "name": "(SCK)PB5",
+      "number": "19"
+     },
+     {
+      "name": "AREF",
+      "number": "20"
+     },
+     {
+      "name": "AREF",
+      "number": "21"
+     },
+     {
+      "name": "AGND",
+      "number": "22"
+     },
+     {
+      "name": "(ADC0)PC0)",
+      "number": "23"
+     },
+     {
+      "name": "(ADC1)PC1",
+      "number": "24"
+     },
+     {
+      "name": "(ADC2)PC2",
+      "number": "25"
+     },
+     {
+      "name": "(ADC3)PC3",
+      "number": "26"
+     },
+     {
+      "name": "(ADC4)PC4",
+      "number": "27"
+     },
+     {
+      "name": "(ADC5)PC5",
+      "number": "28"
+     }
+    ],
+    "refdes": "ZU4",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "3x2 M"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "6"
+     }
+    ],
+    "refdes": "ICSP1",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "3x2 M"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "6"
+     }
+    ],
+    "refdes": "ICSP",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "8x1F-H8.5"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "6"
+     },
+     {
+      "name": null,
+      "number": "7"
+     },
+     {
+      "name": null,
+      "number": "8"
+     }
+    ],
+    "refdes": "POWER",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "6x1F-H8.5"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "6"
+     }
+    ],
+    "refdes": "AD",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "10x1F-H8.5"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "6"
+     },
+     {
+      "name": null,
+      "number": "7"
+     },
+     {
+      "name": null,
+      "number": "8"
+     },
+     {
+      "name": null,
+      "number": "9"
+     },
+     {
+      "name": null,
+      "number": "10"
+     }
+    ],
+    "refdes": "IOH",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "8x1F-H8.5"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     },
+     {
+      "name": null,
+      "number": "5"
+     },
+     {
+      "name": null,
+      "number": "6"
+     },
+     {
+      "name": null,
+      "number": "7"
+     },
+     {
+      "name": null,
+      "number": "8"
+     }
+    ],
+    "refdes": "IOL",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   },
+   {
+    "ic_class": "not_applicable",
+    "package": {
+     "status": "unknown",
+     "value": null
+    },
+    "page": 1,
+    "part": {
+     "status": "known",
+     "value": "2x2 M - NM"
+    },
+    "pins_visible": [
+     {
+      "name": null,
+      "number": "1"
+     },
+     {
+      "name": null,
+      "number": "2"
+     },
+     {
+      "name": null,
+      "number": "3"
+     },
+     {
+      "name": null,
+      "number": "4"
+     }
+    ],
+    "refdes": "JP2",
+    "value": {
+     "status": "unknown",
+     "value": null
+    }
+   }
+  ],
+  "net_labels_seen": [
+   "VIN",
+   "TP_CMP",
+   "CMP",
+   "TP_GATE",
+   "GATE_CMD",
+   "SCK",
+   "TP_LCMD",
+   "TP_PWRIN",
+   "PWRIN",
+   "TP_VIN",
+   "TP_5VP_5V1",
+   "TP_LL",
+   "TP_3V3",
+   "TP_RESET",
+   "RESET",
+   "TP_ONL",
+   "USBVCC",
+   "FDN340P",
+   "TP_MISO2",
+   "TP_RESET2",
+   "TP_MOSI2",
+   "TP_SCK2",
+   "RESET2",
+   "MOSI2",
+   "MISO2",
+   "SCK2",
+   "TP_D-",
+   "TP_D+",
+   "TP_XUSB",
+   "XUSB",
+   "RD-",
+   "RD+",
+   "TP_USH",
+   "TP_UGND",
+   "USHIELD",
+   "UGND",
+   "TP_USBVCC",
+   "TP_VUCAP",
+   "TP_XT4",
+   "TP_XT3",
+   "USB boot En",
+   "PB4",
+   "PB5",
+   "PB6",
+   "PB7",
+   "TP_PB6",
+   "TP_PB7",
+   "TP_PB4",
+   "TP_PB5",
+   "DTR",
+   "TP_XT2",
+   "TP_XT1",
+   "XTAL2",
+   "XTAL1",
+   "RESET-EN",
+   "TP_TXL",
+   "TP_RXL",
+   "RXLED",
+   "TXLED",
+   "TP_RX",
+   "TP_TX",
+   "M8RXD",
+   "M8TXD",
+   "GND_TP",
+   "GND_TP1",
+   "ORIGIN",
+   "AREF",
+   "AGND",
+   "AVCC",
+   "AD5/SCL",
+   "AD4/SDA",
+   "AD3",
+   "AD2",
+   "AD1",
+   "AD0",
+   "SCL",
+   "SDA",
+   "SS",
+   "MOSI",
+   "MISO",
+   "IO8",
+   "IO9",
+   "IO7",
+   "IO6",
+   "IO5",
+   "IO4",
+   "IO3",
+   "IO2",
+   "IO1",
+   "IO0",
+   "TP_SDA",
+   "TP_SCL",
+   "TP_AREF",
+   "TP_A0",
+   "TP_A1",
+   "TP_A2",
+   "TP_A3",
+   "TP_A4",
+   "TP_A5",
+   "TP_0",
+   "TP_1",
+   "TP_2",
+   "TP_3",
+   "TP_4",
+   "TP_5",
+   "TP_6",
+   "TP_7",
+   "TP_8",
+   "TP_9",
+   "TP_10",
+   "TP_11",
+   "TP_12",
+   "TP_13"
+  ],
+  "power_symbols_seen": [
+   "+5V",
+   "+3V3",
+   "GND",
+   "VIN",
+   "VCC"
+  ]
+ },
+ "task": "A"
+}

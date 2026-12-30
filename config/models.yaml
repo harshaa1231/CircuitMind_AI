@@ -1,0 +1,53 @@
+# Model configuration (BACKEND_SPEC.md §1, MODELS.md §3). No model ID appears in code.
+# Pinned 2026-11-24 after a 1-call check on this project's free tier: gemini-3.8-flash and
+# gemini-3.7-flash returned 503 (overloaded); gemini-3.6-flash and gemini-3.5-flash-lite answered.
+# CM_ITERATE=1 routes schematic/datasheet tasks to the text model (Flash-Lite) for prompt iteration.
+models:
+  # Fallback chain, each tried only on 429/503. Free-tier quotas are PER MODEL, so this multiplies the daily budget.
+  # Every artifact records the model that actually answered; scores are reported per model, never averaged.
+  schematic: &flash_chain
+    # Every model this key can use that reads a PDF natively (a VLM: no OCR, no rasterizing), probed 25 Nov 2026 on
+    # board A's PDF with structured output. Not here: gemini-2.5-* (404, "no longer available to new users"),
+    # gemini-4-argon/carbon/neon and gemini-omni-flash-preview (429 at once: no free quota on this tier).
+    - {provider: gemini, model_id: "gemini-3.6-flash"}        # correct, 5 s
+    - {provider: gemini, model_id: "gemini-3.5-flash"}        # correct, 5 s (free quota on the new key)
+    - {provider: gemini, model_id: "gemma-4-26b-a4b-it"}      # correct, 24 s, 14.4K requests/day
+    - {provider: gemini, model_id: "gemini-3.7-flash"}
+    - {provider: gemini, model_id: "gemini-3.8-flash"}
+    - {provider: gemini, model_id: "gemma-4-31b-it"}
+    - {provider: gemini, model_id: "gemini-4-hydrogen"}       # correct, slow (140 s)
+  datasheet: *flash_chain
+  text:
+    - {provider: gemini, model_id: "gemini-3.5-flash-lite"}
+    - {provider: gemini, model_id: "gemini-3.1-flash-lite"}      # same family, used only when the first is overloaded (503)
+    - {provider: gemini, model_id: "gemma-4-26b-a4b-it"}         # 14.4K requests/day free; a live prompt can't run out
+    - {provider: gemini, model_id: "gemma-4-31b-it"}
+    - {provider: gemini, model_id: "gemini-3.5-flash"}
+    # Optional fallbacks for text tasks only (MODELS.md §4); each is skipped while its key is absent. Never a PDF.
+    # OpenRouter free models checked live 24 Nov 2026 (api/v1/models): gemma-4-31b-it:free, nemotron-3.5-super-vl:free.
+    - {provider: openai_compat, model_id: "google/gemma-4-31b-it:free", base_url: "https://openrouter.ai/api/v1", key_env: OPENROUTER_API_KEY}
+    - {provider: openai_compat, model_id: "qwen/qwen3.8-27b", base_url: "https://api.groq.com/openai/v1", key_env: GROQ_API_KEY}
+  # Suggestions when a request is refused or unclear (PROMPTS.md SUG): Groq first (fast, its own free quota), then
+  # Flash-Lite. Text only: the request, the planner's reason and the board's drivable outputs, never file contents.
+  # Every suggestion is re-checked by the deterministic planner before it is shown (cm/planner/suggest.py).
+  suggest:
+    - {provider: openai_compat, model_id: "qwen/qwen3.8-27b", base_url: "https://api.groq.com/openai/v1", key_env: GROQ_API_KEY}
+    - {provider: gemini, model_id: "gemini-3.5-flash-lite"}
+    - {provider: gemini, model_id: "gemma-4-26b-a4b-it"}
+  # Page triage for multi-page documents (PROMPTS.md TRI, cm/schematic/router.py): ≤ 8 one-page PDFs per call on
+  # the cheap chain; only the pages it selects go to the Flash schematic chain. PDF-capable providers only.
+  triage:
+    - {provider: gemini, model_id: "gemini-3.5-flash-lite"}
+    - {provider: gemini, model_id: "gemini-3.1-flash-lite"}
+    - {provider: gemini, model_id: "gemma-4-26b-a4b-it"}
+    - {provider: gemini, model_id: "gemma-4-31b-it"}
+    - {provider: gemini, model_id: "gemini-3.5-flash"}
+    - {provider: gemini, model_id: "gemini-3.6-flash"}
+  # Open-model ablation (MODELS.md §4): a PNG schematic exported as-is (never a PDF we rasterize), scored like any parse.
+  ablation_vision:
+    - {provider: openai_compat, model_id: "nvidia/nemotron-3.5-super-vl:free", base_url: "https://openrouter.ai/api/v1", key_env: OPENROUTER_API_KEY}
+    - {provider: openai_compat, model_id: "google/gemma-4-31b-it:free", base_url: "https://openrouter.ai/api/v1", key_env: OPENROUTER_API_KEY}
+media_resolution: "MEDIA_RESOLUTION_HIGH"    # schematic + datasheet pages
+limits: {max_calls_per_run: 12, max_repairs: 3, max_output_tokens: 8192, max_output_tokens_vision: 65536, requery_max_pins: 8}
+# vision cap: measured 24 Nov, the UNO R3 inventory (Pass A) truncated at 8,192 output tokens (finish MAX_TOKENS)
+prompt_versions: {A: a1, B1: b1, B2: b2, C: c1, DS: d2, SPEC: s1, GEN: g1, REP: r1, OV: o1, SUG: u1, TRI: t1, PER: p1, P: q1}

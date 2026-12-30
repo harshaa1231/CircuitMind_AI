@@ -1,0 +1,7 @@
+{
+ "id": "p6",
+ "prompt": "10 kHz sine on WAVE_OUT",
+ "expect": {
+  "state": "rejected"
+ }
+}

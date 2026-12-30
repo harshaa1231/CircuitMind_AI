@@ -1,0 +1,7 @@
+{
+  "name": "@circuitmind/contracts",
+  "version": "0.1.0",
+  "description": "TypeScript types generated from services/api/cm/contracts.py (CONTRACTS.md)",
+  "types": "index.ts",
+  "main": "index.ts"
+}

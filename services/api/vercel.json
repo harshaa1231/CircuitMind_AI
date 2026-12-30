@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "app.py": {
+      "includeFiles": "{_bundle/**,cm/**}",
+      "maxDuration": 300
+    }
+  }
+}

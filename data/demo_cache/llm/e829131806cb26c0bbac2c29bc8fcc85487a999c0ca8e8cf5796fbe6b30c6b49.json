@@ -1,0 +1,56 @@
+{
+ "model": "qwen/qwen3.8-27b",
+ "prompt_version": "g1",
+ "response": {
+  "explanations": [
+   {
+    "cites": [
+     "reg:DDRD",
+     "rule:OC_PIN_NEEDS_DDR"
+    ],
+    "lines": [
+     24
+    ],
+    "text": "Set DDD3 in DDRD to configure pin D3 (PD3) as an output, which is required for the OC2B compare output to drive the external pin."
+   },
+   {
+    "cites": [
+     "reg:TCCR2A"
+    ],
+    "lines": [
+     26
+    ],
+    "text": "Assign TCCR2A to configure 8-bit Fast PWM mode (WGM21:WGM20 = 11) and set COM2B1 to enable non-inverting PWM on OC2B, ensuring the output is driven by the compare match."
+   },
+   {
+    "cites": [
+     "reg:TCCR2B"
+    ],
+    "lines": [
+     27
+    ],
+    "text": "Assign TCCR2B to set the prescaler to 1 (CS20 = 1, CS21:CS22 = 0), which starts the timer clock at the full system frequency (16 MHz) for a 62.5 kHz carrier."
+   },
+   {
+    "cites": [
+     "reg:OCR2B"
+    ],
+    "lines": [
+     28
+    ],
+    "text": "Initialize OCR2B to 128 to set a 50% duty cycle before the timer starts generating PWM updates."
+   },
+   {
+    "cites": [
+     "reg:TIMSK2"
+    ],
+    "lines": [
+     29
+    ],
+    "text": "Set TOIE2 in TIMSK2 to enable the Timer2 overflow interrupt, which triggers the DDS phase update and LUT lookup on every timer cycle."
+   }
+  ],
+  "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nstatic const uint8_t LUT[256] PROGMEM = {\n128,131,134,137,140,143,146,149,152,155,158,162,165,167,170,173,\n176,179,182,185,188,190,193,196,198,201,203,206,208,211,213,215,\n218,220,222,224,226,228,230,232,234,235,237,238,240,241,243,244,\n245,246,248,249,250,250,251,252,253,253,254,254,254,254,254,254,\n254,254,254,254,254,254,254,253,253,252,251,250,250,249,248,246,\n245,244,243,241,240,238,237,235,234,232,230,228,226,224,222,220,\n218,215,213,211,208,206,203,201,198,196,193,190,188,185,182,179,\n176,173,170,167,165,162,158,155,152,149,146,143,140,137,134,131,\n128,124,121,118,115,112,109,106,103,100,97,93,90,88,85,82,\n79,76,73,70,67,65,62,59,57,54,52,49,47,44,42,40,\n37,35,33,31,29,27,25,23,21,20,18,17,15,14,12,11,\n10,9,7,6,5,5,4,3,2,2,1,1,1,1,1,1,\n1,1,1,1,1,1,1,2,2,3,4,5,5,6,7,9,\n10,11,12,14,15,17,18,20,21,23,25,27,29,31,33,35,\n37,40,42,44,47,49,52,54,57,59,62,65,67,70,73,76,\n79,82,85,88,90,93,97,100,103,106,109,112,115,118,121,124\n};\n\nvolatile uint32_t phase = 0;\nvolatile uint32_t tuning = 68719477UL;\n\nISR(TIMER2_OVF_vect) {\n  phase += tuning;\n  OCR2B = pgm_read_byte(&LUT[(uint8_t)(phase >> 24)]);\n}\n\nvoid setup() {\n  DDRD |= _BV(DDD3);\n  cli();\n  TCCR2A = _BV(COM2B1) | _BV(WGM21) | _BV(WGM20);\n  TCCR2B = _BV(CS20);\n  OCR2B = 128;\n  TIMSK2 = _BV(TOIE2);\n  sei();\n}\n\nvoid loop() {}\n"
+ },
+ "task": "GEN"
+}

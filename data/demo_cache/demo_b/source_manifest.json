@@ -1,0 +1,30 @@
+{
+ "schema": "manifest/v1",
+ "run_id": "r_20261124_202549_8442",
+ "inputs": {
+  "schematic": null,
+  "datasheet": {
+   "name": "ATmega328P.pdf",
+   "sha256": "b9b9d83cda56a95d999ea8d54fe5a540748ae9020e5e7ae19b913d384ba9320e",
+   "bytes": 33319446,
+   "mime": "application/pdf"
+  },
+  "prompt": "1 kHz square, 50% duty, on PWM_OUT"
+ },
+ "models": {
+  "schematic": "gemini-3.6-flash",
+  "text": "gemini-3.5-flash-lite"
+ },
+ "prompt_versions": {
+  "A": "a1",
+  "B1": "b1",
+  "B2": "b2",
+  "C": "c1",
+  "DS": "d2",
+  "SPEC": "s1",
+  "GEN": "g1",
+  "REP": "r1",
+  "OV": "o1"
+ },
+ "source": "demo_cache"
+}

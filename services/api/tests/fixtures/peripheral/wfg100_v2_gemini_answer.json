@@ -1,0 +1,279 @@
+{
+ "addresses": [
+  {
+   "page": 1,
+   "quote": "\u2022 I\u00b2C 7-bit address: 0x60 when ADDR is connected to GND.",
+   "strap_level": "low",
+   "strap_pin": "ADDR",
+   "value": "0x60"
+  }
+ ],
+ "bus": "i2c",
+ "counter": {
+  "byte_order": "little",
+  "clock": {
+   "page": 1,
+   "quote": "\u2022 Nominal internal timebase: 1 MHz \u00b12%."
+  },
+  "clock_hz": "1000000",
+  "compare_name": "COMPARE",
+  "compare_offset": "1",
+  "compare_regs": [
+   "COMPARE_L",
+   "COMPARE_H"
+  ],
+  "duty": {
+   "page": 2,
+   "quote": "Duty (%) = 100 \u00d7 (COMPARE + 1) / (PERIOD + 1)"
+  },
+  "f_max_hz": "10000",
+  "f_min_hz": "10",
+  "freq": {
+   "page": 2,
+   "quote": "fOUT = 1,000,000 / (PERIOD + 1) Hz"
+  },
+  "order": {
+   "page": 2,
+   "quote": "0x01 PERIOD_L PERIOD low byte"
+  },
+  "period_name": "PERIOD",
+  "period_offset": "1",
+  "period_regs": [
+   "PERIOD_L",
+   "PERIOD_H"
+  ],
+  "range": {
+   "page": 2,
+   "quote": "PERIOD is an integer from 0 to 65535. Supported output range: 10\u201310,000 Hz."
+  },
+  "tolerance": {
+   "page": 1,
+   "quote": "\u2022 Nominal internal timebase: 1 MHz \u00b12%."
+  },
+  "tolerance_pct": "2"
+ },
+ "device": "WFG-100",
+ "device_q": {
+  "page": 1,
+  "quote": "Device / part name: WFG-100"
+ },
+ "output_pins": [
+  "OUT0"
+ ],
+ "pins": [
+  {
+   "direction": "input",
+   "name": "ADDR",
+   "number": "1",
+   "page": 1,
+   "quote": "1 ADDR Address strap; GND selects 0x60"
+  },
+  {
+   "direction": "io",
+   "name": "SDA",
+   "number": "2",
+   "page": 1,
+   "quote": "2 SDA I\u00b2C serial data"
+  },
+  {
+   "direction": "input",
+   "name": "SCL",
+   "number": "3",
+   "page": 1,
+   "quote": "3 SCL I\u00b2C serial clock"
+  },
+  {
+   "direction": "power",
+   "name": "GND",
+   "number": "4",
+   "page": 1,
+   "quote": "4 GND Ground"
+  },
+  {
+   "direction": "nc",
+   "name": "NC",
+   "number": "5",
+   "page": 1,
+   "quote": "5 NC No connect"
+  },
+  {
+   "direction": "output",
+   "name": "OUT0",
+   "number": "6",
+   "page": 1,
+   "quote": "6 OUT0 Digital waveform output"
+  },
+  {
+   "direction": "input",
+   "name": "RESET_N",
+   "number": "7",
+   "page": 1,
+   "quote": "7 RESET_N Active-low reset; pull up to +5 V"
+  },
+  {
+   "direction": "power",
+   "name": "VDD",
+   "number": "8",
+   "page": 1,
+   "quote": "8 VDD +5 V supply"
+  }
+ ],
+ "registers": [
+  {
+   "access": "R/W",
+   "address": "0x00",
+   "name": "MODE",
+   "page": 2,
+   "quote": "0x00 MODE 0 disabled; 1 square/PWM; 2 high; 3 low",
+   "reset": null
+  },
+  {
+   "access": "R/W",
+   "address": "0x01",
+   "name": "PERIOD_L",
+   "page": 2,
+   "quote": "0x01 PERIOD_L PERIOD low byte",
+   "reset": null
+  },
+  {
+   "access": "R/W",
+   "address": "0x02",
+   "name": "PERIOD_H",
+   "page": 2,
+   "quote": "0x02 PERIOD_H PERIOD high byte",
+   "reset": null
+  },
+  {
+   "access": "R/W",
+   "address": "0x03",
+   "name": "COMPARE_L",
+   "page": 2,
+   "quote": "0x03 COMPARE_L COMPARE low byte",
+   "reset": null
+  },
+  {
+   "access": "R/W",
+   "address": "0x04",
+   "name": "COMPARE_H",
+   "page": 2,
+   "quote": "0x04 COMPARE_H COMPARE high byte",
+   "reset": null
+  },
+  {
+   "access": "R/W",
+   "address": "0x05",
+   "name": "CONTROL",
+   "page": 2,
+   "quote": "0x05 CONTROL bit0 ENABLE; bit1 APPLY",
+   "reset": null
+  },
+  {
+   "access": "R",
+   "address": "0x06",
+   "name": "STATUS",
+   "page": 2,
+   "quote": "0x06 STATUS bit0 READY; bit1 ACTIVE; bit2 ERROR",
+   "reset": null
+  },
+  {
+   "access": "R",
+   "address": "0x07",
+   "name": "DEVICE_ID",
+   "page": 2,
+   "quote": "0x07 DEVICE_ID Read-only; expected 0xA1",
+   "reset": "0xA1"
+  }
+ ],
+ "sequence": [
+  {
+   "expect": "0xA1",
+   "mask": null,
+   "op": "read",
+   "page": 3,
+   "quote": "2. Read DEVICE_ID at 0x07; require 0xA1.",
+   "reg": "DEVICE_ID",
+   "value": null
+  },
+  {
+   "expect": "0x01",
+   "mask": "0x01",
+   "op": "read",
+   "page": 3,
+   "quote": "3. Read STATUS at 0x06; confirm READY (bit 0) is set.",
+   "reg": "STATUS",
+   "value": null
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 3,
+   "quote": "4. Write MODE = 0x01.",
+   "reg": "MODE",
+   "value": "0x01"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 3,
+   "quote": "5. Write PERIOD_L = 0xE7, then PERIOD_H = 0x03.",
+   "reg": "PERIOD_L",
+   "value": "PERIOD[0]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 3,
+   "quote": "5. Write PERIOD_L = 0xE7, then PERIOD_H = 0x03.",
+   "reg": "PERIOD_H",
+   "value": "PERIOD[1]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 3,
+   "quote": "6. Write COMPARE_L = 0xF3, then COMPARE_H = 0x01.",
+   "reg": "COMPARE_L",
+   "value": "COMPARE[0]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 3,
+   "quote": "6. Write COMPARE_L = 0xF3, then COMPARE_H = 0x01.",
+   "reg": "COMPARE_H",
+   "value": "COMPARE[1]"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 3,
+   "quote": "7. Write CONTROL = 0x02 to APPLY the configuration.",
+   "reg": "CONTROL",
+   "value": "0x02"
+  },
+  {
+   "expect": null,
+   "mask": null,
+   "op": "write",
+   "page": 3,
+   "quote": "8. Write CONTROL = 0x01 to ENABLE waveform generation.",
+   "reg": "CONTROL",
+   "value": "0x01"
+  },
+  {
+   "expect": "0x03",
+   "mask": "0x07",
+   "op": "read",
+   "page": 3,
+   "quote": "9. Read STATUS; verify READY=1, ACTIVE=1, ERROR=0.",
+   "reg": "STATUS",
+   "value": null
+  }
+ ]
+}

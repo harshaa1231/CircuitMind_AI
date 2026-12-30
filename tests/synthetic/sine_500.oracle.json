@@ -1,0 +1,22 @@
+{
+ "args": [
+  "--shape",
+  "sine",
+  "--f0",
+  "500"
+ ],
+ "metrics": {
+  "freq_zero_cross_hz": 500.0,
+  "ncc": 0.99971,
+  "frequency_hz": 500.00118,
+  "amp_peak_v": 2.37369,
+  "thdn_pct": 2.41517,
+  "thd_pct_h2_h10": 1.12713,
+  "expected_amp_peak_v": 2.37575,
+  "freq_err_pct": 0.00024,
+  "carrier_hz": 62500.0,
+  "edge_write_agreement_max_cycles": 1.0,
+  "periods_K": 40.0,
+  "isr_cycles_max": 115.0
+ }
+}

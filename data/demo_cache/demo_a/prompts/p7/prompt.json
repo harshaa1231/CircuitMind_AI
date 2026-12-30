@@ -1,0 +1,7 @@
+{
+ "id": "p7",
+ "prompt": "sine on D5",
+ "expect": {
+  "state": "rejected"
+ }
+}

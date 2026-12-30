@@ -1,0 +1,7 @@
+{
+ "id": "p8",
+ "prompt": "generate a waveform",
+ "expect": {
+  "state": "needs_confirmation"
+ }
+}

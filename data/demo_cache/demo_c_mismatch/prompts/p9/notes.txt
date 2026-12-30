@@ -1,0 +1,3 @@
+device_facts: library (cached)
+netlist from <repo>/runs/demo_netlists/demo_c_mismatch.json (VLM parse, models {'A': 'gemma-4-26b-a4b-it'})
+IDENTITY_MISMATCH: Schematic shows ATmega328-PU (ATMEGA328); the datasheet facts are for ATmega328P. Confirm the part or supply the matching datasheet.

@@ -1,0 +1,59 @@
+{
+ "schema": "run/v1",
+ "run_id": "r_20261124_202551_2e5a",
+ "board": "real_uno_r3",
+ "state": "verified",
+ "history": [
+  {
+   "state": "interpreting",
+   "t": "2026-11-24T20:25:51+00:00"
+  },
+  {
+   "state": "ready_to_generate",
+   "t": "2026-11-24T20:25:51+00:00"
+  },
+  {
+   "state": "generating",
+   "t": "2026-11-24T20:25:51+00:00"
+  },
+  {
+   "state": "compiling",
+   "t": "2026-11-24T20:25:51+00:00"
+  },
+  {
+   "state": "simulating",
+   "t": "2026-11-24T20:25:52+00:00"
+  },
+  {
+   "state": "verified",
+   "t": "2026-11-24T20:25:52+00:00"
+  }
+ ],
+ "artifacts": [
+  "device_facts",
+  "netlist",
+  "subsystems",
+  "board_graph",
+  "spec",
+  "plan",
+  "trace",
+  "report",
+  "codegen",
+  "build",
+  "source_manifest"
+ ],
+ "cost": {
+  "model_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "usd": 0.0,
+  "cache_hits": 2
+ },
+ "latency_ms": {
+  "plan": 2.0,
+  "generate": 1.0,
+  "compile": 278.0,
+  "simulate": 81.0
+ },
+ "repairs": 0
+}

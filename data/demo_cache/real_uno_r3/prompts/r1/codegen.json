@@ -1,0 +1,128 @@
+{
+ "schema": "codegen/v1",
+ "run_id": "r_20261124_202551_7230",
+ "generator": "llm",
+ "model": "gemini-3.5-flash-lite",
+ "attempt": 1,
+ "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nvoid setup() {\n  DDRB |= _BV(DDB1);\n  TCCR1A = 0;\n  TCCR1B = 0;\n  ICR1 = 15999;\n  OCR1A = 7999;\n  TCCR1A = _BV(COM1A1) | _BV(WGM11);\n  TCCR1B = _BV(WGM13) | _BV(WGM12) | _BV(CS10);\n}\n\nvoid loop() {\n}",
+ "lint": [
+  {
+   "rule": "ASSIGN_TCCR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "DDR_SET",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_CORE_IO_ON_OUTPUT_PIN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "ISR_VECTOR_MATCHES_PLAN",
+   "pass": true,
+   "detail": "hardware PWM: no ISR required"
+  },
+  {
+   "rule": "LUT_CLAMPED",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "PROGMEM_LUT",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "TOP_BEFORE_CLOCK",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_DELAY_IN_ISR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "CONSTANTS_MATCH_PLAN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "SOURCE_POLICY",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "explanations": [
+  {
+   "lines": [
+    6
+   ],
+   "text": "Setting the DDB1 bit in DDRB configures PB1 (Arduino D9 / OC1A) as an output driver according to the hardware requirements.",
+   "cites": [
+    "reg:DDRB",
+    "rule:OC_PIN_NEEDS_DDR"
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "text": "Clearing TCCR1A and TCCR1B resets Timer1 to a known default state before configuring PWM modes.",
+   "cites": [
+    "reg:TCCR1A",
+    "reg:TCCR1B"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "text": "Setting ICR1 to 15999 defines the TOP value for Fast PWM mode 14, establishing the 1000 Hz PWM frequency.",
+   "cites": [
+    "reg:ICR1L",
+    "reg:ICR1H"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "text": "Setting OCR1A to 7999 defines the compare match value, giving a 50 percent duty cycle.",
+   "cites": [
+    "reg:OCR1AL",
+    "reg:OCR1AH"
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "text": "Configuring TCCR1A with COM1A1 and WGM11 sets non-inverting Fast PWM mode with TOP defined by ICR1.",
+   "cites": [
+    "reg:TCCR1A"
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "text": "Configuring TCCR1B with WGM13, WGM12, and CS10 starts Timer1 with a prescaler of 1, starting the clock last.",
+   "cites": [
+    "reg:TCCR1B"
+   ]
+  }
+ ],
+ "signature": {
+  "alg": "HMAC-SHA256",
+  "sketch_sha256": "267cdfd3e639a38a5d4afd265f81177013d42a2902b0936ba8a345ecab2bfc6c",
+  "plan_sha256": "d48cc62e48cff3c0d88e0106de7ac56d77967e4e677e6fe2da8340cf4a8a11de",
+  "expires": "2026-11-24T20:40:51Z",
+  "mac": "ff41195d05f855d7bc168d15475e26d146f86d5406c10c009c11324ffebaa659"
+ }
+}

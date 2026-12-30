@@ -1,0 +1,24 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "s1",
+ "response": {
+  "clarification": "The requested pin D5 does not match any available board output candidates. Which output net should be used?",
+  "duty_pct": {
+   "status": "unknown",
+   "value": null
+  },
+  "freq_hz": {
+   "status": "unknown",
+   "value": null
+  },
+  "output_net": {
+   "status": "unknown",
+   "value": null
+  },
+  "shape": {
+   "status": "known",
+   "value": "sine"
+  }
+ },
+ "task": "SPEC"
+}

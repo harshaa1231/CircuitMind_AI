@@ -1,0 +1,12 @@
+[
+ {
+  "refdes": "R1",
+  "pin": "1",
+  "net": "PWM_OUT"
+ },
+ {
+  "refdes": "U1",
+  "pin": "22",
+  "net": "GND"
+ }
+]

@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "app.py": {
+      "includeFiles": "{toolchain/**,cm/**}",
+      "maxDuration": 60
+    }
+  }
+}

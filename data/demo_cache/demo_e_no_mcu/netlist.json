@@ -1,0 +1,134 @@
+{
+ "schema": "netlist/v1",
+ "run_id": "schematic",
+ "components": [
+  {
+   "refdes": "R1",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "1k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "R2",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "10k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C1",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "10n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C2",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "10n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "U1",
+   "part": {
+    "value": "NE555P",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": "analog"
+  }
+ ],
+ "nets": [],
+ "target": null,
+ "other_programmable": [],
+ "disputes": [],
+ "validation": {
+  "errors": [
+   {
+    "code": "NO_PROGRAMMABLE_IC",
+    "message": "No reprogrammable IC found on this schematic (found: NE555P). This tool generates firmware for a microcontroller it can program.",
+    "refs": []
+   }
+  ],
+  "warnings": []
+ },
+ "stats": {
+  "calls": 1,
+  "passes": [
+   "A"
+  ],
+  "models": {
+   "A": "gemma-4-26b-a4b-it"
+  }
+ }
+}

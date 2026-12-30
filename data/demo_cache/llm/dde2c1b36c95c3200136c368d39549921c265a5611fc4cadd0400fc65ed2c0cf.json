@@ -1,0 +1,1129 @@
+{
+ "model": "gemini-3.6-flash",
+ "prompt_version": "b2",
+ "response": {
+  "nets": [
+   {
+    "members": [
+     {
+      "pin": "1",
+      "refdes": "RN1A"
+     },
+     {
+      "pin": "3",
+      "refdes": "U1"
+     },
+     {
+      "pin": "8",
+      "refdes": "POWER"
+     }
+    ],
+    "name": "VIN",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "8",
+      "refdes": "RN1A"
+     },
+     {
+      "pin": "2",
+      "refdes": "RN1B"
+     },
+     {
+      "pin": "3",
+      "refdes": "U5A"
+     }
+    ],
+    "name": "CMP",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "1",
+      "refdes": "U5A"
+     },
+     {
+      "pin": "1",
+      "refdes": "T1"
+     }
+    ],
+    "name": "GATE_CMD",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "U5A"
+     },
+     {
+      "pin": "5",
+      "refdes": "U2"
+     },
+     {
+      "pin": "1",
+      "refdes": "C3"
+     },
+     {
+      "pin": "4",
+      "refdes": "POWER"
+     }
+    ],
+    "name": "+3V3",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "F1"
+     },
+     {
+      "pin": "3",
+      "refdes": "T1"
+     },
+     {
+      "pin": "1",
+      "refdes": "U2"
+     },
+     {
+      "pin": "3",
+      "refdes": "U2"
+     }
+    ],
+    "name": "USBVCC",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "15",
+      "refdes": "U3"
+     },
+     {
+      "pin": "5",
+      "refdes": "U5B"
+     },
+     {
+      "pin": "19",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "3",
+      "refdes": "ICSP"
+     },
+     {
+      "pin": "6",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "SCK",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "6",
+      "refdes": "U5B"
+     },
+     {
+      "pin": "7",
+      "refdes": "U5B"
+     },
+     {
+      "pin": "1",
+      "refdes": "RN2A"
+     }
+    ],
+    "name": "TP_LL",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "D1"
+     },
+     {
+      "pin": "1",
+      "refdes": "PC1"
+     }
+    ],
+    "name": "PWRIN",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "1",
+      "refdes": "C1"
+     },
+     {
+      "pin": "2",
+      "refdes": "T1"
+     },
+     {
+      "pin": "8",
+      "refdes": "U5A"
+     },
+     {
+      "pin": "2",
+      "refdes": "U1"
+     },
+     {
+      "pin": "4",
+      "refdes": "U1"
+     },
+     {
+      "pin": "1",
+      "refdes": "PC2"
+     },
+     {
+      "pin": "1",
+      "refdes": "C2"
+     },
+     {
+      "pin": "4",
+      "refdes": "RN4D"
+     },
+     {
+      "pin": "2",
+      "refdes": "POWER"
+     },
+     {
+      "pin": "5",
+      "refdes": "POWER"
+     },
+     {
+      "pin": "2",
+      "refdes": "ICSP1"
+     },
+     {
+      "pin": "4",
+      "refdes": "U3"
+     },
+     {
+      "pin": "31",
+      "refdes": "U3"
+     },
+     {
+      "pin": "32",
+      "refdes": "U3"
+     },
+     {
+      "pin": "5",
+      "refdes": "RN1D"
+     },
+     {
+      "pin": "1",
+      "refdes": "C6"
+     },
+     {
+      "pin": "1",
+      "refdes": "L2"
+     },
+     {
+      "pin": "2",
+      "refdes": "ICSP"
+     },
+     {
+      "pin": "1",
+      "refdes": "C4"
+     },
+     {
+      "pin": "7",
+      "refdes": "ZU4"
+     }
+    ],
+    "name": "+5V",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "C1"
+     },
+     {
+      "pin": "7",
+      "refdes": "RN1B"
+     },
+     {
+      "pin": "4",
+      "refdes": "U5A"
+     },
+     {
+      "pin": "2",
+      "refdes": "X1"
+     },
+     {
+      "pin": "3",
+      "refdes": "X1"
+     },
+     {
+      "pin": "2",
+      "refdes": "PC1"
+     },
+     {
+      "pin": "1",
+      "refdes": "U1"
+     },
+     {
+      "pin": "2",
+      "refdes": "PC2"
+     },
+     {
+      "pin": "2",
+      "refdes": "C2"
+     },
+     {
+      "pin": "2",
+      "refdes": "U2"
+     },
+     {
+      "pin": "2",
+      "refdes": "C3"
+     },
+     {
+      "pin": "6",
+      "refdes": "POWER"
+     },
+     {
+      "pin": "7",
+      "refdes": "POWER"
+     },
+     {
+      "pin": "6",
+      "refdes": "ICSP1"
+     },
+     {
+      "pin": "2",
+      "refdes": "CD1206-S01575"
+     },
+     {
+      "pin": "6",
+      "refdes": "RN1C"
+     },
+     {
+      "pin": "2",
+      "refdes": "C9"
+     },
+     {
+      "pin": "3",
+      "refdes": "XT1"
+     },
+     {
+      "pin": "2",
+      "refdes": "C11"
+     },
+     {
+      "pin": "3",
+      "refdes": "U3"
+     },
+     {
+      "pin": "33",
+      "refdes": "U3"
+     },
+     {
+      "pin": "2",
+      "refdes": "Z1"
+     },
+     {
+      "pin": "2",
+      "refdes": "Z2"
+     },
+     {
+      "pin": "4",
+      "refdes": "X2"
+     },
+     {
+      "pin": "2",
+      "refdes": "L1"
+     },
+     {
+      "pin": "2",
+      "refdes": "C7"
+     },
+     {
+      "pin": "5",
+      "refdes": "RN2D"
+     },
+     {
+      "pin": "2",
+      "refdes": "C5"
+     },
+     {
+      "pin": "1",
+      "refdes": "S1"
+     },
+     {
+      "pin": "2",
+      "refdes": "S1"
+     },
+     {
+      "pin": "2",
+      "refdes": "C10"
+     },
+     {
+      "pin": "8",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "22",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "6",
+      "refdes": "ICSP"
+     },
+     {
+      "pin": "2",
+      "refdes": "C4"
+     },
+     {
+      "pin": "7",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "GND",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "5",
+      "refdes": "ICSP1"
+     },
+     {
+      "pin": "1",
+      "refdes": "CD1206-S01575"
+     },
+     {
+      "pin": "3",
+      "refdes": "RN1C"
+     },
+     {
+      "pin": "24",
+      "refdes": "U3"
+     }
+    ],
+    "name": "RESET2",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "1",
+      "refdes": "ICSP1"
+     },
+     {
+      "pin": "17",
+      "refdes": "U3"
+     }
+    ],
+    "name": "MISO2",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "4",
+      "refdes": "ICSP1"
+     },
+     {
+      "pin": "16",
+      "refdes": "U3"
+     }
+    ],
+    "name": "MOSI2",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "3",
+      "refdes": "ICSP1"
+     },
+     {
+      "pin": "15",
+      "refdes": "U3"
+     }
+    ],
+    "name": "SCK2",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "1",
+      "refdes": "X2"
+     },
+     {
+      "pin": "1",
+      "refdes": "F1"
+     }
+    ],
+    "name": "XUSB",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "X2"
+     },
+     {
+      "pin": "1",
+      "refdes": "Z1"
+     },
+     {
+      "pin": "1",
+      "refdes": "RN3A"
+     }
+    ],
+    "name": "RD-",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "3",
+      "refdes": "X2"
+     },
+     {
+      "pin": "1",
+      "refdes": "Z2"
+     },
+     {
+      "pin": "4",
+      "refdes": "RN3D"
+     }
+    ],
+    "name": "RD+",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "5",
+      "refdes": "X2"
+     },
+     {
+      "pin": "6",
+      "refdes": "X2"
+     },
+     {
+      "pin": "1",
+      "refdes": "C7"
+     },
+     {
+      "pin": "1",
+      "refdes": "L1"
+     }
+    ],
+    "name": "USHIELD",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "28",
+      "refdes": "U3"
+     },
+     {
+      "pin": "2",
+      "refdes": "C8"
+     }
+    ],
+    "name": "UGND",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "27",
+      "refdes": "U3"
+     },
+     {
+      "pin": "1",
+      "refdes": "C8"
+     }
+    ],
+    "name": "TP_VUCAP",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "U3"
+     },
+     {
+      "pin": "1",
+      "refdes": "C9"
+     },
+     {
+      "pin": "2",
+      "refdes": "XT1"
+     },
+     {
+      "pin": "2",
+      "refdes": "Y1"
+     },
+     {
+      "pin": "10",
+      "refdes": "ZU4"
+     }
+    ],
+    "name": "XTAL2",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "1",
+      "refdes": "U3"
+     },
+     {
+      "pin": "1",
+      "refdes": "C11"
+     },
+     {
+      "pin": "1",
+      "refdes": "XT1"
+     },
+     {
+      "pin": "1",
+      "refdes": "Y1"
+     },
+     {
+      "pin": "9",
+      "refdes": "ZU4"
+     }
+    ],
+    "name": "XTAL1",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "13",
+      "refdes": "U3"
+     },
+     {
+      "pin": "1",
+      "refdes": "C5"
+     }
+    ],
+    "name": "DTR",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "1",
+      "refdes": "R2"
+     }
+    ],
+    "name": "RESET-EN",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "3",
+      "refdes": "POWER"
+     },
+     {
+      "pin": "4",
+      "refdes": "RN1D"
+     },
+     {
+      "pin": "3",
+      "refdes": "S1"
+     },
+     {
+      "pin": "4",
+      "refdes": "S1"
+     },
+     {
+      "pin": "2",
+      "refdes": "D2"
+     },
+     {
+      "pin": "1",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "5",
+      "refdes": "ICSP"
+     }
+    ],
+    "name": "RESET",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "L2"
+     },
+     {
+      "pin": "2",
+      "refdes": "C6"
+     },
+     {
+      "pin": "20",
+      "refdes": "ZU4"
+     }
+    ],
+    "name": "AVCC",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "21",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "8",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "AREF",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "28",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "6",
+      "refdes": "AD"
+     },
+     {
+      "pin": "10",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "AD5/SCL",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "27",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "5",
+      "refdes": "AD"
+     },
+     {
+      "pin": "9",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "AD4/SDA",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "26",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "4",
+      "refdes": "AD"
+     }
+    ],
+    "name": "AD3",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "25",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "3",
+      "refdes": "AD"
+     }
+    ],
+    "name": "AD2",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "24",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "2",
+      "refdes": "AD"
+     }
+    ],
+    "name": "AD1",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "23",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "1",
+      "refdes": "AD"
+     }
+    ],
+    "name": "AD0",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "14",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "1",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "IO8",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "15",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "2",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "IO9",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "16",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "3",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "SS",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "17",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "4",
+      "refdes": "ICSP"
+     },
+     {
+      "pin": "4",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "MOSI",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "18",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "1",
+      "refdes": "ICSP"
+     },
+     {
+      "pin": "5",
+      "refdes": "IOH"
+     }
+    ],
+    "name": "MISO",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "13",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "2",
+      "refdes": "RN4B"
+     },
+     {
+      "pin": "8",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO7",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "12",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "7",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO6",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "11",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "6",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO5",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "6",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "5",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO4",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "5",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "4",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO3",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "4",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "3",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO2",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "3",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "6",
+      "refdes": "RN4C"
+     },
+     {
+      "pin": "2",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO1",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "ZU4"
+     },
+     {
+      "pin": "1",
+      "refdes": "RN4A"
+     },
+     {
+      "pin": "1",
+      "refdes": "IOL"
+     }
+    ],
+    "name": "IO0",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "8",
+      "refdes": "U3"
+     },
+     {
+      "pin": "8",
+      "refdes": "RN4A"
+     }
+    ],
+    "name": "M8RXD",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "9",
+      "refdes": "U3"
+     },
+     {
+      "pin": "7",
+      "refdes": "RN4B"
+     }
+    ],
+    "name": "M8TXD",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "18",
+      "refdes": "U3"
+     },
+     {
+      "pin": "1",
+      "refdes": "JP2"
+     }
+    ],
+    "name": "PB4",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "19",
+      "refdes": "U3"
+     },
+     {
+      "pin": "2",
+      "refdes": "JP2"
+     }
+    ],
+    "name": "PB5",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "20",
+      "refdes": "U3"
+     },
+     {
+      "pin": "3",
+      "refdes": "JP2"
+     }
+    ],
+    "name": "PB6",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "21",
+      "refdes": "U3"
+     },
+     {
+      "pin": "4",
+      "refdes": "JP2"
+     }
+    ],
+    "name": "PB7",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "10",
+      "refdes": "U3"
+     },
+     {
+      "pin": "4",
+      "refdes": "RN2D"
+     }
+    ],
+    "name": "USB boot En",
+    "status": "known"
+   },
+   {
+    "members": [
+     {
+      "pin": "10",
+      "refdes": "U3"
+     }
+    ],
+    "name": "RXLED",
+    "status": "ambiguous"
+   },
+   {
+    "members": [
+     {
+      "pin": "11",
+      "refdes": "U3"
+     }
+    ],
+    "name": "TXLED",
+    "status": "ambiguous"
+   },
+   {
+    "members": [
+     {
+      "pin": "2",
+      "refdes": "L13"
+     },
+     {
+      "pin": "1",
+      "refdes": "D1"
+     }
+    ],
+    "name": "TP_LCMD",
+    "status": "known"
+   }
+  ]
+ },
+ "task": "B2"
+}

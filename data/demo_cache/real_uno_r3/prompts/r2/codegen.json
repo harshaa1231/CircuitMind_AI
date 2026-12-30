@@ -1,0 +1,125 @@
+{
+ "schema": "codegen/v1",
+ "run_id": "r_20261124_202551_2e5a",
+ "generator": "llm",
+ "model": "gemini-3.5-flash-lite",
+ "attempt": 1,
+ "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nvoid setup() {\n  DDRD |= _BV(DDD3);\n  TCCR2A = 0;\n  TCCR2B = 0;\n  OCR2A = 249;\n  OCR2B = 124;\n  TCCR2A = _BV(COM2B1) | _BV(WGM21) | _BV(WGM20);\n  TCCR2B = _BV(WGM22) | _BV(CS22);\n}\n\nvoid loop() {}\n",
+ "lint": [
+  {
+   "rule": "ASSIGN_TCCR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "DDR_SET",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_CORE_IO_ON_OUTPUT_PIN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "ISR_VECTOR_MATCHES_PLAN",
+   "pass": true,
+   "detail": "hardware PWM: no ISR required"
+  },
+  {
+   "rule": "LUT_CLAMPED",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "PROGMEM_LUT",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "TOP_BEFORE_CLOCK",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_DELAY_IN_ISR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "CONSTANTS_MATCH_PLAN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "SOURCE_POLICY",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "explanations": [
+  {
+   "lines": [
+    6
+   ],
+   "text": "The Data Direction Register (DDR) bit corresponding to the OC1A or OC1B pin must be set in order to enable the output driver.",
+   "cites": [
+    "rule:OC_PIN_NEEDS_DDR"
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "text": "Configure TCCR2A and TCCR2B by assigning them with equal operator to clear what Arduino init presets.",
+   "cites": [
+    "reg:TCCR2A",
+    "reg:TCCR2B"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "text": "Write the TOP register OCR2A before the register that starts the clock.",
+   "cites": [
+    "reg:OCR2A"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "text": "Set the OCR2B compare register for 50% duty cycle.",
+   "cites": [
+    "reg:OCR2B"
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "text": "Configure non-inverting mode on OC2B and WGM bits 1 and 0 for Fast PWM mode 7.",
+   "cites": [
+    "reg:TCCR2A"
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "text": "Configure WGM bit 2 and set clock select prescaler to 64 to start the clock last.",
+   "cites": [
+    "reg:TCCR2B"
+   ]
+  }
+ ],
+ "signature": {
+  "alg": "HMAC-SHA256",
+  "sketch_sha256": "63faae187c8412d691df27be2728dab7f5268766b5cb274d8da4b57a12391ae6",
+  "plan_sha256": "17283e42cc7f8180cbf3a1511e87eb03765673a850b48f292afec80c554e2b49",
+  "expires": "2026-11-24T20:40:51Z",
+  "mac": "3952e676bee71005ef49727573a246b5adc880422995603aee0e01235e380b07"
+ }
+}

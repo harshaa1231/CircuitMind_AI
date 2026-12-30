@@ -1,0 +1,66 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202435_636f",
+ "status": "ok",
+ "reason": null,
+ "strategy": "dds_pwm_rc",
+ "waveform": {
+  "shape": "triangle",
+  "freq_hz": 500.0,
+  "duty_pct": null
+ },
+ "output": {
+  "net": "WAVE_OUT",
+  "drive_net": "PWM_OUT",
+  "arduino": "D9",
+  "port": "PB1",
+  "package_pin": "15",
+  "function": "OC1A"
+ },
+ "timer": {
+  "name": "TIMER1",
+  "wgm": 5,
+  "prescaler": 1,
+  "top": 255,
+  "isr": "TIMER1_OVF_vect",
+  "ocr": "OCR1AL"
+ },
+ "carrier_hz": 62500.0,
+ "dds": {
+  "acc_bits": 32,
+  "lut_size": 256,
+  "tuning_word": 34359738,
+  "f_actual_hz": 499.9999946448952,
+  "lut_clamp": [
+   1,
+   254
+  ]
+ },
+ "hwpwm": null,
+ "rc": {
+  "source": "schematic",
+  "r_ohm": 1000.0,
+  "c_f": 1.0000000000000001e-07,
+  "fc_hz": 1591.55,
+  "gain_at_f": 0.954,
+  "phase_deg": -17.44
+ },
+ "budget": {
+  "isr_cycles_gate": 200
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [
+  "pin:U1.15",
+  "periph:OC1A"
+ ],
+ "explanation": "triangle 500 Hz on WAVE_OUT: D9 (PB1/OC1A) drives it, so TIMER1 runs 8-bit fast PWM (WGM 5) at prescaler 1 = 62.5 kHz carrier. DDS tuning word M = round(f*2^32/62500) = 34359738 gives 499.9999946 Hz. RC 1000 ohm / 1e-07 F (schematic): fc 1591.55 Hz, gain 0.954 at f. Note: Timer1 is also used by the Servo library."
+}

@@ -1,0 +1,323 @@
+{
+ "schema": "netlist/v1",
+ "run_id": "schematic",
+ "components": [
+  {
+   "refdes": "R2",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "10k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C4",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C5",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C6",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "U1",
+   "part": {
+    "value": "ATmega328-PU",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": "mcu"
+  },
+  {
+   "refdes": "Y1",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "16MHz",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C2",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "22p",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C3",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "22p",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "J1",
+   "part": {
+    "value": "unknown",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": "interface"
+  },
+  {
+   "refdes": "R1",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "1k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "C1",
+   "part": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "J2",
+   "part": {
+    "value": "unknown",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": "interface"
+  },
+  {
+   "refdes": "SW1",
+   "part": {
+    "value": "unknown",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  },
+  {
+   "refdes": "W1",
+   "part": {
+    "value": "unknown",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [],
+   "ic_class": null
+  }
+ ],
+ "nets": [],
+ "target": null,
+ "other_programmable": [],
+ "disputes": [],
+ "validation": {
+  "errors": [
+   {
+    "code": "IDENTITY_MISMATCH",
+    "message": "Schematic shows ATmega328-PU (ATMEGA328); the datasheet facts are for ATmega328P. Confirm the part or supply the matching datasheet.",
+    "refs": []
+   }
+  ],
+  "warnings": []
+ },
+ "stats": {
+  "calls": 1,
+  "passes": [
+   "A"
+  ],
+  "models": {
+   "A": "gemma-4-26b-a4b-it"
+  }
+ }
+}

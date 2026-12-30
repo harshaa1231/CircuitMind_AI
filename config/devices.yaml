@@ -1,0 +1,53 @@
+# Reprogrammable devices the identity check recognises (BACKEND_SPEC.md §3.1). Pass A's ic_class is a hint;
+# this table decides. `supported` = this version can plan, generate, compile and simulate for it.
+devices:
+  ATMEGA328P:  {programmable: true, supported: true,  family: megaAVR}
+  ATMEGA328:   {programmable: true, supported: false, family: megaAVR, note: "the non-P part, a different device"}
+  ATMEGA168A:  {programmable: true, supported: false, family: megaAVR}
+  ATMEGA168PA: {programmable: true, supported: false, family: megaAVR}
+  ATMEGA88A:   {programmable: true, supported: false, family: megaAVR}
+  ATMEGA88PA:  {programmable: true, supported: false, family: megaAVR}
+  ATMEGA48A:   {programmable: true, supported: false, family: megaAVR}
+  ATMEGA48PA:  {programmable: true, supported: false, family: megaAVR}
+  ATMEGA16U2:  {programmable: true, supported: false, family: megaAVR USB}
+  ATMEGA32U4:  {programmable: true, supported: false, family: megaAVR USB}
+  ATMEGA2560:  {programmable: true, supported: false, family: megaAVR}
+  ATTINY85:    {programmable: true, supported: false, family: tinyAVR}
+  R7FA4M1AB3CFM: {programmable: true, supported: false, family: Renesas RA4M1 (Arm Cortex-M4)}
+  RA4M1:       {programmable: true, supported: false, family: Renesas RA4M1 (Arm Cortex-M4)}
+  ESP32:       {programmable: true, supported: false, family: Espressif ESP32}
+  RP2040:      {programmable: true, supported: false, family: Raspberry Pi RP2040}
+  STM32F103C8: {programmable: true, supported: false, family: STM32F1}
+# Development boards drawn as one block ("U1 ARDUINO UNO"): the board → the chip on it. Header pins (A4, D9) are the
+# board's, not the chip's, so a board is a HOST for an external IC, never a pin-level timer target.
+boards:
+  ARDUINOUNO: ATMEGA328P
+  ARDUINOUNOR3: ATMEGA328P
+  ARDUINONANO: ATMEGA328P
+  ARDUINONANOEVERY: ATMEGA4809
+  ARDUINONANO33: SAMD21
+  ARDUINONANOESP32: ESP32S3
+  ARDUINOPROMINI: ATMEGA328P
+  ARDUINODUEMILANOVE: ATMEGA328P
+  ARDUINOUNOR4: RA4M1
+  ARDUINOUNOR4MINIMA: RA4M1
+  ARDUINOUNOR4WIFI: RA4M1
+  ARDUINOMEGA: ATMEGA2560
+  ARDUINOMEGA2560: ATMEGA2560
+  ARDUINOLEONARDO: ATMEGA32U4
+# Board clocks (each board's own crystal/resonator, from its published schematic). A Pro Mini or Nano labelled
+# 3.3 V / 8 MHz runs at 8 MHz (cm/schematic/board.py reads that from the label).
+board_clock_hz:
+  ARDUINOUNO: 16000000
+  ARDUINOUNOR3: 16000000
+  ARDUINONANO: 16000000
+  ARDUINOPROMINI: 16000000
+  ARDUINODUEMILANOVE: 16000000
+# Ordering-code suffix → package (Microchip AVR ordering information)
+package_suffix:
+  PU: PDIP-28
+  P: PDIP-28
+  AU: TQFP-32
+  A: TQFP-32
+  MU: MLF-32
+  M: MLF-32

@@ -1,0 +1,66 @@
+{
+ "schema": "subsystems/v1",
+ "run_id": "schematic",
+ "subsystems": [
+  {
+   "id": "sub:power",
+   "kind": "power",
+   "members": [
+    "net:+3V3",
+    "net:+5V",
+    "net:AVCC",
+    "net:GND",
+    "net:USBVCC",
+    "net:VIN",
+    "comp:C1",
+    "comp:C2",
+    "comp:C3",
+    "comp:C4",
+    "comp:C6",
+    "comp:C7"
+   ],
+   "params": {
+    "decoupling_caps": 6
+   },
+   "rule": "power/ground nets + caps from power to ground"
+  },
+  {
+   "id": "sub:clock",
+   "kind": "clock",
+   "members": [
+    "comp:XT1",
+    "pin:ZU4.9",
+    "pin:ZU4.10"
+   ],
+   "params": {
+    "f_cpu_hz": 16000000.0,
+    "source": "16MHz"
+   },
+   "rule": "crystal/resonator across XTAL1/XTAL2 (+ load caps to GND)"
+  },
+  {
+   "id": "sub:reset",
+   "kind": "reset",
+   "members": [
+    "pin:ZU4.1",
+    "net:RESET"
+   ],
+   "params": {
+    "pullup": null
+   },
+   "rule": "RESET pin net + pull-up R + cap"
+  },
+  {
+   "id": "sub:programming_ICSP",
+   "kind": "programming",
+   "members": [
+    "comp:ICSP"
+   ],
+   "params": {
+    "interface": "ISP"
+   },
+   "rule": "2x3 header with MISO, MOSI, SCK, RESET"
+  }
+ ],
+ "overview": null
+}

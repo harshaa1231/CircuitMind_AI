@@ -1,0 +1,41 @@
+{
+ "model": "gemini-3.6-flash",
+ "prompt_version": "c1",
+ "response": {
+  "answers": [
+   {
+    "answer": "GND",
+    "q": 1
+   },
+   {
+    "answer": "+5V",
+    "q": 2
+   },
+   {
+    "answer": "GND",
+    "q": 3
+   },
+   {
+    "answer": "cannot_tell",
+    "q": 4
+   },
+   {
+    "answer": "GND",
+    "q": 5
+   },
+   {
+    "answer": "USBVCC",
+    "q": 6
+   },
+   {
+    "answer": "GND",
+    "q": 7
+   },
+   {
+    "answer": "cannot_tell",
+    "q": 8
+   }
+  ]
+ },
+ "task": "C"
+}

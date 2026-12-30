@@ -1,0 +1,2 @@
+device_facts: library (cached)
+netlist from <repo>/runs/demo_netlists/real_uno_r3.json (VLM parse, models see run log)

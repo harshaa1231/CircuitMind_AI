@@ -1,0 +1,1084 @@
+{
+ "schema": "netlist/v1",
+ "run_id": "gt_demo_stm32",
+ "components": [
+  {
+   "refdes": "C1",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "WAVE_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C2",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C3",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "22p",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "OSC_IN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C4",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "22p",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "OSC_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "J2",
+   "part": {
+    "value": "Conn_01x02",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "OUT",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "Pin_1_1",
+     "net": {
+      "value": "WAVE_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "Pin_2_2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R1",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "PWM_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "WAVE_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R2",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "NRST",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R3",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "BOOT0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "U1",
+   "part": {
+    "value": "STM32F103C8T6",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "VBAT_1",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "PC13_2",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "PC14_3",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "PC15_4",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "PD0_5",
+     "net": {
+      "value": "OSC_IN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "PD1_6",
+     "net": {
+      "value": "OSC_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "NRST_7",
+     "net": {
+      "value": "NRST",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "VSSA_8",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "9",
+     "name": "VDDA_9",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "10",
+     "name": "PA0_10",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "11",
+     "name": "PA1_11",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "12",
+     "name": "PA2_12",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "13",
+     "name": "PA3_13",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "14",
+     "name": "PA4_14",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "15",
+     "name": "PA5_15",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "16",
+     "name": "PA6_16",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "17",
+     "name": "PA7_17",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "18",
+     "name": "PB0_18",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "19",
+     "name": "PB1_19",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "20",
+     "name": "PB2_20",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "21",
+     "name": "PB10_21",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "22",
+     "name": "PB11_22",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "23",
+     "name": "VSS_23",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "24",
+     "name": "VDD_24",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "25",
+     "name": "PB12_25",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "26",
+     "name": "PB13_26",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "27",
+     "name": "PB14_27",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "28",
+     "name": "PB15_28",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "29",
+     "name": "PA8_29",
+     "net": {
+      "value": "PWM_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "30",
+     "name": "PA9_30",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "31",
+     "name": "PA10_31",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "32",
+     "name": "PA11_32",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "33",
+     "name": "PA12_33",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "34",
+     "name": "PA13_34",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "35",
+     "name": "VSS_35",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "36",
+     "name": "VDD_36",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "37",
+     "name": "PA14_37",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "38",
+     "name": "PA15_38",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "39",
+     "name": "PB3_39",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "40",
+     "name": "PB4_40",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "41",
+     "name": "PB5_41",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "42",
+     "name": "PB6_42",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "43",
+     "name": "PB7_43",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "44",
+     "name": "BOOT0_44",
+     "net": {
+      "value": "BOOT0",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "45",
+     "name": "PB8_45",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "46",
+     "name": "PB9_46",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "47",
+     "name": "VSS_47",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "48",
+     "name": "VDD_48",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "Y1",
+   "part": {
+    "value": "Crystal",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "8MHz",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "1_1",
+     "net": {
+      "value": "OSC_IN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "2_2",
+     "net": {
+      "value": "OSC_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  }
+ ],
+ "nets": [
+  {
+   "name": "+3V3",
+   "kind": "power",
+   "members": [
+    [
+     "C2",
+     "1"
+    ],
+    [
+     "R2",
+     "1"
+    ],
+    [
+     "U1",
+     "1"
+    ],
+    [
+     "U1",
+     "24"
+    ],
+    [
+     "U1",
+     "36"
+    ],
+    [
+     "U1",
+     "48"
+    ],
+    [
+     "U1",
+     "9"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "BOOT0",
+   "kind": "signal",
+   "members": [
+    [
+     "R3",
+     "1"
+    ],
+    [
+     "U1",
+     "44"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "NRST",
+   "kind": "signal",
+   "members": [
+    [
+     "R2",
+     "2"
+    ],
+    [
+     "U1",
+     "7"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "OSC_IN",
+   "kind": "signal",
+   "members": [
+    [
+     "C3",
+     "1"
+    ],
+    [
+     "U1",
+     "5"
+    ],
+    [
+     "Y1",
+     "1"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "OSC_OUT",
+   "kind": "signal",
+   "members": [
+    [
+     "C4",
+     "1"
+    ],
+    [
+     "U1",
+     "6"
+    ],
+    [
+     "Y1",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "PWM_OUT",
+   "kind": "signal",
+   "members": [
+    [
+     "R1",
+     "1"
+    ],
+    [
+     "U1",
+     "29"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "WAVE_OUT",
+   "kind": "signal",
+   "members": [
+    [
+     "C1",
+     "1"
+    ],
+    [
+     "J2",
+     "1"
+    ],
+    [
+     "R1",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "GND",
+   "kind": "ground",
+   "members": [
+    [
+     "C1",
+     "2"
+    ],
+    [
+     "C2",
+     "2"
+    ],
+    [
+     "C3",
+     "2"
+    ],
+    [
+     "C4",
+     "2"
+    ],
+    [
+     "J2",
+     "2"
+    ],
+    [
+     "R3",
+     "2"
+    ],
+    [
+     "U1",
+     "23"
+    ],
+    [
+     "U1",
+     "35"
+    ],
+    [
+     "U1",
+     "47"
+    ],
+    [
+     "U1",
+     "8"
+    ]
+   ],
+   "label_seen": true
+  }
+ ],
+ "target": null,
+ "other_programmable": [],
+ "disputes": [],
+ "validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "stats": {
+  "calls": 0,
+  "passes": [],
+  "models": {}
+ }
+}

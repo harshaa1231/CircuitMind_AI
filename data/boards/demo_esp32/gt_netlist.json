@@ -1,0 +1,898 @@
+{
+ "schema": "netlist/v1",
+ "run_id": "gt_demo_esp32",
+ "components": [
+  {
+   "refdes": "C1",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "WAVE_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "C2",
+   "part": {
+    "value": "C",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "100n",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "J2",
+   "part": {
+    "value": "Conn_01x02",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "OUT",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "Pin_1_1",
+     "net": {
+      "value": "WAVE_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "Pin_2_2",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R1",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "1k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "PWM_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "WAVE_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R2",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "EN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "R3",
+   "part": {
+    "value": "R",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": "10k",
+    "status": "known",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": null,
+     "net": {
+      "value": "BOOT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": null,
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  },
+  {
+   "refdes": "U1",
+   "part": {
+    "value": "ESP32-WROOM-32",
+    "status": "known",
+    "candidates": null
+   },
+   "value": {
+    "value": null,
+    "status": "not_applicable",
+    "candidates": null
+   },
+   "package": {
+    "value": null,
+    "status": "unknown",
+    "candidates": null
+   },
+   "page": 1,
+   "pins": [
+    {
+     "number": "1",
+     "name": "GND_1",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "2",
+     "name": "VDD_2",
+     "net": {
+      "value": "+3V3",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "3",
+     "name": "EN_3",
+     "net": {
+      "value": "EN",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "4",
+     "name": "SENSOR_VP_4",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "5",
+     "name": "SENSOR_VN_5",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "6",
+     "name": "IO34_6",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "7",
+     "name": "IO35_7",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "8",
+     "name": "IO32_8",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "9",
+     "name": "IO33_9",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "10",
+     "name": "IO25_10",
+     "net": {
+      "value": "PWM_OUT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "11",
+     "name": "IO26_11",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "12",
+     "name": "IO27_12",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "13",
+     "name": "IO14_13",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "14",
+     "name": "IO12_14",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "15",
+     "name": "GND_15",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "16",
+     "name": "IO13_16",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "17",
+     "name": "SHD/SD2_17",
+     "net": {
+      "value": "SD2-PAD17)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "18",
+     "name": "SWP/SD3_18",
+     "net": {
+      "value": "SD3-PAD18)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "19",
+     "name": "SCS/CMD_19",
+     "net": {
+      "value": "CMD-PAD19)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "20",
+     "name": "SCK/CLK_20",
+     "net": {
+      "value": "CLK-PAD20)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "21",
+     "name": "SDO/SD0_21",
+     "net": {
+      "value": "SD0-PAD21)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "22",
+     "name": "SDI/SD1_22",
+     "net": {
+      "value": "SD1-PAD22)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "23",
+     "name": "IO15_23",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "24",
+     "name": "IO2_24",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "25",
+     "name": "IO0_25",
+     "net": {
+      "value": "BOOT",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "26",
+     "name": "IO4_26",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "27",
+     "name": "IO16_27",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "28",
+     "name": "IO17_28",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "29",
+     "name": "IO5_29",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "30",
+     "name": "IO18_30",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "31",
+     "name": "IO19_31",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "32",
+     "name": "NC_32",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "33",
+     "name": "IO21_33",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "34",
+     "name": "RXD0/IO3_34",
+     "net": {
+      "value": "IO3-PAD34)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "35",
+     "name": "TXD0/IO1_35",
+     "net": {
+      "value": "IO1-PAD35)",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "36",
+     "name": "IO22_36",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "37",
+     "name": "IO23_37",
+     "net": {
+      "value": "NC",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "38",
+     "name": "GND_38",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    },
+    {
+     "number": "39",
+     "name": "GND_39",
+     "net": {
+      "value": "GND",
+      "status": "known",
+      "candidates": null
+     },
+     "provenance": null
+    }
+   ],
+   "ic_class": null
+  }
+ ],
+ "nets": [
+  {
+   "name": "+3V3",
+   "kind": "power",
+   "members": [
+    [
+     "C2",
+     "1"
+    ],
+    [
+     "R2",
+     "1"
+    ],
+    [
+     "U1",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "BOOT",
+   "kind": "signal",
+   "members": [
+    [
+     "R3",
+     "1"
+    ],
+    [
+     "U1",
+     "25"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "EN",
+   "kind": "signal",
+   "members": [
+    [
+     "R2",
+     "2"
+    ],
+    [
+     "U1",
+     "3"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "PWM_OUT",
+   "kind": "signal",
+   "members": [
+    [
+     "R1",
+     "1"
+    ],
+    [
+     "U1",
+     "10"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "WAVE_OUT",
+   "kind": "signal",
+   "members": [
+    [
+     "C1",
+     "1"
+    ],
+    [
+     "J2",
+     "1"
+    ],
+    [
+     "R1",
+     "2"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "GND",
+   "kind": "ground",
+   "members": [
+    [
+     "C1",
+     "2"
+    ],
+    [
+     "C2",
+     "2"
+    ],
+    [
+     "J2",
+     "2"
+    ],
+    [
+     "R3",
+     "2"
+    ],
+    [
+     "U1",
+     "1"
+    ],
+    [
+     "U1",
+     "15"
+    ],
+    [
+     "U1",
+     "38"
+    ],
+    [
+     "U1",
+     "39"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO3-PAD34)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "34"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "CLK-PAD20)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "20"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "CMD-PAD19)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "19"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "SD1-PAD22)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "22"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "SD0-PAD21)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "21"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "SD2-PAD17)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "17"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "SD3-PAD18)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "18"
+    ]
+   ],
+   "label_seen": true
+  },
+  {
+   "name": "IO1-PAD35)",
+   "kind": "signal",
+   "members": [
+    [
+     "U1",
+     "35"
+    ]
+   ],
+   "label_seen": true
+  }
+ ],
+ "target": {
+  "refdes": "U1",
+  "part": "ESP32-WROOM-32",
+  "reason": "ground truth"
+ },
+ "other_programmable": [],
+ "disputes": [],
+ "validation": {
+  "errors": [],
+  "warnings": []
+ },
+ "stats": {
+  "calls": 0,
+  "passes": [],
+  "models": {}
+ }
+}

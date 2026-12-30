@@ -1,0 +1,9 @@
+{
+ "id": "r2",
+ "prompt": "1 kHz square, 50% duty, on D3",
+ "expect": {
+  "state": "verified",
+  "strategy": "hwpwm_t2_mode7",
+  "pin": "D3"
+ }
+}

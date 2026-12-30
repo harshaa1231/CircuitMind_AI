@@ -1,0 +1,1342 @@
+{
+ "model": "gemini-3.6-flash",
+ "prompt_version": "b1",
+ "response": {
+  "assignments": [
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "1",
+    "refdes": "C1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "1",
+    "refdes": "C2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+3V3",
+    "pin": "1",
+    "refdes": "C3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "1",
+    "refdes": "C4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C4",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "DTR",
+    "pin": "1",
+    "refdes": "C5",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RESET2",
+    "pin": "2",
+    "refdes": "C5",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "1",
+    "refdes": "C6",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C6",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "USBVCC",
+    "pin": "1",
+    "refdes": "C7",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C7",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_VUCAP",
+    "pin": "1",
+    "refdes": "C8",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C8",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL1",
+    "pin": "1",
+    "refdes": "C9",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C9",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "1",
+    "refdes": "C10",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C10",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL2",
+    "pin": "1",
+    "refdes": "C11",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "C11",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PWRIN",
+    "pin": "1",
+    "refdes": "D1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VIN",
+    "pin": "2",
+    "refdes": "D1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "1",
+    "refdes": "D2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "2",
+    "refdes": "D2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "1",
+    "refdes": "D3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "2",
+    "refdes": "D3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VCC",
+    "pin": "1",
+    "refdes": "F1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "USBVCC",
+    "pin": "2",
+    "refdes": "F1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UGND",
+    "pin": "1",
+    "refdes": "L1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "L1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "1",
+    "refdes": "L2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AVCC",
+    "pin": "2",
+    "refdes": "L2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_LCMD",
+    "pin": "1",
+    "refdes": "L13",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK",
+    "pin": "2",
+    "refdes": "L13",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "1",
+    "refdes": "R1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "2",
+    "refdes": "R1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RESET",
+    "pin": "1",
+    "refdes": "R2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "2",
+    "refdes": "R2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VIN",
+    "pin": "1",
+    "refdes": "RN1A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "CMP",
+    "pin": "8",
+    "refdes": "RN1A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "CMP",
+    "pin": "2",
+    "refdes": "RN1B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "7",
+    "refdes": "RN1B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RESET2",
+    "pin": "3",
+    "refdes": "RN1C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "6",
+    "refdes": "RN1C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GATE_CMD",
+    "pin": "4",
+    "refdes": "RN1D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "5",
+    "refdes": "RN1D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "1",
+    "refdes": "RN2A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK",
+    "pin": "8",
+    "refdes": "RN2A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "M8RXD",
+    "pin": "2",
+    "refdes": "RN2B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "7",
+    "refdes": "RN2B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "M8TXD",
+    "pin": "3",
+    "refdes": "RN2C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "6",
+    "refdes": "RN2C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "USB boot En",
+    "pin": "4",
+    "refdes": "RN2D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "5",
+    "refdes": "RN2D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RD-",
+    "pin": "1",
+    "refdes": "RN3A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_D-",
+    "pin": "8",
+    "refdes": "RN3A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO0",
+    "pin": "2",
+    "refdes": "RN3B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "7",
+    "refdes": "RN3B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO1",
+    "pin": "3",
+    "refdes": "RN3C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "6",
+    "refdes": "RN3C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RD+",
+    "pin": "4",
+    "refdes": "RN3D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_D+",
+    "pin": "5",
+    "refdes": "RN3D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "M8RXD",
+    "pin": "1",
+    "refdes": "RN4A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "8",
+    "refdes": "RN4A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "M8TXD",
+    "pin": "2",
+    "refdes": "RN4B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "7",
+    "refdes": "RN4B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_ONL",
+    "pin": "3",
+    "refdes": "RN4C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "6",
+    "refdes": "RN4C",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "4",
+    "refdes": "RN4D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "5",
+    "refdes": "RN4D",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RESET",
+    "pin": "1",
+    "refdes": "S1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "S1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "USBVCC",
+    "pin": "1",
+    "refdes": "T1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GATE_CMD",
+    "pin": "2",
+    "refdes": "T1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "3",
+    "refdes": "T1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "1",
+    "refdes": "U1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "2",
+    "refdes": "U1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VIN",
+    "pin": "3",
+    "refdes": "U1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VIN",
+    "pin": "1",
+    "refdes": "U2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "U2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VIN",
+    "pin": "3",
+    "refdes": "U2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "4",
+    "refdes": "U2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+3V3",
+    "pin": "5",
+    "refdes": "U2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL1",
+    "pin": "1",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL2",
+    "pin": "2",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "3",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "4",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "5",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "6",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "7",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "M8RXD",
+    "pin": "8",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "M8TXD",
+    "pin": "9",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RXLED",
+    "pin": "10",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TXLED",
+    "pin": "11",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "12",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "DTR",
+    "pin": "13",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "14",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK2",
+    "pin": "15",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MOSI2",
+    "pin": "16",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MISO2",
+    "pin": "17",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB4",
+    "pin": "18",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB5",
+    "pin": "19",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB6",
+    "pin": "20",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB7",
+    "pin": "21",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "22",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "23",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RESET2",
+    "pin": "24",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "25",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "26",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_VUCAP",
+    "pin": "27",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "28",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RD+",
+    "pin": "29",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RD-",
+    "pin": "30",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "USBVCC",
+    "pin": "31",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "32",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "33",
+    "refdes": "U3",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GATE_CMD",
+    "pin": "1",
+    "refdes": "U5A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+3V3",
+    "pin": "2",
+    "refdes": "U5A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "CMP",
+    "pin": "3",
+    "refdes": "U5A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "4",
+    "refdes": "U5A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "8",
+    "refdes": "U5A",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK",
+    "pin": "5",
+    "refdes": "U5B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "6",
+    "refdes": "U5B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UNLABELED",
+    "pin": "7",
+    "refdes": "U5B",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PWRIN",
+    "pin": "1",
+    "refdes": "X1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "X1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "3",
+    "refdes": "X1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VCC",
+    "pin": "1",
+    "refdes": "X2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_D-",
+    "pin": "2",
+    "refdes": "X2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_D+",
+    "pin": "3",
+    "refdes": "X2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UGND",
+    "pin": "4",
+    "refdes": "X2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL1",
+    "pin": "1",
+    "refdes": "XT1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL2",
+    "pin": "2",
+    "refdes": "XT1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL1",
+    "pin": "1",
+    "refdes": "Y1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "2",
+    "refdes": "Y1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "XTAL2",
+    "pin": "3",
+    "refdes": "Y1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_D-",
+    "pin": "1",
+    "refdes": "Z1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UGND",
+    "pin": "2",
+    "refdes": "Z1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "TP_D+",
+    "pin": "1",
+    "refdes": "Z2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "UGND",
+    "pin": "2",
+    "refdes": "Z2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MISO2",
+    "pin": "1",
+    "refdes": "ICSP1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "2",
+    "refdes": "ICSP1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK2",
+    "pin": "3",
+    "refdes": "ICSP1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MOSI2",
+    "pin": "4",
+    "refdes": "ICSP1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RESET2",
+    "pin": "5",
+    "refdes": "ICSP1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "6",
+    "refdes": "ICSP1",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MISO",
+    "pin": "1",
+    "refdes": "ICSP",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "2",
+    "refdes": "ICSP",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK",
+    "pin": "3",
+    "refdes": "ICSP",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MOSI",
+    "pin": "4",
+    "refdes": "ICSP",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "RESET",
+    "pin": "5",
+    "refdes": "ICSP",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "6",
+    "refdes": "ICSP",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "NC",
+    "pin": "1",
+    "refdes": "POWER",
+    "status": "known"
+   },
+   {
+    "candidates": [
+     "+5V",
+     "UNLABELED"
+    ],
+    "net": "IOREF",
+    "pin": "2",
+    "refdes": "POWER",
+    "status": "ambiguous"
+   },
+   {
+    "candidates": [],
+    "net": "RESET",
+    "pin": "3",
+    "refdes": "POWER",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+3V3",
+    "pin": "4",
+    "refdes": "POWER",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "+5V",
+    "pin": "5",
+    "refdes": "POWER",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "6",
+    "refdes": "POWER",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "7",
+    "refdes": "POWER",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "VIN",
+    "pin": "8",
+    "refdes": "POWER",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD0",
+    "pin": "1",
+    "refdes": "AD",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD1",
+    "pin": "2",
+    "refdes": "AD",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD2",
+    "pin": "3",
+    "refdes": "AD",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD3",
+    "pin": "4",
+    "refdes": "AD",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD4/SDA",
+    "pin": "5",
+    "refdes": "AD",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AD5/SCL",
+    "pin": "6",
+    "refdes": "AD",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO8",
+    "pin": "1",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO9",
+    "pin": "2",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SS",
+    "pin": "3",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MOSI",
+    "pin": "4",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "MISO",
+    "pin": "5",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCK",
+    "pin": "6",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "GND",
+    "pin": "7",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "AREF",
+    "pin": "8",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SDA",
+    "pin": "9",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "SCL",
+    "pin": "10",
+    "refdes": "IOH",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO0",
+    "pin": "1",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO1",
+    "pin": "2",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO2",
+    "pin": "3",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO3",
+    "pin": "4",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO4",
+    "pin": "5",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO5",
+    "pin": "6",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO6",
+    "pin": "7",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "IO7",
+    "pin": "8",
+    "refdes": "IOL",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB4",
+    "pin": "1",
+    "refdes": "JP2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB5",
+    "pin": "2",
+    "refdes": "JP2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB6",
+    "pin": "3",
+    "refdes": "JP2",
+    "status": "known"
+   },
+   {
+    "candidates": [],
+    "net": "PB7",
+    "pin": "4",
+    "refdes": "JP2",
+    "status": "known"
+   }
+  ]
+ },
+ "task": "B1:others"
+}

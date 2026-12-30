@@ -1,0 +1,9 @@
+{
+ "id": "p5",
+ "prompt": "1 kHz square, 50% duty, on PWM_OUT",
+ "expect": {
+  "state": "verified",
+  "strategy": "hwpwm_t2_mode7",
+  "pin": "D3"
+ }
+}

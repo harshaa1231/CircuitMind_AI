@@ -1,0 +1,16 @@
+{
+ "args": [
+  "--domain",
+  "digital",
+  "--f0",
+  "1000",
+  "--duty",
+  "50"
+ ],
+ "metrics": {
+  "frequency_hz": 1000.0,
+  "duty_pct": 49.99375,
+  "freq_err_pct": 0.0,
+  "duty_err_abs_pct": 0.00625
+ }
+}

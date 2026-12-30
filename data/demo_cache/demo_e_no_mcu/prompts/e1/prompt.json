@@ -1,0 +1,7 @@
+{
+ "id": "e1",
+ "prompt": "1 kHz sine on OUT",
+ "expect": {
+  "state": "blocked"
+ }
+}

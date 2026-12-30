@@ -1,0 +1,3 @@
+device_facts: library (cached)
+netlist from <repo>/runs/demo_netlists/demo_e_no_mcu.json (VLM parse, models {'A': 'gemma-4-26b-a4b-it'})
+NO_PROGRAMMABLE_IC: No reprogrammable IC found on this schematic (found: NE555P). This tool generates firmware for a microcontroller it can program.

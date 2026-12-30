@@ -1,0 +1,32 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202532_71ec",
+ "status": "rejected",
+ "reason": "10000 Hz is outside the 1 Hz-2 kHz analog range of this board: 62.5 kHz update rate.",
+ "strategy": null,
+ "waveform": null,
+ "output": null,
+ "timer": null,
+ "carrier_hz": null,
+ "dds": null,
+ "hwpwm": null,
+ "rc": null,
+ "budget": {
+  "isr_cycles_gate": null
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [
+  "pin:U1.15",
+  "periph:OC1A"
+ ],
+ "explanation": "10000 Hz is outside the 1 Hz-2 kHz analog range of this board: 62.5 kHz update rate."
+}

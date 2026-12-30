@@ -1,0 +1,126 @@
+{
+ "schema": "codegen/v1",
+ "run_id": "r_20261124_202549_8442",
+ "generator": "llm",
+ "model": "gemini-3.5-flash-lite",
+ "attempt": 1,
+ "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nvoid setup() {\n  DDRD |= _BV(DDD3);\n  TCCR2A = 0;\n  TCCR2B = 0;\n  OCR2A = 249;\n  OCR2B = 124;\n  TCCR2A = _BV(COM2B1) | _BV(WGM21) | _BV(WGM20);\n  TCCR2B = _BV(WGM22) | _BV(CS22);\n}\n\nvoid loop() {\n}",
+ "lint": [
+  {
+   "rule": "ASSIGN_TCCR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "DDR_SET",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_CORE_IO_ON_OUTPUT_PIN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "ISR_VECTOR_MATCHES_PLAN",
+   "pass": true,
+   "detail": "hardware PWM: no ISR required"
+  },
+  {
+   "rule": "LUT_CLAMPED",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "PROGMEM_LUT",
+   "pass": true,
+   "detail": "no table in hardware PWM"
+  },
+  {
+   "rule": "TOP_BEFORE_CLOCK",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "NO_DELAY_IN_ISR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "CONSTANTS_MATCH_PLAN",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "SOURCE_POLICY",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "explanations": [
+  {
+   "lines": [
+    8
+   ],
+   "text": "Setting bit DDD3 in DDRD configures pin D3 as an output driver to enable the PWM output on OC2B.",
+   "cites": [
+    "reg:DDRD",
+    "rule:OC_PIN_NEEDS_DDR"
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "text": "Clearing TCCR2A and TCCR2B resets any default configuration left by Arduino init.",
+   "cites": [
+    "reg:TCCR2A",
+    "reg:TCCR2B"
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "text": "Setting OCR2A to 249 defines the TOP value for Fast PWM mode 7, establishing the frequency.",
+   "cites": [
+    "reg:OCR2A"
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "text": "Setting OCR2B to 124 defines the compare value for a 50 percent duty cycle.",
+   "cites": [
+    "reg:OCR2B"
+   ]
+  },
+  {
+   "lines": [
+    13
+   ],
+   "text": "Configuring COM2B1 and WGM21:0 in TCCR2A sets non-inverting mode for OC2B and lower bits of waveform generation mode 7.",
+   "cites": [
+    "reg:TCCR2A"
+   ]
+  },
+  {
+   "lines": [
+    14
+   ],
+   "text": "Configuring WGM22 and CS22 in TCCR2B completes waveform generation mode 7 and starts the timer with a prescaler of 64.",
+   "cites": [
+    "reg:TCCR2B"
+   ]
+  }
+ ],
+ "signature": {
+  "alg": "HMAC-SHA256",
+  "sketch_sha256": "911922317a7cc003c6a0e607134feb950b31896fedc607862ef8bf9de1696141",
+  "plan_sha256": "b107d7cb294d047402d7d6200f36c89c0cbcf563fed9723ad7d044da39775fe2",
+  "expires": "2026-11-24T20:40:49Z",
+  "mac": "5e491ff1fe9bf6a7fe01cd1209544744db4e312d8ce1c4dd85e04f46d38dcef3"
+ }
+}

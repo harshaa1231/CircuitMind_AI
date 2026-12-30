@@ -1,0 +1,9 @@
+{
+ "id": "p1",
+ "prompt": "1 kHz sine on WAVE_OUT",
+ "expect": {
+  "state": "verified",
+  "strategy": "dds_pwm_rc",
+  "pin": "D9"
+ }
+}

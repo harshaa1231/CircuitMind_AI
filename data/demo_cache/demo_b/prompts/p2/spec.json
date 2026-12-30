@@ -1,0 +1,39 @@
+{
+ "schema": "spec/v1",
+ "run_id": "r_20261124_202544_d022",
+ "raw_prompt": "1 kHz sine on WAVE_OUT",
+ "shape": {
+  "value": "sine",
+  "status": "known",
+  "candidates": null
+ },
+ "domain": {
+  "value": "analog",
+  "status": "known",
+  "candidates": null
+ },
+ "freq_hz": {
+  "value": 1000.0,
+  "status": "known",
+  "candidates": null
+ },
+ "duty_pct": {
+  "value": null,
+  "status": "not_applicable",
+  "candidates": null
+ },
+ "output_net": {
+  "value": "WAVE_OUT",
+  "status": "known",
+  "candidates": null
+ },
+ "tolerances": {
+  "freq_pct": 0.5,
+  "ncc_min": 0.98,
+  "thd_max_pct": 5.0,
+  "duty_abs_pct": 0.5,
+  "amp_pct": 3.0
+ },
+ "clarification": null,
+ "parsed_by": "model"
+}

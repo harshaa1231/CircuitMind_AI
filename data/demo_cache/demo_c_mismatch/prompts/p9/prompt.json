@@ -1,0 +1,7 @@
+{
+ "id": "p9",
+ "prompt": "1 kHz sine on WAVE_OUT",
+ "expect": {
+  "state": "blocked"
+ }
+}

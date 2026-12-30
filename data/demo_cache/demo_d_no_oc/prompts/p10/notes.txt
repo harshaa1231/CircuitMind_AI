@@ -1,0 +1,3 @@
+device_facts: library (cached)
+netlist from <repo>/runs/demo_netlists/demo_d_no_oc.json (VLM parse, models {'A': 'gemini-4-hydrogen', 'B2': 'gemini-4-hydrogen', 'B1:others': 'gemma-4-26b-a4b-it', 'B1:mcu': 'gemini-4-hydrogen', 'C': 'gemma-4-26b-a4b-it'})
+WAVE_OUT is on the schematic, but no timer output-compare pin drives it (directly or through an RC filter), so firmware can't put a waveform there. Outputs this board can drive: MOSI (D11).

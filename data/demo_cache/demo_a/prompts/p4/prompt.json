@@ -1,0 +1,9 @@
+{
+ "id": "p4",
+ "prompt": "1 kHz square wave, 50% duty, on the D9 pin",
+ "expect": {
+  "state": "verified",
+  "strategy": "hwpwm_t1_mode14",
+  "pin": "D9"
+ }
+}

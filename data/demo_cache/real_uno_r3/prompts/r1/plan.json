@@ -1,0 +1,58 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202551_7230",
+ "status": "ok",
+ "reason": null,
+ "strategy": "hwpwm_t1_mode14",
+ "waveform": {
+  "shape": "square",
+  "freq_hz": 1000.0,
+  "duty_pct": 50.0
+ },
+ "output": {
+  "net": "IO9",
+  "drive_net": "IO9",
+  "arduino": "D9",
+  "port": "PB1",
+  "package_pin": "15",
+  "function": "OC1A"
+ },
+ "timer": {
+  "name": "TIMER1",
+  "wgm": 14,
+  "prescaler": 1,
+  "top": 15999,
+  "isr": null,
+  "ocr": "OCR1A"
+ },
+ "carrier_hz": null,
+ "dds": null,
+ "hwpwm": {
+  "prescaler": 1,
+  "top_reg": "ICR1",
+  "top": 15999,
+  "cmp_reg": "OCR1A",
+  "cmp": 7999,
+  "f_actual_hz": 1000.0,
+  "duty_actual_pct": 50.0
+ },
+ "rc": null,
+ "budget": {
+  "isr_cycles_gate": null
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [
+  "pin:ZU4.15",
+  "periph:OC1A"
+ ],
+ "explanation": "square 1000 Hz, 50% on D9 (PB1/OC1A): TIMER1 mode 14 (fast PWM, TOP = ICR1). Smallest prescaler with 99 <= TOP: N = 1, TOP = 15999, CMP = 7999 -> 1000 Hz, 50.00%. Note: Timer1 is also used by the Servo library."
+}

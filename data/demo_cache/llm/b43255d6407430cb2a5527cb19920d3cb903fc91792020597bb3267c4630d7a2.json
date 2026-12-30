@@ -1,0 +1,37 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "g1",
+ "response": {
+  "explanations": [
+   {
+    "cites": [
+     "rule:OC_PIN_NEEDS_DDR"
+    ],
+    "lines": [
+     23
+    ],
+    "text": "Setting the bit in DDRD configures D3 (PD3) as an output pin, which is required for the OC2B hardware timer output to reach the pin."
+   },
+   {
+    "cites": [
+     "reg:TCCR2A"
+    ],
+    "lines": [
+     25
+    ],
+    "text": "TCCR2A is assigned directly to set COM2B1 for non-inverting PWM on OC2B and WGM21:0 to enable 8-bit fast PWM mode."
+   },
+   {
+    "cites": [
+     "reg:TCCR2B"
+    ],
+    "lines": [
+     26
+    ],
+    "text": "TCCR2B is assigned directly to set CS20 for a prescaler of 1, providing a 62.5 kHz carrier frequency."
+   }
+  ],
+  "sketch": "#include <Arduino.h>\n#include <avr/io.h>\n#include <avr/interrupt.h>\n#include <avr/pgmspace.h>\n#include <stdint.h>\n\nstatic const uint8_t LUT[256] PROGMEM = {\n128,131,134,137,140,143,146,149,152,155,158,162,165,167,170,173,\n176,179,182,185,188,190,193,196,198,201,203,206,208,211,213,215,\n218,220,222,224,226,228,230,232,234,235,237,238,240,241,243,244,\n245,246,248,249,250,250,251,252,253,253,254,254,254,254,254,254,\n254,254,254,254,254,254,254,253,253,252,251,250,250,249,248,246,\n245,244,243,241,240,238,237,235,234,232,230,228,226,224,222,220,\n218,215,213,211,208,206,203,201,198,196,193,190,188,185,182,179,\n176,173,170,167,165,162,158,155,152,149,146,143,140,137,134,131,\n128,124,121,118,115,112,109,106,103,100,97,93,90,88,85,82,\n79,76,73,70,67,65,62,59,57,54,52,49,47,44,42,40,\n37,35,33,31,29,27,25,23,21,20,18,17,15,14,12,11,\n10,9,7,6,5,5,4,3,2,2,1,1,1,1,1,1,\n1,1,1,1,1,1,1,2,2,3,4,5,5,6,7,9,\n10,11,12,14,15,17,18,20,21,23,25,27,29,31,33,35,\n37,40,42,44,47,49,52,54,57,59,62,65,67,70,73,76,\n79,82,85,88,90,93,97,100,103,106,109,112,115,118,121,124\n};\n\nvolatile uint32_t phase = 0;\nvolatile uint32_t tuning = 68719477UL;\n\nISR(TIMER2_OVF_vect) {\n  phase += tuning;\n  OCR2B = pgm_read_byte(&LUT[(uint8_t)(phase >> 24)]);\n}\n\nvoid setup() {\n  DDRD |= _BV(DDD3);\n  cli();\n  TCCR2A = _BV(COM2B1) | _BV(WGM21) | _BV(WGM20);\n  TCCR2B = _BV(CS20);\n  OCR2B = 128;\n  TIMSK2 = _BV(TOIE2);\n  sei();\n}\n\nvoid loop() {}\n"
+ },
+ "task": "GEN"
+}

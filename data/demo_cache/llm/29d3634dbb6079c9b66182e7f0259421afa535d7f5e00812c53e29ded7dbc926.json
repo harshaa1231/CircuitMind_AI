@@ -1,0 +1,24 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "s1",
+ "response": {
+  "clarification": "The requested output net WAVE_OUT is not in the board output candidates.",
+  "duty_pct": {
+   "status": "unknown",
+   "value": null
+  },
+  "freq_hz": {
+   "status": "known",
+   "value": 1000.0
+  },
+  "output_net": {
+   "status": "unknown",
+   "value": null
+  },
+  "shape": {
+   "status": "known",
+   "value": "sine"
+  }
+ },
+ "task": "SPEC"
+}

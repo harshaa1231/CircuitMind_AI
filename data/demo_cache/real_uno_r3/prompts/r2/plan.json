@@ -1,0 +1,58 @@
+{
+ "schema": "plan/v1",
+ "run_id": "r_20261124_202551_2e5a",
+ "status": "ok",
+ "reason": null,
+ "strategy": "hwpwm_t2_mode7",
+ "waveform": {
+  "shape": "square",
+  "freq_hz": 1000.0,
+  "duty_pct": 50.0
+ },
+ "output": {
+  "net": "IO3",
+  "drive_net": "IO3",
+  "arduino": "D3",
+  "port": "PD3",
+  "package_pin": "5",
+  "function": "OC2B"
+ },
+ "timer": {
+  "name": "TIMER2",
+  "wgm": 7,
+  "prescaler": 64,
+  "top": 249,
+  "isr": null,
+  "ocr": "OCR2B"
+ },
+ "carrier_hz": null,
+ "dds": null,
+ "hwpwm": {
+  "prescaler": 64,
+  "top_reg": "OCR2A",
+  "top": 249,
+  "cmp_reg": "OCR2B",
+  "cmp": 124,
+  "f_actual_hz": 1000.0,
+  "duty_actual_pct": 50.0
+ },
+ "rc": null,
+ "budget": {
+  "isr_cycles_gate": null
+ },
+ "rejected": [
+  {
+   "option": "D5 / OC0B",
+   "reason": "Timer0 drives millis()/delay()"
+  },
+  {
+   "option": "D6 / OC0A",
+   "reason": "Timer0 drives millis()/delay()"
+  }
+ ],
+ "evidence": [
+  "pin:ZU4.5",
+  "periph:OC2B"
+ ],
+ "explanation": "square 1000 Hz, 50% on D3 (PD3/OC2B): TIMER2 mode 7 (fast PWM, TOP = OCR2A). Smallest prescaler with 99 <= TOP: N = 64, TOP = 249, CMP = 124 -> 1000 Hz, 50.00%. Note: Timer2 is also used by tone()."
+}
