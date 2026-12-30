@@ -4,7 +4,7 @@
 
 **Schematic + datasheet + one sentence in. Compiled Arduino firmware out, proven right in a simulator.**
 
-CircuitMind reads a raw circuit schematic and the datasheet of the programmable chip on it, with a vision-language model and **without OCR or any image processing**. You then ask for a waveform in plain English ("a 1 kHz sine on WAVE_OUT"). It plans the timer and register settings with ordinary code, writes and compiles the firmware in a sandbox, runs it on a simulated ATmega328P in your browser, and measures the result against explicit gates. Only then does it say *Verified*. When it can't be sure, it asks a question or refuses and gives the reason. It never guesses.
+CircuitMind reads a raw circuit schematic and the datasheet of the programmable chip on it, with a vision-language model (**VLM**) and **without OCR or any image processing**. You then ask for a waveform in plain English ("a 1 kHz sine on WAVE_OUT"). It plans the timer and register settings with ordinary code, writes and compiles the firmware in a sandbox, runs it on a simulated ATmega328P in your browser, and measures the result against explicit gates. Only then does it say *Verified*. When it can't be sure, it asks a question or refuses and gives the reason. It never guesses.
 
 **Try it**
 

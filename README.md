@@ -2,13 +2,15 @@
 
 **Schematic + datasheet + one sentence in. Compiled Arduino firmware out, proven right in a simulator.**
 
-A vision-language model reads the schematic and the datasheet with **no OCR and no image processing**. Ordinary code plans the timers and registers. The firmware is compiled in a sandbox and run on a simulated ATmega328P, and only measured evidence earns the word *Verified*. When it can't be sure, it asks or refuses and says why. It never guesses.
+A vision-language model (**VLM**) reads the schematic and the datasheet with **no OCR and no image processing**. Ordinary code plans the timers and registers. The firmware is compiled in a sandbox and run on a simulated ATmega328P, and only measured evidence earns the word *Verified*. When it can't be sure, it asks or refuses and says why. It never guesses.
+
+*Keywords: VLM, GenAI, document understanding, structured output, LLM evaluation, embedded firmware, simulation.*
 
 **Try it:** [Live app](https://circuitmind-web.vercel.app) (your own files) · [Instant demo](https://circuitmind-web.vercel.app/demo) (six saved boards, simulated again in your browser, no model calls) · [Full write-up](docs/FULL_WRITEUP.md)
 
 | | |
 |---|---|
-| **Built** | From a one-paragraph problem statement to a deployed product in 5 days (24 to 28 Nov 2026), with AI coding assistants under my direction |
+| **Built** | From a one-paragraph problem statement to a deployed product in 5 days (24 to 28 Nov 2026), with GenAI coding assistants under my direction |
 | **Results** | 23 of 23 feasible requests verified; **0 false passes** in 19 mutation cases; 14 of 14 demo requests gave their designed outcome |
 | **Stack** | Python (FastAPI), TypeScript (Next.js), avr8js, avr-gcc 7.3.0, Gemini (free tier); hosted on Vercel and Modal |
 
@@ -46,7 +48,7 @@ flowchart LR
 
 ## Key decisions ([reasoning in the full write-up](docs/FULL_WRITEUP.md#5-decisions-and-the-reasoning-behind-each))
 
-1. **The model reads; code decides.** Arithmetic and rules are exact and testable in code; reading a messy drawing is what a model is for.
+1. **The VLM reads; code decides.** Arithmetic and rules are exact and testable in code; reading a messy drawing is what a model is for.
 2. **No OCR, enforced by tests.** The schematic's bytes go to the model unchanged; a test fails if schematic code imports an imaging, OCR or PDF-reading library. The only transformation is splitting a multi-page PDF into pages.
 3. **Read twice, compare.** One pass lists each pin's net, another each net's pins. Disagreements are re-asked; what stays unclear goes to the person.
 4. **Every datasheet fact carries a quote verified on its page,** cross-checked against Microchip's device file. A fact that fails is dropped.
@@ -118,9 +120,9 @@ Why and how for each: [full write-up, section 13](docs/FULL_WRITEUP.md#13-future
 
 ## About the author
 
-I build applied-AI systems where a model's output must be trusted before anything acts on it. Here that meant testable success criteria, a vision-language model used without hiding behind it (two readings, quote checks, a person in the loop), evaluating before optimising, and treating generated code as hostile. I learned the domain from datasheets and encoded it in checks.
+I build applied-AI systems where a model's output must be trusted before anything acts on it. Here that meant testable success criteria, a VLM used without hiding behind it (two readings, quote checks, a person in the loop), evaluating before optimising, and treating generated code as hostile. I learned the domain from datasheets and encoded it in checks.
 
-**How it was built:** with AI coding assistants. I set the requirements, made the architecture and scoping decisions, designed the tests, ran the live tests on unseen documents, and decided what to fix or refuse; the assistants wrote much of the implementation. I aim at forward-deployed and applied-AI engineering; this repository is my evidence, including the unfinished parts.
+**How it was built:** with GenAI coding assistants (LLM-based tools). I set the requirements, made the architecture and scoping decisions, designed the tests, ran the live tests on unseen documents, and decided what to fix or refuse; the assistants wrote much of the implementation. I aim at forward-deployed and applied-AI engineering; this repository is my evidence, including the unfinished parts.
 
 *Contact: add your preferred links here.*
 
