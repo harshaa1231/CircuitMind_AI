@@ -1,0 +1,32 @@
+.fig {
+  margin: 0;
+  position: relative;
+  border: var(--hairline) solid var(--edge);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: oklch(0.99 0.001 250);
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1100 / 780;
+}
+
+.cap {
+  position: absolute;
+  right: 6px;
+  bottom: 4px;
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  color: oklch(0.45 0.005 250);
+}
+
+.err {
+  margin: 0;
+  padding: var(--s-4);
+  font-size: var(--text-xs);
+  color: var(--fail);
+  background: var(--bg);
+}

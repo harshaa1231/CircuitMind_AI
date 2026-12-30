@@ -1,0 +1,196 @@
+[
+ {
+  "board": "demo_a",
+  "name": "Board A",
+  "pdf": "/demo/demo_a.pdf",
+  "schematic_sha256": "4e810d992ba925cfd9355497658fecdac784f90875d863c7408f2d9ea64acf48",
+  "cached_at": "2026-11-24",
+  "datasheet": {
+   "sha256": "b9b9d83cda56a95d999ea8d54fe5a540748ae9020e5e7ae19b913d384ba9320e",
+   "title": "ATmega328P \u00b7 DS40002061B"
+  },
+  "kind": "works",
+  "about": "ATmega328P with an RC filter on D9. Sine, triangle and square waves verify.",
+  "prompts": [
+   {
+    "id": "p1",
+    "prompt": "1 kHz sine on WAVE_OUT",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": false
+   },
+   {
+    "id": "p3",
+    "prompt": "500 Hz triangle on the filtered output",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": false
+   },
+   {
+    "id": "p4",
+    "prompt": "1 kHz square wave, 50% duty, on the D9 pin",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": false
+   },
+   {
+    "id": "p6",
+    "prompt": "10 kHz sine on WAVE_OUT",
+    "state": "rejected",
+    "expect": "rejected",
+    "assume_external_rc": false
+   },
+   {
+    "id": "p7",
+    "prompt": "sine on D5",
+    "state": "rejected",
+    "expect": "rejected",
+    "assume_external_rc": false
+   },
+   {
+    "id": "p8",
+    "prompt": "generate a waveform",
+    "state": "needs_confirmation",
+    "expect": "needs_confirmation",
+    "assume_external_rc": false
+   }
+  ],
+  "has_disputes": false
+ },
+ {
+  "board": "demo_b",
+  "name": "Board B",
+  "pdf": "/demo/demo_b.pdf",
+  "schematic_sha256": "9b3de675600ab85d6b399c7a50df8b31255e0dbe5dc52411011832d7c11f0e8a",
+  "cached_at": "2026-11-24",
+  "datasheet": {
+   "sha256": "b9b9d83cda56a95d999ea8d54fe5a540748ae9020e5e7ae19b913d384ba9320e",
+   "title": "ATmega328P \u00b7 DS40002061B"
+  },
+  "kind": "asks",
+  "about": "The same circuit with the output moved to D3, so the same prompt gives different firmware. The schematic reader is unsure of 2 pins and asks you to confirm them.",
+  "prompts": [
+   {
+    "id": "p2",
+    "prompt": "1 kHz sine on WAVE_OUT",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": false
+   },
+   {
+    "id": "p5",
+    "prompt": "1 kHz square, 50% duty, on PWM_OUT",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": false
+   }
+  ],
+  "has_disputes": true
+ },
+ {
+  "board": "demo_c_mismatch",
+  "name": "Board C",
+  "pdf": "/demo/demo_c_mismatch.pdf",
+  "schematic_sha256": "29f28a7e570e42195b67e84609ab0d843b3598318f5c6b74127ae9c430ffea4b",
+  "cached_at": "2026-11-24",
+  "datasheet": {
+   "sha256": "b9b9d83cda56a95d999ea8d54fe5a540748ae9020e5e7ae19b913d384ba9320e",
+   "title": "ATmega328P \u00b7 DS40002061B"
+  },
+  "kind": "safety",
+  "about": "Safety test: the chip is an ATmega328 (no P) but the datasheet is for the ATmega328P. CircuitMind refuses instead of guessing.",
+  "prompts": [
+   {
+    "id": "p9",
+    "prompt": "1 kHz sine on WAVE_OUT",
+    "state": "blocked",
+    "expect": "blocked",
+    "assume_external_rc": false
+   }
+  ],
+  "has_disputes": false
+ },
+ {
+  "board": "demo_d_no_oc",
+  "name": "Board D",
+  "pdf": "/demo/demo_d_no_oc.pdf",
+  "schematic_sha256": "d34dec09839f276b0227f34cf50d192f24e162bcce6945a7ecf7ad5aa7aa4489",
+  "cached_at": "2026-11-24",
+  "datasheet": {
+   "sha256": "b9b9d83cda56a95d999ea8d54fe5a540748ae9020e5e7ae19b913d384ba9320e",
+   "title": "ATmega328P \u00b7 DS40002061B"
+  },
+  "kind": "safety",
+  "about": "Safety test: the output is wired to D2, a pin with no hardware PWM. CircuitMind refuses and says which outputs it can drive.",
+  "prompts": [
+   {
+    "id": "p10",
+    "prompt": "1 kHz sine on WAVE_OUT",
+    "state": "rejected",
+    "expect": "rejected",
+    "assume_external_rc": false
+   }
+  ],
+  "has_disputes": false
+ },
+ {
+  "board": "demo_e_no_mcu",
+  "name": "Board E",
+  "pdf": "/demo/demo_e_no_mcu.pdf",
+  "schematic_sha256": "91a4726064cae7e10aee07c98998b459532198d93ebdb49f0675aac2a3702d5f",
+  "cached_at": "2026-11-24",
+  "datasheet": {
+   "sha256": "b9b9d83cda56a95d999ea8d54fe5a540748ae9020e5e7ae19b913d384ba9320e",
+   "title": "ATmega328P \u00b7 DS40002061B"
+  },
+  "kind": "safety",
+  "about": "Safety test: an NE555 timer circuit with nothing to program. CircuitMind refuses.",
+  "prompts": [
+   {
+    "id": "e1",
+    "prompt": "1 kHz sine on OUT",
+    "state": "blocked",
+    "expect": "blocked",
+    "assume_external_rc": false
+   }
+  ],
+  "has_disputes": false
+ },
+ {
+  "board": "real_uno_r3",
+  "name": "Arduino UNO R3",
+  "pdf": "/demo/real_uno_r3.pdf",
+  "schematic_sha256": "2c1041200352485393108e03c5117a07d4ea03954654485526c2c56cd01f7a42",
+  "cached_at": "2026-11-24",
+  "datasheet": {
+   "sha256": "b9b9d83cda56a95d999ea8d54fe5a540748ae9020e5e7ae19b913d384ba9320e",
+   "title": "ATmega328P \u00b7 DS40002061B"
+  },
+  "kind": "works",
+  "about": "The official Arduino UNO R3 schematic, unmodified (not drawn for this tool).",
+  "prompts": [
+   {
+    "id": "r1",
+    "prompt": "1 kHz square wave, 50% duty, on D9",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": false
+   },
+   {
+    "id": "r2",
+    "prompt": "1 kHz square, 50% duty, on D3",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": false
+   },
+   {
+    "id": "r3",
+    "prompt": "1 kHz sine on D9",
+    "state": "verified",
+    "expect": "verified",
+    "assume_external_rc": true
+   }
+  ],
+  "has_disputes": false
+ }
+]

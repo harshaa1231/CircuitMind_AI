@@ -1,0 +1,77 @@
+/* Saleae-direction shell: flat, a light-grey sidebar for input, the signal
+   area in white as the hero, the code as a dark document underneath it. */
+.app {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-rows: var(--topbar-h) minmax(0, 1fr) auto;
+  /* one column that never grows past the viewport (a long status line once pushed the top bar off screen) */
+  grid-template-columns: minmax(0, 1fr);
+  height: 100dvh;
+  min-height: 600px;
+}
+
+/* desktop: an app frame, never a scrolling page. The closed Trace drawer's content otherwise adds scrollable
+   overflow, the window scrolls, and the top bar slides away leaving a band under the run strip. */
+@media (min-width: 1025px) {
+  .app {
+    overflow: clip;
+  }
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  min-height: 0;
+  border-top: var(--hairline) solid var(--edge);
+}
+
+.left {
+  min-height: 0;
+  overflow-y: auto;
+  border-right: var(--hairline) solid var(--edge);
+  scrollbar-gutter: stable;
+}
+
+.right {
+  display: grid;
+  /* code on top, scope below, equal halves (owner: "50 % code, 50 % wave") */
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 0;
+  min-width: 0;
+  background: var(--surface-1);
+  transition: grid-template-rows var(--dur-reveal) var(--ease-out);
+}
+
+.right > * {
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* expand one panel to the whole column; the other folds to its header bar */
+.right[data-expanded="code"] {
+  grid-template-rows: minmax(0, 1fr) var(--scope-head-h);
+}
+
+.right[data-expanded="scope"] {
+  grid-template-rows: var(--code-head-h) minmax(0, 1fr);
+}
+
+/* tablet and below: stack, input first */
+@media (max-width: 1024px) {
+  .app {
+    height: auto;
+    min-height: 100dvh;
+  }
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .left {
+    overflow: visible;
+    border-right: 0;
+    border-bottom: var(--hairline) solid var(--edge);
+  }
+  .right {
+    grid-template-rows: minmax(420px, 60dvh) minmax(420px, 60dvh);
+  }
+}

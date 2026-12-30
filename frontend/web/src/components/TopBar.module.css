@@ -1,0 +1,157 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--s-4);
+  gap: var(--s-4);
+  min-width: 0;
+}
+
+.mark {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
+  min-width: 0;
+}
+
+.glyph {
+  width: 8px;
+  height: 8px;
+  background: var(--accent-fill);
+  align-self: center;
+  border-radius: 1px;
+}
+
+.word {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-strong);
+  font-size: var(--text-sm);
+  letter-spacing: -0.01em;
+  }
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.seg {
+  display: inline-flex;
+  background: var(--surface-1);
+  box-shadow: var(--well);
+  border: var(--hairline) solid var(--edge-strong);
+  border-radius: var(--radius-md);
+  padding: 2px;
+  gap: 2px;
+}
+
+.segBtn {
+  min-height: var(--target-min);
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+    padding: 3px 10px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink-3);
+  transition:
+    background-color var(--dur-feedback) var(--ease-out),
+    color var(--dur-feedback) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .segBtn:hover:not(:disabled) {
+    color: var(--ink);
+  }
+}
+
+.segBtn[aria-checked="true"],
+.segBtn[aria-selected="true"] {
+  background: var(--lift), var(--surface-3);
+  box-shadow: var(--control-raise);
+  color: var(--ink);
+}
+
+.segBtn:disabled:not([aria-checked="true"]):not([aria-selected="true"]) {
+  color: var(--ink-4);
+}
+
+.icon {
+  display: inline-grid;
+  place-items: center;
+  width: var(--target-min);
+  height: var(--target-min);
+  border: var(--hairline) solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--ink-3);
+  transition: color var(--dur-feedback) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .icon:hover {
+    color: var(--ink);
+    border-color: var(--rule);
+  }
+}
+
+
+/* server status: a square LED and its words (replaces the Offline/Live toggle) */
+.server {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--radius-box);
+  background: var(--box-bg);
+  box-shadow: var(--box-edge);
+  font-size: var(--text-xs);
+  color: var(--ink-2);
+}
+
+.led {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--ink-4);
+}
+
+.server[data-server="online"] .led {
+  background: var(--led-pass);
+}
+
+.server[data-server="offline"] .led {
+  background: var(--warn);
+}
+
+/* two separate pages: plain links, the current one inked */
+.nav {
+  display: inline-flex;
+  gap: var(--s-4);
+  font-size: var(--text-sm);
+}
+
+.navLink {
+  padding: 4px 2px;
+  color: var(--ink-3);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.navLink:hover {
+  color: var(--ink);
+}
+
+.navLink[aria-current="page"] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/* the owner's reserved live budget (#owner=… once per tab); quiet, like the status text it sits in */
+.ownerTag {
+  margin-left: var(--s-2);
+  color: var(--ink-3);
+  font-size: var(--text-xs);
+}

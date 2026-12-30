@@ -1,0 +1,74 @@
+/* lives in the sidebar under the schematic: one change per line */
+.diff {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin-top: var(--s-3);
+  padding: var(--s-3);
+  border-radius: var(--radius-box);
+  background: var(--box-bg);
+  box-shadow: var(--box-edge);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  animation: in var(--dur-reveal) var(--ease-out) both;
+}
+
+@keyframes in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.boards {
+  color: var(--ink-3);
+}
+
+.ink {
+  color: var(--ink);
+}
+
+.rows {
+  font-family: var(--font-mono);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rows li {
+  display: inline-flex;
+  gap: 6px;
+  align-items: baseline;
+}
+
+.a {
+  color: var(--ink-3);
+  text-decoration: line-through;
+  text-decoration-color: var(--rule-strong);
+}
+
+.arrow {
+  color: var(--accent);
+}
+
+.b {
+  color: var(--ink);
+  font-weight: var(--weight-medium);
+}
+
+.same {
+  color: var(--ink-3);
+}
+
+.lbl {
+  min-width: 64px;
+  font-family: var(--font-sans);
+  color: var(--ink-3);
+}

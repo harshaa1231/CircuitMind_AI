@@ -1,0 +1,275 @@
+/*
+ * CircuitMind design tokens: the single source for colour, type, space and
+ * motion. Rationale: AI/design-intelligence/design-direction.md.
+ *
+ * Two layers: primitives (--p-*) never change between themes; semantic
+ * tokens (--bg, --ink, --accent …) are redefined per theme.
+ */
+
+:root {
+  /* ── primitives ───────────────────────────────────────────── */
+  /* scope-channel yellow (CH1 on bench scopes; Rigol measured #FFCA00) */
+  --p-signal-400: oklch(0.87 0.175 92);
+  --p-signal-300: oklch(0.92 0.14 95);
+  --p-signal-700: oklch(0.6 0.125 88); /* strokes on light */
+  --p-signal-800: oklch(0.5 0.105 85); /* text on light, ≥ 4.5:1 */
+  --p-green-400: oklch(0.76 0.17 150);
+  --p-green-700: oklch(0.5 0.14 150);
+  --p-red-400: oklch(0.67 0.2 27);
+  --p-red-700: oklch(0.52 0.2 27);
+  --p-orange-400: oklch(0.75 0.16 55);
+  --p-orange-700: oklch(0.56 0.15 50);
+
+  /* ── type ─────────────────────────────────────────────────── */
+  /* Host Grotesk for the interface, JetBrains Mono only for code, pins and registers */
+  --font-sans: var(--font-ui-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ui-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* fewer, larger sizes (Saleae direction) */
+  --text-label: 0.75rem; /* 12px meta */
+  --text-xs: 0.75rem; /* 12px meta */
+  --text-code: 0.8125rem; /* 13px code */
+  --text-sm: 0.875rem; /* 14px UI */
+  --text-md: 1.25rem; /* 20px measurement values */
+  --text-lg: 1.5rem; /* 24px */
+
+  --tracking-label: 0;
+  --leading-tight: 1.25;
+  --leading-ui: 1.45;
+  --leading-code: 1.6;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-strong: 600;
+
+  /* ── space (4px base) ─────────────────────────────────────── */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-12: 48px;
+
+  --hairline: 1px;
+  /* radius: soft (taste skill default) */
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --topbar-h: 40px;
+  /* panel header heights (incl. hairline): a folded panel keeps exactly its header */
+  --code-head-h: 45px;
+  --scope-head-h: 53px;
+  --target-min: 28px; /* raised to 44px on coarse pointers below */
+  --strip-h: 52px;
+
+  /* ── motion ───────────────────────────────────────────────── */
+  --dur-feedback: 120ms;
+  --dur-state: 160ms;
+  --dur-reveal: 200ms;
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ── z ───────────────────────────────────────────────────── */
+  --z-sticky: 10;
+  --z-drawer: 20;
+  --z-tooltip: 40;
+
+  color-scheme: light;
+}
+
+/* ── bright (default): Saleae-direction instrument shell ─────────────
+   Cool neutral white, hairline greys, one bold blue, dark code surface. */
+:root,
+:root[data-theme="light"] {
+  --bg: #f4f5f7;
+  --surface-1: #ffffff;
+  --surface-2: #f1f2f4;
+  --surface-3: #e7e9ec;
+  --rule: #e4e6ea;
+  --rule-strong: #d3d6dc;
+
+  --ink: #141519;
+  --ink-2: #3a3d45;
+  --ink-3: #5f6470;
+  --ink-4: #8a8f9a;
+
+  --accent: #2456d6;
+  --accent-fill: #2456d6;
+  --accent-fill-hover: #1d4bc2;
+  --accent-ink: #ffffff;
+  --accent-soft: rgb(36 86 214 / 0.08);
+  --accent-line: rgb(36 86 214 / 0.5);
+  --mark: rgb(36 86 214 / 0.14);
+
+  --pass: #1f7a46;
+  --fail: #c03a2b;
+  --warn: #9a5b0c;
+  --pass-soft: rgb(31 122 70 / 0.09);
+  --fail-soft: rgb(192 58 43 / 0.08);
+  --warn-soft: rgb(154 91 12 / 0.1);
+
+  --screen: #ffffff;
+  --trace-pwm: #9096a1;
+  --trace-analog: #2456d6;
+  --grid-major: #dfe2e7;
+  --grid-minor: #eef0f3;
+
+  --edge: rgb(20 21 25 / 0.08);
+  --edge-strong: rgb(20 21 25 / 0.14);
+  --lift: linear-gradient(transparent, transparent);
+  --bevel: inset 0 0 0 0 transparent;
+  --raise: 0 0 0 1px rgb(20 21 25 / 0.05), 0 1px 2px rgb(20 21 25 / 0.04), 0 6px 16px rgb(20 21 25 / 0.04);
+  --well: inset 0 1px 2px rgb(20 21 25 / 0.05);
+  --control-raise: 0 0 0 1px var(--edge), 0 1px 2px rgb(20 21 25 / 0.08);
+  --button-sheen: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 1px 2px rgb(20 21 25 / 0.2);
+  --grain-opacity: 0.035;
+  --spot: linear-gradient(transparent, transparent);
+
+  --focus: #2456d6;
+
+  /* hardware key: ink face, fine sheen, inner highlight, hairline edge */
+  --key-bg: linear-gradient(180deg, #2b2d33 0%, #17181c 100%);
+  --key-bg-hover: linear-gradient(180deg, #34363d 0%, #1c1d22 100%);
+  --key-ink: #f4f5f7;
+  --key-edge: 0 0 0 1px #0d0e10, inset 0 1px 0 rgb(255 255 255 / 0.14), 0 1px 2px rgb(20 21 25 / 0.22), 0 4px 10px rgb(20 21 25 / 0.08);
+  /* one box style: white face, hairline edge, faint inner shade */
+  --box-bg: linear-gradient(180deg, #ffffff 0%, #fbfbfc 100%);
+  --box-edge: 0 0 0 1px rgb(20 21 25 / 0.11), 0 1px 1px rgb(20 21 25 / 0.03);
+  --box-inset: inset 0 1px 2px rgb(20 21 25 / 0.04);
+  --radius-box: 6px;
+  /* status LED */
+  --led-pass: #1f9d55;
+  --rail-on: #26282e;
+  --rail-off: #dcdfe4;
+  --led-fail: #d5452f;
+  --shadow-pop: 0 12px 32px rgb(20 21 25 / 0.16), 0 0 0 1px rgb(20 21 25 / 0.08);
+
+  /* the code panel is dark in both themes: long code reads better on dark */
+  --code-bg: #15161a;
+  --code-ink: #d9dbe0;
+  --code-ink-dim: #9a9fab; /* ≥ 4.5:1 on --code-bg */
+  --code-rule: rgb(255 255 255 / 0.07);
+  --code-comment: #8f95a3;
+  --code-number: #f2f3f5;
+  --code-keyword: #f2f3f5;
+  --code-string: #9cc79a;
+  --code-meta: #9fb2e6;
+  --code-cite: #7fa2ff;
+  --code-cite-hover: rgb(127 162 255 / 0.14);
+  --code-strong: #ffffff;
+  --code-warn: #e8b26a;
+  --code-warn-soft: rgb(232 178 106 / 0.12);
+  --code-fail: #ff8a7a;
+  --code-fail-soft: rgb(255 138 122 / 0.12);
+  --code-fail-line: rgb(255 138 122 / 0.35);
+  --code-fail-bg: #1c1416;
+  --code-fail-ink: #ffc9c1;
+  --code-hover: rgb(255 255 255 / 0.06);
+  --code-chip: rgb(255 255 255 / 0.04);
+  --code-selection: rgb(127 162 255 / 0.22);
+  color-scheme: light;
+}
+
+/* ── dark (optional) ─────────────────────────────────────────── */
+:root[data-theme="dark"] {
+  --bg: #0f1012;
+  --surface-1: #16171a;
+  --surface-2: #1c1d21;
+  --surface-3: #25272c;
+  --rule: #26282d;
+  --rule-strong: #34373d;
+
+  --ink: #eef0f3;
+  --ink-2: #c5c9d1;
+  --ink-3: #9096a1;
+  --ink-4: #6b707b;
+
+  --accent: #7fa2ff;
+  --accent-fill: #3d6cf0;
+  --accent-fill-hover: #5580f5;
+  --accent-ink: #ffffff;
+  --accent-soft: rgb(127 162 255 / 0.1);
+  --accent-line: rgb(127 162 255 / 0.5);
+  --mark: rgb(127 162 255 / 0.2);
+
+  --pass: #5cc185;
+  --fail: #ec6b5a;
+  --warn: #e0a05a;
+  --pass-soft: rgb(92 193 133 / 0.12);
+  --fail-soft: rgb(236 107 90 / 0.12);
+  --warn-soft: rgb(224 160 90 / 0.12);
+
+  --screen: #121316;
+  --trace-pwm: #6b707b;
+  --trace-analog: #7fa2ff;
+  --grid-major: #2a2c31;
+  --grid-minor: #1c1e22;
+
+  --edge: rgb(255 255 255 / 0.07);
+  --edge-strong: rgb(255 255 255 / 0.12);
+  --lift: linear-gradient(rgb(255 255 255 / 0.02), rgb(255 255 255 / 0.02));
+  --bevel: inset 0 1px 0 rgb(255 255 255 / 0.04);
+  --raise: 0 0 0 1px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.3);
+  --well: inset 0 1px 3px rgb(0 0 0 / 0.3);
+  --control-raise: 0 0 0 1px var(--edge), 0 1px 2px rgb(0 0 0 / 0.3);
+  --button-sheen: inset 0 1px 0 rgb(255 255 255 / 0.14), 0 1px 2px rgb(0 0 0 / 0.4);
+  --grain-opacity: 0.04;
+  --spot: linear-gradient(transparent, transparent);
+
+  --focus: #7fa2ff;
+
+  --key-bg: linear-gradient(180deg, #f2f3f5 0%, #d9dbe0 100%);
+  --key-bg-hover: linear-gradient(180deg, #ffffff 0%, #e3e5e9 100%);
+  --key-ink: #121316;
+  --key-edge: 0 0 0 1px #000000, inset 0 1px 0 rgb(255 255 255 / 0.6), 0 1px 2px rgb(0 0 0 / 0.5);
+  --box-bg: linear-gradient(180deg, #1b1c20 0%, #17181b 100%);
+  --box-edge: 0 0 0 1px rgb(255 255 255 / 0.09), inset 0 1px 0 rgb(255 255 255 / 0.03);
+  --box-inset: inset 0 1px 2px rgb(0 0 0 / 0.3);
+  --radius-box: 6px;
+  --led-pass: #4cc27b;
+  --rail-on: #d9dbe0;
+  --rail-off: #2a2c31;
+  --led-fail: #ec6b5a;
+  --shadow-pop: 0 12px 32px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(255 255 255 / 0.06);
+
+  --code-bg: #121316;
+  --code-ink: #d9dbe0;
+  --code-ink-dim: #9a9fab;
+  --code-rule: rgb(255 255 255 / 0.06);
+  --code-comment: #8f95a3;
+  --code-number: #f2f3f5;
+  --code-keyword: #f2f3f5;
+  --code-string: #9cc79a;
+  --code-meta: #9fb2e6;
+  --code-cite: #7fa2ff;
+  --code-cite-hover: rgb(127 162 255 / 0.14);
+  --code-strong: #ffffff;
+  --code-warn: #e8b26a;
+  --code-warn-soft: rgb(232 178 106 / 0.12);
+  --code-fail: #ff8a7a;
+  --code-fail-soft: rgb(255 138 122 / 0.12);
+  --code-fail-line: rgb(255 138 122 / 0.35);
+  --code-fail-bg: #1c1416;
+  --code-fail-ink: #ffc9c1;
+  --code-hover: rgb(255 255 255 / 0.06);
+  --code-chip: rgb(255 255 255 / 0.04);
+  --code-selection: rgb(127 162 255 / 0.22);
+  color-scheme: dark;
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-min: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-feedback: 0ms;
+    --dur-state: 0ms;
+    --dur-reveal: 0ms;
+  }
+}
