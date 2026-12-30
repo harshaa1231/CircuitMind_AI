@@ -9,7 +9,6 @@ from pathlib import Path
 from cm import contracts as C
 
 OUT = Path(__file__).resolve().parents[1] / "packages" / "contracts" / "index.ts"
-WEB_COPY = Path(__file__).resolve().parents[1] / "apps" / "web" / "lib" / "contracts.ts"
 MODELS = {"Manifest": C.Manifest, "Netlist": C.Netlist, "DeviceFacts": C.DeviceFacts, "BoardGraph": C.BoardGraph,
           "Subsystems": C.Subsystems, "Spec": C.Spec, "Plan": C.Plan, "Codegen": C.Codegen, "Build": C.Build,
           "Trace": C.Trace, "Report": C.Report, "Run": C.Run}
@@ -60,9 +59,8 @@ def generate() -> str:
 if __name__ == "__main__":
     text = generate()
     if "--check" in sys.argv:
-        ok = all(p.exists() and p.read_text() == text for p in (OUT, WEB_COPY))
+        ok = OUT.exists() and OUT.read_text() == text
         sys.exit(0 if ok else "generated contract types are stale: run scripts/gen_ts_types.py")
-    for p in (OUT, WEB_COPY):
-        p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(text)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(text)
     print(f"wrote {OUT} ({text.count('export type')} types)")

@@ -5,11 +5,20 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "exports": { ".": "./dist/index.js", "./worker": "./dist/worker.js" },
+  "exports": {
+    ".": "./dist/index.js",
+    "./worker": "./dist/worker.js"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "tsc -p tsconfig.json && vitest run"
   },
-  "dependencies": { "avr8js": "0.21.1" },
-  "devDependencies": { "typescript": "5.9.3", "vitest": "3.2.4", "@types/node": "22.15.30" }
+  "dependencies": {
+    "avr8js": "0.21.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
 }

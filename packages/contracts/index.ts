@@ -104,6 +104,7 @@ export type Netlist = {
   components: Component[];
   nets: Net[];
   target?: Target | null;
+  peripheral?: Target | null;
   other_programmable?: OtherProgrammable[];
   disputes?: Dispute[];
   validation?: Validation;
@@ -153,8 +154,70 @@ export type FactScores = {
   uncorroborated?: number;
 };
 
+export type PAddress = {
+  value: number;
+  strap_pin?: string | null;
+  strap_level?: "low" | "high" | null;
+  cite: Cite;
+};
+
+export type PCounter = {
+  clock_hz: number;
+  clock_cite: Cite;
+  period_regs: string[];
+  period_offset: number;
+  freq_cite: Cite;
+  compare_regs: string[];
+  compare_offset: number;
+  duty_cite: Cite;
+  big_endian?: boolean;
+  high_first?: boolean;
+  f_min_hz?: number | null;
+  f_max_hz?: number | null;
+  range_cite?: Cite | null;
+  tolerance_pct?: number | null;
+};
+
+export type PPin = {
+  number: string;
+  name: string;
+  direction: "input" | "output" | "io" | "power" | "nc";
+  cite: Cite;
+};
+
+export type PRegister = {
+  name: string;
+  address: number;
+  access: "R" | "W" | "R/W";
+  reset?: number | null;
+  cite: Cite;
+};
+
+export type PStep = {
+  op: "read" | "write";
+  reg: string;
+  value?: number | null;
+  computed?: string | null;
+  expect?: number | null;
+  mask?: number;
+  cite: Cite;
+};
+
 export type PackageFacts = {
   pins?: PinFact[];
+};
+
+export type PeripheralFacts = {
+  device: string;
+  device_cite: Cite;
+  bus?: "i2c";
+  addresses?: PAddress[];
+  registers?: PRegister[];
+  pins?: PPin[];
+  output_pins?: string[];
+  counter?: PCounter | null;
+  sequence?: PStep[];
+  dropped?: string[];
 };
 
 export type PinFact = {
@@ -189,6 +252,7 @@ export type DeviceFacts = {
   registers: Register[];
   rules: Rule[];
   scores?: FactScores;
+  peripheral?: PeripheralFacts | null;
 };
 
 export type BoardGraph = {
@@ -275,6 +339,26 @@ export type PlanBudget = {
   isr_cycles_gate?: number | null;
 };
 
+export type PlanDac = {
+  node: string;
+  port: "PB" | "PC" | "PD";
+  mask: number;
+  bits: PlanDacBit[];
+  offset?: number;
+  fs_hz: number;
+  ocr1a: number;
+  tuning_word: number;
+  f_actual_hz: number;
+  lut: number[];
+  vcc?: number;
+};
+
+export type PlanDacBit = {
+  pin: string;
+  port_bit: number;
+  weight: number;
+};
+
 export type PlanDds = {
   acc_bits?: 32;
   lut_size?: 256;
@@ -302,6 +386,28 @@ export type PlanOutput = {
   function: string;
 };
 
+export type PlanPeripheral = {
+  device: string;
+  refdes: string;
+  i2c_address: number;
+  address_why: string;
+  bus_hz?: number;
+  period: number;
+  compare: number;
+  freq_actual_hz: number;
+  duty_actual_pct: number;
+  clock_hz: number;
+  period_regs: string[];
+  compare_regs: string[];
+  period_offset: number;
+  compare_offset: number;
+  big_endian?: boolean;
+  equation: string;
+  steps: PlanStep[];
+  registers: PRegister[];
+  tolerance_pct?: number | null;
+};
+
 export type PlanRc = {
   source: "schematic" | "assumed_external";
   r_ohm?: number | null;
@@ -309,6 +415,16 @@ export type PlanRc = {
   fc_hz?: number | null;
   gain_at_f?: number | null;
   phase_deg?: number | null;
+};
+
+export type PlanStep = {
+  op: "read" | "write";
+  reg: string;
+  address: number;
+  value?: number | null;
+  expect?: number | null;
+  mask?: number;
+  page?: number | null;
 };
 
 export type PlanTimer = {
@@ -336,7 +452,7 @@ export type Plan = {
   run_id: string;
   status: "ok" | "rejected" | "needs_clarification";
   reason?: string | null;
-  strategy?: "dds_pwm_rc" | "hwpwm_t1_mode14" | "hwpwm_t2_mode7" | null;
+  strategy?: "dds_pwm_rc" | "hwpwm_t1_mode14" | "hwpwm_t2_mode7" | "i2c_peripheral" | "r2r_dds" | null;
   waveform?: Waveform | null;
   output?: PlanOutput | null;
   timer?: PlanTimer | null;
@@ -344,6 +460,8 @@ export type Plan = {
   dds?: PlanDds | null;
   hwpwm?: PlanHwpwm | null;
   rc?: PlanRc | null;
+  peripheral?: PlanPeripheral | null;
+  dac?: PlanDac | null;
   budget?: PlanBudget;
   rejected?: RejectedOption[];
   evidence?: string[];
@@ -456,7 +574,7 @@ export type Report = {
   schema?: "verify/v1";
   run_id: string;
   pass: boolean;
-  failure_class?: "PIN_NOT_DRIVEN" | "TRACE_INVALID" | "CARRIER_WRONG" | "FREQ_WRONG" | "DUTY_WRONG" | "SHAPE_WRONG" | "THD_HIGH" | "ISR_OVER_BUDGET" | null;
+  failure_class?: "SELF_PROGRAMMING" | "UNSAFE_PIN" | "PIN_NOT_DRIVEN" | "REGISTERS_WRONG" | "TRACE_INVALID" | "CARRIER_WRONG" | "FREQ_WRONG" | "DUTY_WRONG" | "SHAPE_WRONG" | "THD_HIGH" | "ISR_OVER_BUDGET" | "BUS_SILENT" | "ADDRESS_WRONG" | "SEQUENCE_WRONG" | null;
   signal_contract: SignalContract;
   metrics: Metric[];
   series?: Series;
