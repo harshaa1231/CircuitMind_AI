@@ -4,8 +4,13 @@
 
 CircuitMind reads a raw circuit schematic and the datasheet of the programmable chip on it, with a vision-language model and **without OCR or any image processing**. You then ask for a waveform in plain English ("a 1 kHz sine on WAVE_OUT"). It plans the timer and register settings with ordinary code, writes and compiles the firmware in a sandbox, runs it on a simulated ATmega328P in your browser, and measures the result against explicit gates. Only then does it say *Verified*. When it can't be sure, it asks a question or refuses and gives the reason. It never guesses.
 
-- Live: https://circuitmind-web.vercel.app (the **Live** page runs any files you upload; **Demo** replays saved runs instantly)
-- Core idea: **the model reads, ordinary code decides, a simulator proves.**
+**Try it**
+
+- **Live app:** https://circuitmind-web.vercel.app (upload your own schematic and datasheet, or none for an ATmega328P)
+- **Demo, instant:** https://circuitmind-web.vercel.app/demo (saved runs on six boards, including the official Arduino Uno R3 schematic; the firmware is simulated again in your browser, with no model calls)
+- Live runs use a shared free model quota. A first read of a new document can take a minute or more, and the number of live runs per day is limited. You can paste your own Gemini or Claude key on the Live page to use your own quota.
+
+**Core idea:** the model reads, ordinary code decides, a simulator proves.
 
 ## Contents
 
